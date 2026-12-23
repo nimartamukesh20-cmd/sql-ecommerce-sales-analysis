@@ -1,0 +1,5 @@
+payment_method,payment_rows,delivered_orders_using_method,payment_row_share_pct
+credit_card,74586,74304,74.03
+boleto,19191,19191,19.05
+voucher,5493,3679,5.45
+debit_card,1486,1485,1.47

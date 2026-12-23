@@ -1,0 +1,12 @@
+check_name,passed,details
+delivered_review_rows_reconcile,1,"Delivered review rows are counted once each, including repeated IDs."
+delivery_records_are_valid,1,Delivery duration records do not exceed delivered orders or include negative purchase-to-delivery durations.
+foreign_key_relationships,1,"Orders, items, payments, and reviews have no unmatched parent keys."
+location_sales_reconcile,1,State and city-within-state sales each reconcile to delivered merchandise sales.
+monthly_periods_are_complete,1,"Monthly reporting excludes partial boundary months and includes every full month, including zero-activity months."
+overall_metrics_reconcile,1,"Delivered orders, item-price sales, customer count, and AOV match the direct source-table totals."
+payment_rows_and_shares,1,Delivered payment methods account for every payment row and sum to approximately 100 percent.
+repeat_customer_rate,1,Repeat-customer rate uses customer_unique_id and repeat means at least two delivered orders.
+review_score_distribution,1,Delivered review-score groups include every source review row and their rounded percentages sum to approximately 100.
+seller_sales_reconcile,1,Seller merchandise sales reconcile to delivered merchandise sales.
+top_category_limit_and_ranking,1,The category result contains the highest-ranked ten categories (or all available categories when fewer than ten exist).

@@ -1,0 +1,2 @@
+delivered_orders,valid_delivery_records,missing_actual_delivery_dates,missing_estimated_delivery_dates,negative_delivery_duration_records,average_delivery_days,on_time_deliveries,on_time_delivery_percentage,late_deliveries,late_delivery_percentage
+96478,96470,8,0,0,12.56,89936,93.23,6534,6.77

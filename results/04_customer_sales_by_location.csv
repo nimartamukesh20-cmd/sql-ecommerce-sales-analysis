@@ -1,0 +1,4300 @@
+location_level,sales_rank,state,city,delivered_orders,merchandise_sales
+city,1,SP,sao paulo,15045,1859556.83
+city,2,RJ,rio de janeiro,6601,955573.97
+city,3,MG,belo horizonte,2697,346039.04
+city,4,DF,brasilia,2071,295814.72
+city,5,PR,curitiba,1489,205999.33
+city,6,SP,campinas,1406,184657.87
+city,7,RS,porto alegre,1342,182319.55
+city,8,BA,salvador,1188,173273.05
+city,9,SP,guarulhos,1144,139008.19
+city,10,RJ,niteroi,825,115890.26
+city,11,SP,sao bernardo do campo,911,102514.23
+city,12,SP,santos,700,98349.4
+city,13,GO,goiania,660,96547.85
+city,14,CE,fortaleza,618,93269.67
+city,15,SP,santo andre,777,89380.83
+city,16,PE,recife,593,85186.33
+city,17,SC,florianopolis,556,84043.85
+city,18,SP,osasco,724,80820.34
+city,19,SP,jundiai,549,80398.04
+city,20,PA,belem,428,78002.75
+city,21,SP,sao jose dos campos,667,75425.31
+city,22,SP,sorocaba,609,74638.18
+city,23,SP,ribeirao preto,499,64672.27
+city,24,MG,juiz de fora,423,64456.78
+city,25,RJ,nova iguacu,423,58217.83
+city,26,MS,campo grande,312,56513.68
+city,27,ES,vitoria,373,52038.6
+city,28,PB,joao pessoa,245,51502.15
+city,29,RJ,sao goncalo,385,50833.27
+city,30,SP,mogi das cruzes,374,50295.68
+city,31,MA,sao luis,335,50141.82
+city,32,SP,barueri,419,49995.71
+city,33,SP,piracicaba,356,49173.47
+city,34,PI,teresina,271,49028.57
+city,35,MG,contagem,415,48561.04
+city,36,MG,uberlandia,367,47560.57
+city,37,ES,vila velha,326,46895.83
+city,38,SP,sao jose do rio preto,329,46669.73
+city,39,PR,londrina,298,45867.97
+city,40,AL,maceio,236,43592.59
+city,41,SP,maua,317,43360.96
+city,42,SP,bauru,263,38903.69
+city,43,SP,praia grande,296,38303.17
+city,44,MT,cuiaba,243,38178.84
+city,45,PR,maringa,260,37299.2
+city,46,SP,indaiatuba,274,36862.6
+city,47,RS,caxias do sul,220,36033.19
+city,48,RN,natal,203,35751.38
+city,49,ES,serra,278,35184.07
+city,50,MG,divinopolis,132,34932.97
+city,51,SP,taboao da serra,284,34740.69
+city,52,SE,aracaju,213,34485.94
+city,53,SC,joinville,257,34399.99
+city,54,SP,marilia,194,33664.13
+city,55,RJ,volta redonda,227,33329.1
+city,56,RJ,duque de caxias,250,32769.23
+city,57,RJ,campos dos goytacazes,232,32413.58
+city,58,RJ,petropolis,234,32247.68
+city,59,SP,sao caetano do sul,272,32159.8
+city,60,SP,carapicuiba,316,31769.85
+city,61,RS,santa maria,193,31644.82
+city,62,RJ,macae,228,30525.43
+city,63,SP,cotia,242,29713.74
+city,64,SP,sao carlos,231,29511.11
+city,65,SP,taubate,260,28887.1
+city,66,SP,guaruja,217,28878.39
+city,67,SP,diadema,276,28839.98
+city,68,MG,betim,196,27863.71
+city,69,RJ,nova friburgo,142,27345.1
+city,70,MG,uberaba,186,27338.65
+city,71,BA,feira de santana,181,26694.2
+city,72,RS,canoas,205,26470.14
+city,73,MG,montes claros,207,25967.15
+city,74,SP,presidente prudente,157,25517.33
+city,75,SP,suzano,230,24549.9
+city,76,SP,americana,216,24462.18
+city,77,SC,blumenau,181,24240.08
+city,78,PR,cascavel,146,23275.82
+city,79,SP,santana de parnaiba,178,23029.75
+city,80,SP,limeira,186,22804.26
+city,81,RS,pelotas,183,22257.23
+city,82,SP,valinhos,181,22101.75
+city,83,SP,franca,154,22015.55
+city,84,RO,porto velho,108,21890.55
+city,85,MG,ipatinga,169,21797.42
+city,86,SP,sumare,178,21274.11
+city,87,MG,pouso alegre,128,21181.45
+city,88,PE,jaboatao dos guararapes,131,21143.17
+city,89,MG,nova lima,96,20815.15
+city,90,AM,manaus,137,20451.56
+city,91,SP,atibaia,154,20343.73
+city,92,SC,sao jose,167,20251.46
+city,93,SP,braganca paulista,144,20127.62
+city,94,SP,embu das artes,157,19998.78
+city,95,SP,araraquara,150,19871.85
+city,96,SP,rio claro,151,19555.58
+city,97,RJ,rio das ostras,130,18998.99
+city,98,SP,sao vicente,157,18969.19
+city,99,SP,itaquaquecetuba,168,18889.92
+city,100,RJ,barra mansa,119,18698.98
+city,101,SC,itajai,119,18698.57
+city,102,RJ,angra dos reis,83,18693.24
+city,103,RS,gravatai,111,18591.02
+city,104,PR,ponta grossa,141,18573.48
+city,105,SP,itapevi,170,18348.91
+city,106,MG,governador valadares,134,18106.35
+city,107,SP,jacarei,189,18055.78
+city,108,RJ,sao joao de meriti,124,17777.56
+city,109,PA,ananindeua,85,17709.44
+city,110,RS,novo hamburgo,121,17547.13
+city,111,TO,palmas,88,17420.62
+city,112,PB,campina grande,67,17410.54
+city,113,MG,sete lagoas,126,17263.35
+city,114,GO,anapolis,111,17129.88
+city,115,RJ,teresopolis,119,17115.29
+city,116,SP,botucatu,100,17104.51
+city,117,RJ,araruama,74,16889.31
+city,118,MG,patos de minas,99,16726.98
+city,119,SC,balneario camboriu,97,16609.33
+city,120,SP,aracatuba,138,16589.39
+city,121,SP,paulinia,127,16475.05
+city,122,ES,cariacica,135,16386.68
+city,123,BA,vitoria da conquista,88,16234.2
+city,124,SP,hortolandia,142,16225.15
+city,125,RS,rio grande,121,16189.98
+city,126,MG,vicosa,87,16052.35
+city,127,RJ,cabo frio,113,16016.52
+city,128,ES,cachoeiro de itapemirim,121,15871.63
+city,129,MG,pocos de caldas,116,15620.68
+city,130,SP,ferraz de vasconcelos,109,15549.53
+city,131,RJ,marica,133,15216.26
+city,132,RS,passo fundo,112,15163.71
+city,133,SC,chapeco,101,15106.11
+city,134,PR,sao jose dos pinhais,130,14899.05
+city,135,SP,guaratingueta,96,14751.12
+city,136,SP,birigui,78,14611.34
+city,137,RJ,mage,106,14316.76
+city,138,GO,aparecida de goiania,105,14203.98
+city,139,MG,varginha,88,13933.1
+city,140,AC,rio branco,69,13852.34
+city,141,PE,petrolina,62,13759.1
+city,142,SC,criciuma,91,13725.08
+city,143,MG,itajuba,92,13667.8
+city,144,RJ,resende,115,13390.35
+city,145,SP,araras,93,13187.38
+city,146,RJ,nilopolis,103,13127.18
+city,147,SP,santa barbara d'oeste,118,13072.08
+city,148,MG,araxa,75,13046.42
+city,149,SC,jaragua do sul,88,12924.66
+city,150,MG,lavras,80,12790.96
+city,151,PE,olinda,89,12690.08
+city,152,SP,caieiras,97,12662.83
+city,153,MG,ribeirao das neves,98,12584.54
+city,154,SP,ourinhos,77,12543.03
+city,155,SP,pindamonhangaba,98,12480.28
+city,156,SP,itu,129,12266.34
+city,157,SP,itapetininga,77,12232.88
+city,158,RJ,belford roxo,104,12205.36
+city,159,MG,barbacena,79,12201.44
+city,160,SP,assis,84,12199.23
+city,161,SP,itatiba,97,12049.31
+city,162,ES,linhares,64,11925.11
+city,163,SP,mogi-guacu,89,11629.82
+city,164,SP,sao joao da boa vista,80,11627.81
+city,165,SP,caraguatatuba,83,11603.26
+city,166,PR,foz do iguacu,86,11506.38
+city,167,SP,amparo,63,11395.73
+city,168,AP,macapa,53,11352.43
+city,169,SC,lages,83,11281.11
+city,170,SP,tatui,72,11281.03
+city,171,MG,santa luzia,89,11199.17
+city,172,RS,sao leopoldo,103,11037.67
+city,173,MG,muriae,63,10949.43
+city,174,SC,palhoca,90,10910.46
+city,175,MG,araguari,54,10869.52
+city,176,BA,barreiras,51,10809.03
+city,177,SP,votorantim,84,10757.47
+city,178,CE,sobral,33,10648.85
+city,179,MT,rondonopolis,64,10644.04
+city,180,SC,gaspar,29,10623.34
+city,181,SC,tubarao,60,10606.13
+city,182,ES,guarapari,66,10494.41
+city,183,RS,santa cruz do sul,62,10360.88
+city,184,SP,varzea paulista,75,10281.38
+city,185,BA,porto seguro,39,10241.09
+city,186,SP,salto,89,10184.03
+city,187,SP,ribeirao pires,107,10149.63
+city,188,SP,franco da rocha,108,10073.2
+city,189,MG,itabira,77,10069.51
+city,190,PR,toledo,70,10053.64
+city,191,GO,jatai,54,10040.37
+city,192,SP,cacapava,72,9928.07
+city,193,SP,itanhaem,74,9727.09
+city,194,SP,cajamar,97,9725.38
+city,195,MG,caratinga,62,9690.26
+city,196,SP,catanduva,72,9680.83
+city,197,SP,jau,73,9460.56
+city,198,SP,sao roque,75,9433.18
+city,199,GO,rio verde,63,9398.51
+city,200,SP,bertioga,47,9385.65
+city,201,SP,poa,85,9343.45
+city,202,RS,cachoeirinha,72,9297.25
+city,203,PE,caruaru,63,9265.7
+city,204,SP,lins,54,9162.66
+city,205,RJ,mesquita,75,9132.02
+city,206,SP,mairipora,75,9087.38
+city,207,SP,barretos,69,9077.11
+city,208,MG,conselheiro lafaiete,82,9061.46
+city,209,PR,pato branco,53,9047.64
+city,210,RS,bage,62,8936.64
+city,211,SP,vinhedo,90,8895.12
+city,212,MS,dourados,63,8849.71
+city,213,SP,mogi mirim,75,8833.97
+city,214,AL,arapiraca,29,8728.71
+city,215,PR,pinhais,66,8682.82
+city,216,BA,lauro de freitas,72,8632.98
+city,217,SP,pirassununga,69,8550.33
+city,218,BA,ilheus,69,8546.76
+city,219,MG,manhuacu,64,8510.0
+city,220,PR,guarapuava,62,8460.55
+city,221,SC,brusque,60,8421.55
+city,222,SP,itapecerica da serra,93,8399.01
+city,223,SP,avare,63,8382.97
+city,224,MG,lagoa santa,58,8378.6
+city,225,MG,paracatu,62,8376.42
+city,226,SP,votuporanga,63,8372.9
+city,227,SP,francisco morato,94,8344.17
+city,228,BA,luis eduardo magalhaes,36,8343.87
+city,229,SP,jaguariuna,60,8312.47
+city,230,SP,jandira,84,8260.47
+city,231,SP,ubatuba,72,8195.93
+city,232,MG,sao joao del rei,66,8168.07
+city,233,SP,leme,50,8152.92
+city,234,RS,lajeado,50,8068.41
+city,235,BA,itabuna,60,7874.55
+city,236,SC,videira,44,7822.35
+city,237,MG,teofilo otoni,75,7744.23
+city,238,MG,itauna,56,7743.95
+city,239,MG,timoteo,52,7697.87
+city,240,SP,sao sebastiao,56,7673.46
+city,241,SP,lorena,82,7650.03
+city,242,SP,aruja,68,7606.78
+city,243,MG,nova serrana,49,7447.26
+city,244,MS,tres lagoas,42,7431.32
+city,245,SP,fernandopolis,52,7415.16
+city,246,BA,juazeiro,42,7401.28
+city,247,PR,colombo,60,7386.9
+city,248,TO,araguaina,38,7384.79
+city,249,PR,paranagua,58,7339.46
+city,250,RN,parnamirim,57,7305.32
+city,251,PR,francisco beltrao,50,7291.58
+city,252,PR,campo mourao,56,7259.52
+city,253,MG,ibirite,47,7241.58
+city,254,BA,camacari,60,7240.24
+city,255,RJ,tres rios,38,7172.62
+city,256,MA,imperatriz,40,7171.38
+city,257,SP,matao,51,7162.72
+city,258,MG,para de minas,37,7162.08
+city,259,PR,paranavai,45,7120.95
+city,260,BA,jacobina,23,7029.76
+city,261,SP,cubatao,79,6996.03
+city,262,RR,boa vista,40,6967.57
+city,263,MG,joao monlevade,50,6941.9
+city,264,SP,itapira,52,6933.03
+city,265,ES,colatina,63,6866.52
+city,266,SP,boituva,47,6852.15
+city,267,MG,ponte nova,39,6847.89
+city,268,MG,unai,54,6825.39
+city,269,MG,pirapora,42,6803.07
+city,270,BA,eunapolis,36,6788.61
+city,271,SC,navegantes,31,6783.17
+city,272,MG,patrocinio,45,6747.54
+city,273,SP,sertaozinho,61,6724.23
+city,274,SP,lencois paulista,43,6720.22
+city,275,MG,ouro preto,55,6711.56
+city,276,CE,juazeiro do norte,31,6698.0
+city,277,PR,apucarana,51,6684.36
+city,278,SP,cosmopolis,50,6668.9
+city,279,RS,bento goncalves,53,6648.58
+city,280,MT,varzea grande,37,6630.35
+city,281,RJ,paracambi,35,6571.96
+city,282,ES,sao mateus,47,6569.97
+city,283,RJ,itaborai,56,6555.85
+city,284,SP,peruibe,43,6531.12
+city,285,BA,paulo afonso,39,6492.59
+city,286,SP,tupa,52,6483.03
+city,287,RS,viamao,70,6479.31
+city,288,RS,erechim,56,6420.89
+city,289,BA,valenca,35,6373.59
+city,290,MG,uba,53,6369.76
+city,291,SP,itapeva,52,6360.23
+city,292,PR,arapongas,32,6325.06
+city,293,SP,andradina,40,6302.53
+city,294,RS,osorio,35,6251.24
+city,295,BA,alagoinhas,40,6249.23
+city,296,SP,embu-guacu,46,6244.68
+city,297,MT,primavera do leste,28,6232.81
+city,298,RS,alvorada,50,6207.73
+city,299,MT,sinop,43,6164.65
+city,300,RJ,itaguai,46,6122.54
+city,301,SC,itapema,44,6109.87
+city,302,SP,cruzeiro,56,6109.5
+city,303,SC,sao miguel do oeste,39,6095.82
+city,304,MG,guaxupe,37,6081.17
+city,305,RS,esteio,39,6068.71
+city,306,SP,mococa,33,6020.97
+city,307,MG,vespasiano,41,5953.69
+city,308,SP,artur nogueira,40,5949.7
+city,309,SP,registro,45,5929.57
+city,310,CE,caucaia,35,5856.66
+city,311,SP,mirassol,29,5850.89
+city,312,RJ,queimados,53,5841.85
+city,313,PR,umuarama,40,5770.52
+city,314,SP,jaboticabal,50,5747.12
+city,315,PE,paulista,41,5736.77
+city,316,MT,lucas do rio verde,23,5667.76
+city,317,SP,olimpia,36,5643.54
+city,318,RS,ijui,52,5584.45
+city,319,RJ,itaperuna,46,5563.58
+city,320,SP,batatais,27,5559.93
+city,321,SC,concordia,47,5503.59
+city,322,GO,valparaiso de goias,37,5437.85
+city,323,MG,ituiutaba,53,5431.17
+city,324,RS,guaiba,31,5417.51
+city,325,RS,sapucaia do sul,39,5397.84
+city,326,SP,adamantina,35,5393.07
+city,327,MG,arcos,25,5391.73
+city,328,GO,catalao,33,5354.04
+city,329,MG,alfenas,43,5350.32
+city,330,RS,santo angelo,45,5333.46
+city,331,GO,caldas novas,36,5301.63
+city,332,PA,santarem,43,5287.67
+city,333,GO,formosa,34,5282.15
+city,334,MA,balsas,17,5274.43
+city,335,MG,curvelo,42,5248.01
+city,336,TO,gurupi,24,5229.29
+city,337,SP,mongagua,41,5212.53
+city,338,RJ,arraial do cabo,28,5176.55
+city,339,PA,altamira,25,5168.15
+city,340,PR,rolandia,24,5133.94
+city,341,SP,sao jose do rio pardo,44,5106.24
+city,342,SP,itupeva,42,5101.71
+city,343,RS,santo antonio da patrulha,17,5100.08
+city,344,GO,itumbiara,35,5092.22
+city,345,RJ,santo antonio de padua,30,5090.91
+city,346,PR,araucaria,54,5086.1
+city,347,PR,uniao da vitoria,29,5081.93
+city,348,RJ,barra do pirai,49,5059.2
+city,349,MG,pedro leopoldo,40,5057.01
+city,350,PR,mandaguari,18,5039.15
+city,351,SP,santo antonio de posse,20,5027.89
+city,352,MG,itabirito,28,5012.23
+city,353,SP,bebedouro,51,4992.89
+city,354,MG,salinas,22,4986.77
+city,355,PA,tucurui,16,4976.7
+city,356,MT,campo novo do parecis,15,4915.79
+city,357,RS,montenegro,32,4910.6
+city,358,SP,tremembe,38,4876.03
+city,359,SC,sao bento do sul,44,4869.9
+city,360,PR,cianorte,39,4863.67
+city,361,RJ,armacao dos buzios,28,4817.41
+city,362,CE,maracanau,31,4813.33
+city,363,MG,sao sebastiao do paraiso,35,4800.05
+city,364,MG,bom jesus do galho,4,4795.29
+city,365,SC,rio do sul,35,4777.85
+city,366,SP,louveira,44,4777.82
+city,367,SP,penapolis,37,4776.58
+city,368,SP,campo limpo paulista,47,4773.44
+city,369,GO,luziania,33,4761.46
+city,370,MT,caceres,25,4750.19
+city,371,SC,joacaba,26,4721.0
+city,372,MS,corumba,27,4700.17
+city,373,MT,juina,17,4695.32
+city,374,PR,telemaco borba,34,4693.49
+city,375,RS,capao da canoa,38,4692.09
+city,376,BA,jequie,34,4687.84
+city,377,MG,bom despacho,38,4680.53
+city,378,RJ,sao pedro da aldeia,46,4672.43
+city,379,BA,simoes filho,21,4671.48
+city,380,SP,capivari,32,4663.71
+city,381,SP,piraju,17,4659.09
+city,382,PR,fazenda rio grande,29,4655.49
+city,383,RN,mossoro,35,4635.47
+city,384,SP,vargem grande paulista,43,4634.55
+city,385,MG,santa barbara,25,4608.21
+city,386,SP,taquaritinga,33,4604.03
+city,387,SC,canoinhas,27,4583.01
+city,388,SC,cacador,40,4569.38
+city,389,SP,dracena,27,4538.05
+city,390,RJ,saquarema,45,4534.05
+city,391,SP,monte mor,38,4517.2
+city,392,MG,tres coracoes,41,4493.83
+city,393,RS,alegrete,35,4483.77
+city,394,RJ,vassouras,36,4481.9
+city,395,MG,sabara,42,4481.78
+city,396,RS,cachoeira do sul,30,4480.32
+city,397,MG,cataguases,32,4474.87
+city,398,MG,extrema,39,4473.03
+city,399,RJ,japeri,34,4458.27
+city,400,RS,taquara,21,4427.54
+city,401,MG,ouro branco,41,4419.23
+city,402,MG,mariana,33,4416.58
+city,403,RS,uruguaiana,47,4414.06
+city,404,MG,formiga,32,4407.94
+city,405,RJ,seropedica,33,4391.15
+city,406,SC,taio,14,4366.23
+city,407,SP,nova odessa,37,4352.71
+city,408,RJ,rio bonito,27,4352.11
+city,409,CE,pacatuba,5,4317.98
+city,410,SP,sao joaquim da barra,34,4302.49
+city,411,BA,santo antonio de jesus,29,4296.86
+city,412,MG,carangola,25,4281.27
+city,413,RS,campo bom,35,4264.81
+city,414,PR,almirante tamandare,35,4255.69
+city,415,RS,santana do livramento,20,4248.23
+city,416,MG,passos,43,4247.28
+city,417,MG,sao lourenco,32,4207.99
+city,418,SP,promissao,31,4189.85
+city,419,BA,guanambi,36,4189.81
+city,420,SP,monte alegre do sul,6,4181.79
+city,421,SC,xanxere,29,4175.87
+city,422,MG,coronel fabriciano,40,4149.2
+city,423,RO,ariquemes,13,4124.97
+city,424,SP,tiete,35,4111.22
+city,425,PA,parauapebas,27,4092.06
+city,426,PE,trindade,4,4084.8
+city,427,MG,santa vitoria,17,4083.77
+city,428,MT,barra do garcas,25,4076.2
+city,429,MG,andradas,12,4070.31
+city,430,ES,aracruz,40,4064.07
+city,431,SP,pereira barreto,18,4044.82
+city,432,MS,ponta pora,18,4038.51
+city,433,PB,patos,16,4036.65
+city,434,PA,abaetetuba,11,4028.57
+city,435,SP,orlandia,28,4027.32
+city,436,SP,alvares machado,8,4022.57
+city,437,MG,carmo do paranaiba,16,4008.64
+city,438,SC,timbo,20,3957.67
+city,439,PE,garanhuns,30,3948.48
+city,440,SP,santa fe do sul,34,3945.77
+city,441,RJ,valenca,27,3940.46
+city,442,PR,cambe,27,3930.67
+city,443,SP,itarare,28,3915.3
+city,444,MG,santa rita do sapucai,35,3910.7
+city,445,PI,parnaiba,22,3910.11
+city,446,MT,tangara da serra,23,3905.7
+city,447,SP,barra bonita,28,3902.43
+city,448,PR,campo largo,36,3849.99
+city,449,CE,russas,9,3843.87
+city,450,ES,guacui,16,3797.29
+city,451,SP,ituverava,28,3748.74
+city,452,PB,catole do rocha,6,3742.59
+city,453,SP,aparecida,25,3740.96
+city,454,MG,ipanema,7,3727.77
+city,455,SP,martinopolis,8,3708.09
+city,456,MG,piumhii,28,3707.31
+city,457,SP,cerqueira cesar,18,3701.52
+city,458,SP,guaira,36,3698.54
+city,459,SP,sao pedro,12,3683.54
+city,460,RS,panambi,17,3640.99
+city,461,PA,castanhal,21,3628.62
+city,462,RJ,miguel pereira,28,3602.2
+city,463,PA,maraba,22,3597.17
+city,464,CE,iguatu,14,3538.29
+city,465,GO,posse,15,3520.35
+city,466,SC,tijucas,30,3504.74
+city,467,GO,pires do rio,12,3500.83
+city,468,MT,alta floresta,12,3495.55
+city,469,MG,januaria,22,3471.23
+city,470,PR,marechal candido rondon,30,3469.71
+city,471,RJ,casimiro de abreu,20,3458.33
+city,472,SP,ibiuna,31,3439.52
+city,473,GO,trindade,24,3425.57
+city,474,BA,campo formoso,10,3419.13
+city,475,RO,ji-parana,17,3412.04
+city,476,RJ,bom jesus do itabapoana,20,3405.91
+city,477,RS,dois irmaos,17,3398.76
+city,478,BA,teixeira de freitas,28,3386.18
+city,479,GO,mineiros,25,3379.3
+city,480,RS,sapiranga,23,3375.7
+city,481,ES,viana,21,3371.82
+city,482,SP,itapolis,28,3363.99
+city,483,MT,sorriso,20,3342.75
+city,484,SC,indaial,26,3334.74
+city,485,MG,espera feliz,19,3315.75
+city,486,MG,frutal,24,3310.46
+city,487,PI,picos,17,3300.43
+city,488,SP,cerquilho,30,3299.91
+city,489,RS,sao luiz gonzaga,15,3298.01
+city,490,SP,cachoeira paulista,25,3292.0
+city,491,MT,nova xavantina,10,3274.69
+city,492,SC,biguacu,22,3270.23
+city,493,RS,trindade do sul,4,3266.99
+city,494,MA,bacabal,11,3243.71
+city,495,BA,ipira,6,3232.78
+city,496,SC,ituporanga,15,3225.16
+city,497,PR,mandaguacu,4,3222.0
+city,498,RS,farroupilha,27,3213.03
+city,499,BA,valente,9,3209.58
+city,500,SP,serra negra,13,3202.53
+city,501,SP,campos do jordao,25,3201.1
+city,502,CE,itapaje,6,3198.68
+city,503,SP,ilhabela,44,3180.38
+city,504,RS,ibiruba,20,3155.8
+city,505,RS,guapore,18,3153.15
+city,506,MG,cambui,22,3133.74
+city,507,SE,itabaiana,15,3125.77
+city,508,RS,gramado,29,3123.34
+city,509,SP,quata,12,3119.56
+city,510,CE,crato,18,3100.66
+city,511,SP,aguas de lindoia,22,3092.59
+city,512,SP,capao bonito,28,3078.97
+city,513,SP,juquitiba,21,3073.87
+city,514,SC,camboriu,27,3058.19
+city,515,SP,sao manuel,20,3052.39
+city,516,BA,ibotirama,7,3032.39
+city,517,SC,porto uniao,14,3023.65
+city,518,SP,pederneiras,21,3007.07
+city,519,SP,macatuba,12,2984.64
+city,520,BA,cicero dantas,9,2974.15
+city,521,SP,porto feliz,21,2974.07
+city,522,SC,santo amaro da imperatriz,11,2972.31
+city,523,SC,imbituba,31,2968.47
+city,524,RJ,guapimirim,21,2967.26
+city,525,SP,barrinha,18,2965.14
+city,526,SC,braco do norte,20,2962.47
+city,527,MG,janauba,16,2952.26
+city,528,RJ,paraiba do sul,18,2949.57
+city,529,SP,presidente venceslau,22,2940.19
+city,530,MG,congonhas,30,2938.61
+city,531,RS,santa rosa,32,2922.14
+city,532,SP,garca,27,2918.41
+city,533,SP,jales,28,2918.15
+city,534,SP,ibitinga,22,2911.26
+city,535,ES,marataizes,16,2907.27
+city,536,SP,pedreira,36,2893.6
+city,537,SP,monte azul paulista,19,2887.91
+city,538,ES,alegre,17,2884.07
+city,539,PR,medianeira,21,2883.53
+city,540,SC,curitibanos,20,2878.94
+city,541,PE,cabo de santo agostinho,21,2877.95
+city,542,MG,almenara,14,2872.15
+city,543,MG,alem paraiba,28,2870.56
+city,544,MG,monte carmelo,23,2869.14
+city,545,MG,claudio,20,2867.07
+city,546,PR,matinhos,27,2862.15
+city,547,PR,castro,22,2847.19
+city,548,SP,cunha,14,2845.12
+city,549,RS,cruz alta,30,2842.11
+city,550,BA,bom jesus da lapa,9,2829.63
+city,551,SP,castilho,10,2822.21
+city,552,RS,encantado,11,2807.17
+city,553,MS,maracaju,13,2791.96
+city,554,SP,santa isabel,28,2785.66
+city,555,RS,estancia velha,20,2782.1
+city,556,RJ,paraty,19,2780.77
+city,557,PA,rondon do para,9,2780.13
+city,558,RJ,parati,13,2779.7
+city,559,SP,mairinque,24,2772.12
+city,560,SP,paraguacu paulista,20,2766.8
+city,561,RS,venancio aires,26,2764.62
+city,562,MG,machado,21,2761.92
+city,563,MT,agua boa,18,2758.87
+city,564,RN,pau dos ferros,9,2745.55
+city,565,SP,pirapora do bom jesus,16,2744.66
+city,566,RN,alto do rodrigues,8,2737.46
+city,567,RS,imbe,13,2727.95
+city,568,BA,itapetinga,18,2727.12
+city,569,RN,caico,10,2723.2
+city,570,SP,holambra,23,2719.2
+city,571,SP,bariri,15,2706.45
+city,572,MG,espinosa,6,2705.09
+city,573,RS,tramandai,25,2703.52
+city,574,MG,santana do paraiso,16,2696.82
+city,575,MG,taiobeiras,13,2684.71
+city,576,MG,jacutinga,18,2670.82
+city,577,SC,garopaba,22,2669.1
+city,578,SC,itapiranga,11,2667.18
+city,579,SP,ipero,18,2659.28
+city,580,PE,escada,10,2658.43
+city,581,PA,pacaja,6,2651.06
+city,582,ES,venda nova do imigrante,15,2647.83
+city,583,RJ,natividade,15,2645.37
+city,584,CE,aracati,21,2629.54
+city,585,BA,brumado,21,2628.85
+city,586,PE,camaragibe,33,2625.08
+city,587,SP,rancharia,21,2623.29
+city,588,CE,quixada,12,2620.67
+city,589,MG,buritizeiro,8,2611.19
+city,590,RJ,cordeiro,24,2604.86
+city,591,SP,tapiratiba,12,2601.22
+city,592,SE,estancia,9,2594.65
+city,593,MG,sao joao nepomuceno,14,2594.0
+city,594,SP,novo horizonte,16,2588.4
+city,595,MG,oliveira,22,2579.0
+city,596,PR,marialva,16,2573.17
+city,597,SP,presidente epitacio,23,2572.52
+city,598,MG,capelinha,19,2562.96
+city,599,RS,carlos barbosa,19,2554.79
+city,600,MS,aparecida do taboado,7,2531.9
+city,601,MG,monte siao,20,2530.28
+city,602,SP,piedade,22,2523.87
+city,603,RS,feliz,14,2523.43
+city,604,MG,pitangui,22,2517.23
+city,605,MG,ouro fino,16,2511.84
+city,606,BA,riachao do jacuipe,5,2502.4
+city,607,PR,missal,7,2490.76
+city,608,MG,araujos,5,2490.5
+city,609,MG,caete,27,2482.97
+city,610,MG,sao gotardo,20,2479.38
+city,611,MG,joao pinheiro,16,2475.31
+city,612,BA,dias d'avila,23,2468.45
+city,613,SP,piracaia,21,2466.93
+city,614,MT,paranatinga,2,2463.29
+city,615,MG,manhumirim,16,2461.78
+city,616,SP,bonfim paulista,18,2457.37
+city,617,PR,irati,22,2455.22
+city,618,PE,vitoria de santo antao,15,2455.15
+city,619,SP,santa cruz do rio pardo,34,2442.48
+city,620,RJ,barra de sao joao,13,2440.85
+city,621,ES,nova venecia,19,2439.9
+city,622,MG,diamantina,27,2424.28
+city,623,PI,floriano,18,2424.02
+city,624,RS,canela,17,2418.63
+city,625,SP,taquarituba,15,2418.62
+city,626,CE,crateus,9,2407.76
+city,627,MG,coromandel,25,2403.93
+city,628,RS,quarai,4,2402.99
+city,629,MG,nanuque,25,2395.97
+city,630,RS,veranopolis,18,2394.04
+city,631,BA,senhor do bonfim,18,2387.38
+city,632,CE,tiangua,9,2377.09
+city,633,PE,abreu e lima,11,2376.95
+city,634,SP,cravinhos,24,2363.95
+city,635,RS,sao gabriel,23,2362.85
+city,636,SP,americo brasiliense,17,2360.1
+city,637,SP,monte alto,32,2355.01
+city,638,RJ,iguaba grande,19,2348.6
+city,639,GO,goiatuba,10,2347.44
+city,640,SP,socorro,19,2319.45
+city,641,SC,icara,21,2317.34
+city,642,PE,salgueiro,17,2315.95
+city,643,PR,dois vizinhos,27,2311.92
+city,644,RS,santiago,26,2304.7
+city,645,MT,querencia,10,2302.62
+city,646,SP,ilha solteira,24,2299.44
+city,647,RS,vacaria,21,2294.08
+city,648,SE,nossa senhora do socorro,14,2282.92
+city,649,MG,brumadinho,26,2258.23
+city,650,PE,ouricuri,8,2246.86
+city,651,SC,ararangua,18,2246.55
+city,652,MT,comodoro,7,2245.02
+city,653,SP,itaporanga,12,2237.28
+city,654,RS,cruzeiro do sul,3,2235.9
+city,655,RJ,paty do alferes,13,2234.66
+city,656,PR,cornelio procopio,24,2234.17
+city,657,MG,tres pontas,19,2228.21
+city,658,MA,codo,7,2224.82
+city,659,GO,aguas lindas de goias,24,2219.91
+city,660,PA,novo progresso,5,2219.01
+city,661,RJ,pirai,15,2218.16
+city,662,CE,eusebio,13,2217.51
+city,663,ES,piuma,17,2216.18
+city,664,GO,inhumas,16,2210.83
+city,665,SP,laranjal paulista,17,2209.33
+city,666,MG,bambui,18,2206.67
+city,667,BA,mucuri,7,2203.67
+city,668,SC,laguna,14,2202.73
+city,669,PB,pianco,1,2200.0
+city,670,PA,nova esperanca do piria,1,2199.0
+city,671,MS,nova andradina,11,2194.87
+city,672,PE,carpina,10,2194.76
+city,673,RJ,bom jardim,14,2189.45
+city,674,MG,camanducaia,9,2180.67
+city,675,MG,varzea da palma,11,2171.77
+city,676,MG,matias barbosa,13,2169.86
+city,677,PE,santa cruz do capibaribe,11,2169.37
+city,678,SP,rio grande da serra,25,2169.31
+city,679,RS,marau,22,2167.34
+city,680,RJ,pinheiral,14,2165.19
+city,681,MG,guarani,7,2164.42
+city,682,MT,colider,8,2161.73
+city,683,SP,espirito santo do pinhal,18,2160.02
+city,684,AL,sao sebastiao,1,2159.98
+city,685,PI,sao raimundo nonato,7,2145.39
+city,686,RS,sao lourenco do sul,14,2135.38
+city,687,RS,sao borja,18,2124.74
+city,688,SP,santa rita do passa quatro,18,2123.97
+city,689,RJ,sao joao da barra,15,2115.54
+city,690,RS,estrela,15,2113.2
+city,691,PA,tailandia,4,2113.18
+city,692,GO,cristalina,8,2112.65
+city,693,PR,rio negro,15,2105.87
+city,694,MG,paraisopolis,15,2101.66
+city,695,GO,ipameri,12,2100.55
+city,696,SC,penha,15,2092.39
+city,697,SP,viradouro,18,2081.54
+city,698,PR,antonina,10,2077.57
+city,699,SP,conchal,19,2075.24
+city,700,MG,nova era,15,2074.71
+city,701,PE,taquaritinga do norte,6,2064.91
+city,702,MG,lagoa grande,4,2060.89
+city,703,MG,santos dumont,22,2056.3
+city,704,PE,serra talhada,10,2053.18
+city,705,AL,teotonio vilela,7,2043.88
+city,706,RJ,cambuci,8,2042.79
+city,707,PR,lapa,14,2039.2
+city,708,PA,paragominas,18,2033.65
+city,709,SP,ipua,4,2031.49
+city,710,RS,carazinho,23,2030.93
+city,711,RJ,sao fidelis,23,2029.25
+city,712,SP,junqueiropolis,15,2029.24
+city,713,SC,fraiburgo,13,2028.57
+city,714,GO,ipora,15,2025.99
+city,715,BA,nucleo residencial pilar,8,2024.35
+city,716,SC,cocal do sul,4,2015.29
+city,717,PR,palmeira,12,2013.32
+city,718,BA,cruz das almas,18,2007.24
+city,719,MA,presidente dutra,11,2000.98
+city,720,MG,conselheiro pena,15,2000.56
+city,721,SE,cedro de sao joao,3,1999.99
+city,722,MG,engenheiro navarro,1,1997.0
+city,723,PR,laranjeiras do sul,19,1995.57
+city,724,CE,ico,8,1990.88
+city,725,PE,agrestina,1,1989.0
+city,726,GO,goianesia,17,1987.48
+city,727,MG,sacramento,13,1986.57
+city,728,SP,aguai,9,1985.55
+city,729,SP,miguelopolis,14,1984.27
+city,730,ES,anchieta,14,1983.8
+city,731,RJ,cantagalo,17,1981.48
+city,732,RO,vilhena,16,1973.95
+city,733,RS,tres de maio,12,1969.05
+city,734,SP,cesario lange,13,1966.5
+city,735,PB,sape,2,1959.99
+city,736,MG,barao de cocais,18,1958.4
+city,737,SE,lagarto,11,1955.43
+city,738,SC,bombinhas,15,1935.41
+city,739,PR,goioere,11,1935.28
+city,740,PR,sao mateus do sul,15,1933.95
+city,741,MG,guanhaes,18,1931.45
+city,742,SC,campos novos,14,1929.69
+city,743,PR,palmas,19,1921.38
+city,744,RS,triunfo,11,1918.53
+city,745,RJ,cachoeiras de macacu,20,1918.26
+city,746,MT,mirassol d'oeste,14,1912.02
+city,747,MS,navirai,8,1910.88
+city,748,MG,santo antonio do monte,14,1909.12
+city,749,SP,pompeia,17,1907.08
+city,750,GO,ceres,7,1905.47
+city,751,AL,maragogi,5,1897.05
+city,752,PR,pinhalao,7,1894.94
+city,753,GO,piracanjuba,10,1893.26
+city,754,BA,caetite,10,1892.3
+city,755,BA,serrinha,14,1889.14
+city,756,ES,santa maria de jetiba,15,1888.97
+city,757,SP,santo anastacio,17,1884.6
+city,758,PE,parnamirim,4,1884.22
+city,759,SP,auriflama,10,1871.66
+city,760,MT,paranaita,4,1858.75
+city,761,RS,eldorado do sul,15,1853.48
+city,762,PR,jandaia do sul,8,1839.25
+city,763,MG,campo belo,21,1836.34
+city,764,MG,itanhandu,13,1830.08
+city,765,GO,porangatu,13,1828.15
+city,766,PE,igarassu,11,1826.38
+city,767,PR,guaratuba,9,1821.88
+city,768,SP,cajati,16,1821.32
+city,769,PB,cajazeiras,11,1818.16
+city,770,PE,gravata,10,1806.19
+city,771,BA,santo amaro,10,1805.93
+city,772,RO,cacoal,12,1801.47
+city,773,TO,paraiso do tocantins,10,1799.04
+city,774,PR,mariental,1,1799.0
+city,775,MG,eloi mendes,10,1795.39
+city,776,MA,caxias,16,1790.55
+city,777,SP,nova granada,19,1790.33
+city,778,SP,osvaldo cruz,16,1786.46
+city,779,MG,esmeraldas,14,1780.97
+city,780,GO,novo gama,13,1777.05
+city,781,SP,fartura,10,1771.41
+city,782,SP,pariquera-acu,15,1765.1
+city,783,PR,quatro barras,18,1763.66
+city,784,SP,palmital,18,1760.16
+city,785,SP,itatinga,4,1760.15
+city,786,ES,itaguacu,7,1758.03
+city,787,SP,itai,10,1757.58
+city,788,RS,santa vitoria do palmar,12,1750.75
+city,789,RS,parobe,12,1750.48
+city,790,GO,uruacu,17,1750.02
+city,791,PE,sanharo,3,1748.0
+city,792,MG,buritis,13,1740.57
+city,793,GO,santa fe de goias,4,1737.69
+city,794,CE,beberibe,3,1736.7
+city,795,PR,sarandi,17,1734.93
+city,796,MG,igarape,9,1734.47
+city,797,MG,abaete,12,1732.81
+city,798,BA,irece,13,1729.52
+city,799,PR,bandeirantes,13,1728.2
+city,800,MG,santa juliana,8,1723.39
+city,801,RS,charqueadas,17,1721.41
+city,802,RJ,itaocara,16,1720.65
+city,803,PB,esperanca,6,1720.38
+city,804,SC,mafra,25,1719.63
+city,805,SC,xaxim,10,1718.58
+city,806,BA,santa maria da vitoria,13,1710.55
+city,807,PA,ourilandia do norte,5,1710.08
+city,808,MG,itamarandiba,8,1706.99
+city,809,PR,loanda,13,1704.36
+city,810,MG,caxambu,16,1700.73
+city,811,RS,camaqua,12,1693.85
+city,812,CE,camocim,8,1686.29
+city,813,MG,santana do jacare,4,1685.79
+city,814,MG,lagoa da prata,10,1685.69
+city,815,SC,barra velha,15,1684.01
+city,816,SC,morro da fumaca,7,1676.0
+city,817,SC,sao joao batista,10,1675.22
+city,818,SP,morro agudo,9,1670.95
+city,819,MG,leopoldina,17,1667.77
+city,820,MG,sao joaquim de bicas,8,1663.28
+city,821,BA,esplanada,5,1660.9
+city,822,SP,santa rosa de viterbo,13,1658.42
+city,823,PE,gameleira,4,1657.98
+city,824,MG,iturama,14,1655.55
+city,825,SP,itajobi,10,1653.95
+city,826,MG,mantena,11,1652.22
+city,827,SP,porto ferreira,26,1646.22
+city,828,PR,cafelandia,11,1645.11
+city,829,MG,carmo do rio claro,9,1642.42
+city,830,MG,carmo do cajuru,10,1638.44
+city,831,PR,jaguariaiva,17,1634.59
+city,832,PE,catende,7,1630.18
+city,833,MG,carmopolis de minas,5,1629.78
+city,834,SP,caconde,10,1628.19
+city,835,RJ,conceicao de macabu,12,1626.47
+city,836,PE,bom conselho,7,1624.93
+city,837,RS,taquari,11,1619.28
+city,838,MG,bocaiuva,13,1618.27
+city,839,RS,lagoa vermelha,14,1616.25
+city,840,RJ,santo amaro de campos,6,1611.78
+city,841,SP,paraibuna,10,1610.99
+city,842,SP,santa adelia,15,1609.65
+city,843,SP,bom jesus dos perdoes,17,1608.73
+city,844,SP,guariba,14,1608.43
+city,845,PR,piraquara,14,1604.51
+city,846,PA,jacunda,6,1601.71
+city,847,ES,castelo,18,1600.8
+city,848,SP,jardinopolis,13,1600.05
+city,849,MA,loreto,1,1599.99
+city,850,MS,coxim,11,1598.75
+city,851,PR,ampere,8,1595.27
+city,852,RS,crissiumal,2,1589.0
+city,853,RS,sao sebastiao do cai,12,1588.84
+city,854,MA,vitorino freire,3,1588.0
+city,855,ES,montanha,10,1586.54
+city,856,SP,pirajui,12,1583.52
+city,857,SP,piratininga,8,1583.28
+city,858,PR,nova esperanca,8,1579.78
+city,859,SC,pomerode,9,1579.36
+city,860,PE,belo jardim,11,1578.63
+city,861,TO,porto nacional,8,1577.68
+city,862,GO,niquelandia,13,1577.67
+city,863,PB,pombal,6,1577.5
+city,864,MG,passa quatro,9,1576.66
+city,865,SP,candido mota,16,1573.29
+city,866,MS,chapadao do sul,14,1569.79
+city,867,ES,afonso claudio,11,1568.77
+city,868,PA,canaa dos carajas,9,1565.93
+city,869,GO,minacu,11,1561.62
+city,870,RS,palmeira das missoes,16,1559.51
+city,871,MS,sidrolandia,11,1557.76
+city,872,MG,visconde do rio branco,18,1557.34
+city,873,MT,pontes e lacerda,9,1556.77
+city,874,SP,reginopolis,3,1552.99
+city,875,MG,vazante,6,1549.63
+city,876,SC,sao francisco do sul,16,1549.08
+city,877,CE,ipueiras,3,1547.29
+city,878,RJ,miracema,17,1547.26
+city,879,MA,nova olinda do maranhao,4,1546.4
+city,880,RS,ronda alta,6,1544.33
+city,881,CE,campos sales,4,1543.9
+city,882,MG,conceicao das alagoas,3,1542.4
+city,883,PI,sao joao do piaui,5,1541.8
+city,884,MG,boa esperanca,11,1539.82
+city,885,RO,costa marques,2,1534.9
+city,886,PE,ipojuca,15,1530.3
+city,887,RS,toropi,3,1529.9
+city,888,CE,brejo santo,10,1529.86
+city,889,RJ,itatiaia,18,1526.46
+city,890,MG,periquito,2,1526.0
+city,891,PR,mangueirinha,8,1524.77
+city,892,MS,cassilandia,5,1524.5
+city,893,PE,petrolandia,9,1520.49
+city,894,ES,ibatiba,9,1518.78
+city,895,SP,embu,11,1517.88
+city,896,RS,mostardas,11,1517.83
+city,897,RJ,quissama,11,1513.97
+city,898,SP,tambau,19,1513.43
+city,899,SC,faxinal dos guedes,11,1512.73
+city,900,SP,ibate,12,1512.6
+city,901,MG,mata verde,6,1512.53
+city,902,SP,aracoiaba da serra,11,1511.57
+city,903,MG,lambari,8,1506.47
+city,904,SP,pacaembu,6,1505.29
+city,905,CE,nova russas,7,1504.94
+city,906,MG,entre rios de minas,7,1503.86
+city,907,SC,imbuia,4,1501.88
+city,908,GO,santa helena de goias,9,1499.73
+city,909,RJ,sao francisco de itabapoana,15,1497.76
+city,910,TO,alvorada,6,1494.47
+city,911,RS,teutonia,14,1493.6
+city,912,CE,nova olinda,3,1490.8
+city,913,PI,corrente,4,1489.9
+city,914,PA,quatro bocas,5,1486.99
+city,915,BA,catu,10,1486.97
+city,916,SP,jose bonifacio,12,1486.34
+city,917,RJ,porto real,7,1484.6
+city,918,BA,pojuca,13,1481.09
+city,919,CE,cruz,7,1480.58
+city,920,GO,morrinhos,14,1479.79
+city,921,PR,siqueira campos,9,1478.08
+city,922,GO,quirinopolis,14,1475.95
+city,923,MG,piranguinho,9,1475.65
+city,924,SC,garuva,5,1467.38
+city,925,RJ,aperibe,12,1464.94
+city,926,RS,chapada,4,1463.19
+city,927,PR,andira,11,1462.18
+city,928,RS,dom pedrito,10,1461.93
+city,929,SC,correia pinto,11,1454.23
+city,930,MG,paraguacu,12,1452.85
+city,931,BA,ibitita,1,1450.0
+city,932,SC,lauro muller,8,1449.57
+city,933,RN,currais novos,7,1448.19
+city,934,MA,sao jose de ribamar,14,1444.82
+city,935,RS,flores da cunha,12,1439.45
+city,936,MS,fatima do sul,4,1436.29
+city,937,ES,marilandia,8,1436.07
+city,938,SP,altinopolis,4,1428.8
+city,939,SC,balneario picarras,8,1426.81
+city,940,PA,redencao,12,1423.25
+city,941,PB,queimadas,5,1422.9
+city,942,MT,itauba,5,1420.98
+city,943,RS,torres,17,1416.23
+city,944,RJ,carmo,12,1415.19
+city,945,BA,camamu,8,1411.82
+city,946,SP,jarinu,18,1410.48
+city,947,MG,nova ponte,9,1409.49
+city,948,MG,baependi,8,1409.04
+city,949,SC,orleans,8,1408.59
+city,950,ES,sao gabriel da palha,13,1406.8
+city,951,SP,tanabi,11,1404.39
+city,952,MG,ipaba,8,1403.5
+city,953,PB,santa rita,6,1401.75
+city,954,RS,arroio do meio,9,1400.22
+city,955,RJ,boa esperanca,1,1399.99
+city,956,SP,bastos,17,1399.6
+city,957,ES,baixo guandu,8,1399.1
+city,958,RS,campinas do sul,6,1398.89
+city,959,BA,formosa do rio preto,3,1398.13
+city,960,MG,mutum,8,1397.94
+city,961,MS,paranaiba,14,1396.24
+city,962,SP,bocaina,6,1391.9
+city,963,MG,bonfinopolis de minas,2,1387.2
+city,964,PA,sao felix do xingu,8,1382.7
+city,965,SP,biritiba-mirim,10,1381.72
+city,966,RN,joao camara,2,1379.8
+city,967,RS,bom retiro do sul,2,1379.0
+city,968,SC,guaramirim,13,1377.08
+city,969,CE,santana do acarau,4,1376.89
+city,970,GO,senador canedo,16,1375.57
+city,971,MG,jequitinhonha,11,1372.37
+city,972,SP,divinolandia,7,1370.68
+city,973,ES,vila valerio,8,1369.4
+city,974,GO,alto paraiso de goias,9,1367.34
+city,975,MG,ibia,8,1367.29
+city,976,SP,itabera,7,1366.14
+city,977,CE,acarau,8,1364.96
+city,978,MG,itapecerica,13,1363.28
+city,979,MG,aracuai,9,1362.98
+city,980,MG,corinto,11,1362.86
+city,981,SP,pitangueiras,16,1362.62
+city,982,SP,iguape,14,1359.57
+city,983,MG,malacacheta,7,1355.65
+city,984,RS,campestre da serra,2,1348.99
+city,985,PE,afogados da ingazeira,8,1345.98
+city,986,PI,altos,5,1345.39
+city,987,RN,upanema,3,1343.6
+city,988,MG,aguas formosas,5,1341.7
+city,989,PB,pirpirituba,1,1340.0
+city,990,RS,girua,10,1335.28
+city,991,MA,sao joao dos patos,7,1333.08
+city,992,MG,tupaciguara,13,1331.21
+city,993,PE,sao bento do una,4,1328.39
+city,994,RS,casca,7,1326.27
+city,995,SP,tabapua,12,1322.96
+city,996,GO,sao miguel do araguaia,5,1321.15
+city,997,SC,apiuna,7,1320.6
+city,998,SP,pirapozinho,14,1319.37
+city,999,MG,conceicao do mato dentro,12,1317.91
+city,1000,PI,guadalupe,4,1313.7
+city,1001,SC,itaiopolis,8,1313.59
+city,1002,SP,sao miguel arcanjo,13,1311.09
+city,1003,MS,caarapo,4,1310.49
+city,1004,RS,cangucu,12,1310.18
+city,1005,PI,fronteiras,3,1308.8
+city,1006,MG,dores de campos,8,1308.14
+city,1007,SP,itapui,7,1307.09
+city,1008,BA,itamaraju,11,1304.23
+city,1009,PR,ibipora,12,1303.38
+city,1010,CE,barbalha,6,1302.98
+city,1011,PE,barreiros,5,1302.16
+city,1012,SP,pinhalzinho,12,1300.42
+city,1013,MG,barra longa,1,1300.0
+city,1014,SP,barao ataliba nogueira,1,1300.0
+city,1015,BA,tapiramuta,2,1298.99
+city,1016,SP,sao simao,10,1297.89
+city,1017,GO,neropolis,7,1297.22
+city,1018,MG,simonesia,8,1295.88
+city,1019,CE,morada nova,9,1295.28
+city,1020,MG,astolfo dutra,11,1294.52
+city,1021,MG,barroso,11,1289.96
+city,1022,BA,alcobaca,4,1289.78
+city,1023,PR,jacarezinho,16,1289.36
+city,1024,PA,xinguara,9,1282.22
+city,1025,PE,bezerros,10,1277.39
+city,1026,SP,mirandopolis,13,1274.99
+city,1027,RS,tres passos,11,1270.21
+city,1028,SP,agudos,16,1265.3
+city,1029,PR,realeza,6,1264.26
+city,1030,CE,pacajus,6,1262.59
+city,1031,SP,casa branca,13,1261.58
+city,1032,SC,gravatal,6,1260.27
+city,1033,SP,cordeiropolis,15,1260.05
+city,1034,SP,teodoro sampaio,12,1259.77
+city,1035,SP,itariri,6,1259.32
+city,1036,SP,balsamo,6,1257.23
+city,1037,SP,duartina,10,1252.67
+city,1038,SP,aluminio,13,1252.15
+city,1039,SP,iracemapolis,18,1251.88
+city,1040,MG,areado,6,1246.69
+city,1041,GO,campinorte,7,1244.69
+city,1042,RO,pimenta bueno,7,1243.79
+city,1043,BA,vera cruz,7,1243.52
+city,1044,RJ,italva,12,1243.09
+city,1045,PA,sao miguel do guama,5,1240.79
+city,1046,RJ,mendes,12,1240.75
+city,1047,MG,botelhos,8,1240.01
+city,1048,AL,penedo,8,1239.87
+city,1049,PB,guarabira,10,1239.68
+city,1050,PE,bonito,5,1235.79
+city,1051,SP,ouroeste,11,1235.19
+city,1052,RS,ivoti,13,1235.11
+city,1053,RN,parelhas,4,1233.89
+city,1054,SP,dois corregos,11,1233.69
+city,1055,SP,descalvado,13,1231.74
+city,1056,MG,buenopolis,4,1231.38
+city,1057,PE,saloa,3,1231.0
+city,1058,RS,nova prata,16,1230.94
+city,1059,PE,venturosa,2,1228.9
+city,1060,SP,ipaussu,7,1228.72
+city,1061,MA,santa ines,12,1226.88
+city,1062,PA,marituba,14,1224.29
+city,1063,AL,coruripe,3,1222.3
+city,1064,SP,guararapes,18,1220.84
+city,1065,SC,capinzal,10,1220.55
+city,1066,PR,primeiro de maio,7,1216.67
+city,1067,RS,espumoso,7,1210.71
+city,1068,GO,silvania,7,1208.79
+city,1069,MG,divino,13,1208.59
+city,1070,PE,palmares,8,1206.82
+city,1071,AP,santana,9,1202.64
+city,1072,MG,sao goncalo do sapucai,8,1202.5
+city,1073,BA,coaraci,4,1201.88
+city,1074,PR,assis chateaubriand,12,1200.31
+city,1075,RO,alto paraiso,1,1200.0
+city,1076,MT,bom jesus do araguaia,1,1199.9
+city,1077,PB,passagem,1,1199.0
+city,1078,GO,sao luis de montes belos,7,1196.37
+city,1079,BA,riacho de santana,4,1194.7
+city,1080,SP,santa gertrudes,11,1194.21
+city,1081,ES,jaguare,13,1193.95
+city,1082,MG,sao francisco,12,1193.62
+city,1083,MG,rio pomba,6,1192.86
+city,1084,RJ,sao jose do vale do rio preto,12,1192.21
+city,1085,PE,sao lourenco da mata,11,1190.96
+city,1086,AM,coari,1,1190.65
+city,1087,SP,guararema,11,1189.56
+city,1088,ES,domingos martins,9,1188.3
+city,1089,CE,ubajara,3,1178.9
+city,1090,SP,parapua,8,1178.4
+city,1091,SC,sombrio,10,1175.92
+city,1092,RS,igrejinha,17,1173.03
+city,1093,SC,schroeder,9,1168.69
+city,1094,RS,tapejara,9,1165.13
+city,1095,MA,cedral,3,1164.9
+city,1096,SP,saltinho,5,1164.79
+city,1097,MG,perdizes,8,1163.31
+city,1098,PB,brejo do cruz,1,1160.0
+city,1099,CE,limoeiro do norte,11,1156.67
+city,1100,TO,guarai,4,1156.6
+city,1101,CE,jaguaruana,4,1155.15
+city,1102,RS,itaqui,9,1154.38
+city,1103,RJ,areal,7,1152.18
+city,1104,SP,sao lourenco da serra,12,1151.95
+city,1105,SP,urupes,10,1150.14
+city,1106,SP,salesopolis,10,1146.52
+city,1107,MG,arapora,5,1144.38
+city,1108,PA,conceicao do araguaia,7,1143.89
+city,1109,SC,forquilhinha,13,1143.85
+city,1110,MG,carandai,11,1143.5
+city,1111,GO,uruana,3,1142.29
+city,1112,PR,santo antonio da platina,12,1140.61
+city,1113,RS,terra de areia,5,1137.29
+city,1114,SC,celso ramos,2,1136.79
+city,1115,BA,catu de abrantes,2,1135.99
+city,1116,BA,camacan,6,1134.67
+city,1117,CE,jijoca de jericoacoara,4,1130.9
+city,1118,SP,santo antonio do pinhal,2,1128.9
+city,1119,MA,colinas,3,1128.87
+city,1120,RJ,papucaia,10,1126.77
+city,1121,BA,casa nova,6,1126.19
+city,1122,AL,delmiro gouveia,4,1125.8
+city,1123,MT,aripuana,8,1124.78
+city,1124,MA,timon,11,1123.72
+city,1125,SP,charqueada,10,1122.67
+city,1126,SC,rio negrinho,13,1121.19
+city,1127,CE,itapipoca,10,1121.08
+city,1128,SC,sao joaquim,9,1118.98
+city,1129,BA,inhambupe,7,1117.78
+city,1130,ES,santa teresa,10,1117.36
+city,1131,RJ,goitacazes,11,1116.34
+city,1132,MG,raul soares,12,1115.51
+city,1133,RS,santo augusto,8,1115.08
+city,1134,SP,maracai,8,1114.58
+city,1135,RS,butia,6,1112.69
+city,1136,MG,monte belo,5,1109.78
+city,1137,GO,chapadao do ceu,8,1108.57
+city,1138,RS,nova roma do sul,1,1106.99
+city,1139,SC,herval d'oeste,9,1106.74
+city,1140,CE,redencao,4,1104.68
+city,1141,MT,canarana,10,1103.73
+city,1142,BA,entre rios,6,1103.4
+city,1143,RN,caicara do norte,1,1099.0
+city,1144,SP,santo antonio do aracangua,1,1099.0
+city,1145,SP,guarei,5,1098.29
+city,1146,ES,boa esperanca,7,1097.58
+city,1147,SP,pontal,12,1097.38
+city,1148,AL,palmeira dos indios,8,1094.41
+city,1149,MG,turmalina,8,1093.69
+city,1150,CE,reriutaba,3,1093.32
+city,1151,BA,candeias,12,1091.18
+city,1152,BA,prado,5,1090.79
+city,1153,GO,goianapolis,4,1086.98
+city,1154,MG,sao jose da lapa,8,1086.58
+city,1155,MT,alto araguaia,5,1085.73
+city,1156,PR,pontal do parana,8,1084.26
+city,1157,GO,goias,8,1084.21
+city,1158,PA,barcarena,6,1084.17
+city,1159,PA,braganca,9,1083.96
+city,1160,BA,mata de sao joao,11,1083.55
+city,1161,PR,sao miguel do iguacu,9,1079.3
+city,1162,MG,ervalia,7,1076.83
+city,1163,SP,brotas,12,1073.08
+city,1164,PE,toritama,5,1072.79
+city,1165,RS,capao do leao,4,1072.25
+city,1166,PE,araripina,11,1070.58
+city,1167,GO,acreuna,7,1070.43
+city,1168,MT,confresa,7,1065.65
+city,1169,SP,conchas,8,1064.45
+city,1170,MG,sao joao evangelista,6,1062.76
+city,1171,PR,campina grande do sul,9,1062.57
+city,1172,RJ,sumidouro,10,1060.68
+city,1173,RN,caraubas,3,1059.29
+city,1174,SP,patrocinio paulista,2,1059.2
+city,1175,PR,ibaiti,11,1057.36
+city,1176,MG,pompeu,11,1055.18
+city,1177,SP,pirangi,7,1055.09
+city,1178,RS,frederico westphalen,14,1053.45
+city,1179,MG,catas altas,5,1052.85
+city,1180,AL,santana do mundau,3,1052.8
+city,1181,BA,buerarema,3,1051.8
+city,1182,PR,itapejara d'oeste,6,1049.9
+city,1183,PR,nova prata do iguacu,6,1049.78
+city,1184,SP,engenheiro coelho,12,1049.48
+city,1185,PR,godoy moreira,1,1049.0
+city,1186,RJ,santa maria madalena,7,1046.09
+city,1187,MG,prata,10,1044.58
+city,1188,MS,costa rica,12,1043.66
+city,1189,PI,valenca do piaui,4,1043.0
+city,1190,PB,sousa,7,1042.59
+city,1191,MG,capinopolis,11,1042.18
+city,1192,SP,pedregulho,2,1039.4
+city,1193,PB,alhandra,2,1037.0
+city,1194,CE,cascavel,5,1035.66
+city,1195,RS,arroio dos ratos,9,1034.18
+city,1196,GO,rubiataba,7,1034.09
+city,1197,SP,aguas da prata,10,1028.28
+city,1198,SP,rio das pedras,10,1027.64
+city,1199,SC,ibirama,13,1026.5
+city,1200,RS,jaguarao,8,1025.29
+city,1201,SP,sao sebastiao da grama,4,1024.79
+city,1202,ES,pinheiros,8,1024.32
+city,1203,SP,buritama,9,1024.24
+city,1204,PR,colorado,6,1022.78
+city,1205,SP,cajobi,8,1018.43
+city,1206,PE,lagoa grande,4,1018.36
+city,1207,RJ,japuiba,5,1017.58
+city,1208,SP,oriente,3,1017.27
+city,1209,RS,garibaldi,9,1014.8
+city,1210,MG,mar de espanha,9,1014.72
+city,1211,PA,picarra,1,1014.6
+city,1212,RS,xangri-la,8,1013.58
+city,1213,GO,itaberai,6,1012.08
+city,1214,MG,raposos,11,1009.52
+city,1215,MG,cristina,7,1009.42
+city,1216,RS,bom principio,6,1003.11
+city,1217,GO,serranopolis,3,1002.88
+city,1218,MA,pedreiras,3,1002.69
+city,1219,SP,pilar do sul,12,1002.36
+city,1220,RN,macau,5,998.88
+city,1221,BA,conceicao do coite,9,997.89
+city,1222,SP,taruma,9,997.72
+city,1223,SP,primavera,9,996.78
+city,1224,PI,campo maior,7,993.66
+city,1225,PR,ortigueira,8,993.29
+city,1226,SC,araquari,11,993.25
+city,1227,MS,bonito,8,991.47
+city,1228,BA,itaberaba,9,989.26
+city,1229,MG,sarzedo,18,987.93
+city,1230,MG,sao jose da barra,6,987.14
+city,1231,PE,tabira,5,986.88
+city,1232,GO,cacu,8,982.68
+city,1233,BA,seabra,6,982.5
+city,1234,SP,tarabai,5,982.35
+city,1235,SP,luis antonio,7,980.08
+city,1236,AL,inhapi,2,979.9
+city,1237,BA,santo estevao,5,979.81
+city,1238,RJ,mangaratiba,12,974.84
+city,1239,SP,cosmorama,6,973.98
+city,1240,MG,eugenopolis,5,973.87
+city,1241,MS,rio brilhante,11,972.28
+city,1242,SP,salto de pirapora,12,970.59
+city,1243,ES,sao jose do calcado,6,970.18
+city,1244,PE,lagoa dos gatos,3,969.99
+city,1245,PB,mamanguape,6,969.75
+city,1246,PR,arapoti,9,966.97
+city,1247,MG,fervedouro,8,965.76
+city,1248,MT,sapezal,8,964.82
+city,1249,SP,estiva gerbi,7,964.26
+city,1250,PA,uruara,6,962.4
+city,1251,SP,lucelia,12,961.35
+city,1252,AC,cruzeiro do sul,3,957.79
+city,1253,RS,nova santa rita,5,954.78
+city,1254,PR,munhoz de melo,4,953.89
+city,1255,CE,hidrolandia,7,953.77
+city,1256,MG,aimores,10,951.37
+city,1257,GO,abadiania,1,949.99
+city,1258,MG,fronteira,6,949.66
+city,1259,TO,cristalandia,3,948.69
+city,1260,SP,monte aprazivel,10,948.11
+city,1261,PE,dormentes,2,946.8
+city,1262,SC,benedito novo,6,945.74
+city,1263,SP,cardoso,6,944.81
+city,1264,PE,condado,4,944.8
+city,1265,PR,paicandu,10,943.16
+city,1266,SC,piratuba,5,941.48
+city,1267,SC,palma sola,4,938.8
+city,1268,SP,buri,10,938.32
+city,1269,MA,acailandia,7,937.79
+city,1270,MG,gouveia,4,936.96
+city,1271,RJ,porciuncula,8,936.88
+city,1272,SP,brodowski,9,935.54
+city,1273,SE,sao francisco,3,934.9
+city,1274,MT,campos de julio,6,934.8
+city,1275,SP,vera cruz,9,934.17
+city,1276,MG,poco fundo,8,933.99
+city,1277,SC,canelinha,4,933.94
+city,1278,RS,rosario do sul,14,933.25
+city,1279,CE,taua,10,933.13
+city,1280,PA,concordia do para,3,929.78
+city,1281,PR,figueira,4,928.78
+city,1282,GO,bom jesus,8,928.27
+city,1283,SP,itaju,3,927.8
+city,1284,SP,chavantes,12,926.52
+city,1285,MG,arceburgo,7,924.14
+city,1286,BA,jeremoabo,6,922.08
+city,1287,PE,cabrobo,6,921.79
+city,1288,SP,dourado,8,920.43
+city,1289,PR,pinhao,8,920.28
+city,1290,SP,holambra ii,5,919.68
+city,1291,AL,campo alegre,2,919.1
+city,1292,RS,arroio do sal,7,918.97
+city,1293,RJ,varre-sai,4,918.9
+city,1294,PR,sertanopolis,4,918.8
+city,1295,SP,serrana,13,917.9
+city,1296,CE,morrinhos,4,917.8
+city,1297,PE,lajedo,6,916.27
+city,1298,SC,otacilio costa,5,913.29
+city,1299,BA,mairi,2,913.0
+city,1300,BA,jacaraci,4,911.79
+city,1301,SP,julio mesquita,2,909.99
+city,1302,SP,guapiacu,6,906.98
+city,1303,RS,encruzilhada do sul,8,903.99
+city,1304,ES,alfredo chaves,7,902.71
+city,1305,GO,itaja,3,902.0
+city,1306,SP,pradopolis,10,901.0
+city,1307,RS,candido godoi,1,900.0
+city,1308,CE,bela cruz,4,899.9
+city,1309,MG,grao mogol,3,899.8
+city,1310,RS,balneario pinhal,7,898.57
+city,1311,MG,borda da mata,6,897.53
+city,1312,SP,regente feijo,10,897.01
+city,1313,PI,cocal,7,896.77
+city,1314,SP,areiopolis,3,896.49
+city,1315,GO,crixas,8,893.68
+city,1316,SC,urussanga,10,893.68
+city,1317,PB,juru,1,890.0
+city,1318,MA,barra do corda,7,889.89
+city,1319,SP,irapuru,6,889.48
+city,1320,PB,cabedelo,6,888.95
+city,1321,GO,itaguari,1,887.0
+city,1322,SP,lutecia,1,887.0
+city,1323,MG,jordania,5,886.25
+city,1324,SP,icem,9,885.97
+city,1325,SP,urania,4,885.72
+city,1326,SC,treze tilias,11,885.66
+city,1327,MG,itamonte,10,883.15
+city,1328,SP,sao luis do paraitinga,3,882.49
+city,1329,ES,ecoporanga,8,881.92
+city,1330,SP,taiuva,5,881.54
+city,1331,MG,paraopeba,9,880.67
+city,1332,PE,paudalho,2,878.9
+city,1333,PR,santa fe,5,877.8
+city,1334,SC,capivari de baixo,5,876.89
+city,1335,ES,sao domingos do norte,7,874.4
+city,1336,RS,rolante,9,874.25
+city,1337,MA,coroata,9,873.48
+city,1338,PR,palotina,10,872.76
+city,1339,PR,sao joao,11,872.09
+city,1340,RJ,california da barra,6,871.97
+city,1341,MT,matupa,7,871.17
+city,1342,SC,nova trento,6,870.6
+city,1343,MG,monte santo de minas,9,869.28
+city,1344,BA,macaubas,8,867.47
+city,1345,MG,itaobim,6,866.91
+city,1346,MG,bom jardim de minas,8,866.87
+city,1347,GO,santo antonio do descoberto,5,866.26
+city,1348,MG,conceicao da aparecida,5,866.08
+city,1349,RJ,conservatoria,4,864.09
+city,1350,SP,miracatu,5,863.99
+city,1351,PI,paulistana,3,862.67
+city,1352,PA,goianesia do para,3,861.99
+city,1353,PR,assai,5,861.57
+city,1354,SC,sao joao do sul,2,861.0
+city,1355,BA,barra da estiva,7,860.57
+city,1356,RS,cacapava do sul,5,859.99
+city,1357,CE,quixeramobim,6,859.79
+city,1358,RN,sao goncalo do amarante,7,859.78
+city,1359,RS,nao-me-toque,7,859.68
+city,1360,PR,coronel vivida,11,856.87
+city,1361,MG,bom sucesso,4,856.69
+city,1362,SC,porto belo,9,856.32
+city,1363,MG,brazopolis,6,856.13
+city,1364,GO,goianira,8,853.81
+city,1365,CE,santa quiteria,5,849.67
+city,1366,SC,itapoa,9,849.67
+city,1367,SC,rodeio,7,849.66
+city,1368,PR,faxinal,9,848.05
+city,1369,RN,sao miguel,4,846.86
+city,1370,PR,colonia jordaozinho,2,843.4
+city,1371,GO,inaciolandia,3,842.99
+city,1372,SP,guara,7,842.8
+city,1373,PR,quedas do iguacu,8,842.25
+city,1374,MG,mirai,8,841.81
+city,1375,MG,tres marias,13,840.44
+city,1376,MA,lago da pedra,5,840.37
+city,1377,MT,barra do bugres,4,840.25
+city,1378,CE,santana do cariri,3,839.8
+city,1379,PR,prudentopolis,7,839.09
+city,1380,MG,serro,2,837.89
+city,1381,SP,boa esperanca do sul,11,836.9
+city,1382,MG,alpinopolis,7,836.68
+city,1383,BA,queimadas,4,834.45
+city,1384,SP,capela do alto,3,833.99
+city,1385,RJ,arrozal,3,833.89
+city,1386,MG,cachoeira do campo,2,828.99
+city,1387,MG,formoso,2,828.99
+city,1388,SE,simao dias,7,828.48
+city,1389,CE,lavras da mangabeira,2,827.88
+city,1390,MS,dois irmaos do buriti,3,826.9
+city,1391,MG,conceicao do rio verde,5,825.89
+city,1392,RS,campos borges,3,825.89
+city,1393,PR,cruzeiro do oeste,7,825.39
+city,1394,SP,joanopolis,6,824.6
+city,1395,PR,colonia castrolanda,3,824.03
+city,1396,TO,dianopolis,7,822.95
+city,1397,SP,nuporanga,3,821.8
+city,1398,RN,sao jose de mipibu,3,821.69
+city,1399,PR,guaira,7,820.48
+city,1400,SC,bom jesus,2,819.89
+city,1401,BA,conde,2,819.0
+city,1402,SP,angatuba,8,818.75
+city,1403,RS,chui,5,818.7
+city,1404,GO,mambai,2,816.99
+city,1405,SC,pinhalzinho,9,816.86
+city,1406,RS,sao marcos,9,816.42
+city,1407,SP,borborema,8,816.05
+city,1408,SP,nazare paulista,7,815.64
+city,1409,MG,rio manso,5,815.56
+city,1410,RS,serafina correa,9,813.66
+city,1411,AL,sao miguel dos campos,2,813.36
+city,1412,SP,jacare,8,810.04
+city,1413,RO,extrema,3,809.9
+city,1414,SP,murutinga do sul,2,809.0
+city,1415,BA,itacare,7,808.19
+city,1416,PB,bayeux,7,808.05
+city,1417,PI,bom jesus,3,807.8
+city,1418,MG,alvinopolis,11,807.06
+city,1419,GO,mozarlandia,7,806.4
+city,1420,MG,novo cruzeiro,9,805.78
+city,1421,MG,guaranesia,9,805.58
+city,1422,PR,cambara,9,803.17
+city,1423,RS,candiota,4,802.7
+city,1424,MG,sao goncalo do rio abaixo,6,802.2
+city,1425,GO,itapuranga,6,800.88
+city,1426,GO,santa rita do araguaia,7,800.25
+city,1427,BA,canavieiras,6,799.8
+city,1428,BA,barra do choca,3,799.0
+city,1429,TO,sandolandia,1,799.0
+city,1430,PR,cidade gaucha,5,798.39
+city,1431,RS,tapes,6,797.35
+city,1432,BA,arataca,1,795.0
+city,1433,MG,pecanha,4,794.8
+city,1434,SC,alfredo wagner,2,794.8
+city,1435,SP,igarapava,7,791.09
+city,1436,PI,regeneracao,6,790.97
+city,1437,ES,itarana,3,789.37
+city,1438,CE,sao benedito,4,789.19
+city,1439,MG,candeias,9,788.39
+city,1440,GO,campos belos,7,788.07
+city,1441,RS,julio de castilhos,10,787.54
+city,1442,SP,echapora,2,787.47
+city,1443,PR,mallet,6,786.65
+city,1444,SP,jacupiranga,5,785.8
+city,1445,SC,laurentino,5,782.41
+city,1446,MT,campo verde,10,781.38
+city,1447,SC,sao lourenco do oeste,9,781.38
+city,1448,PR,mambore,8,780.24
+city,1449,MG,datas,1,780.0
+city,1450,RN,santana do serido,2,779.7
+city,1451,SP,vargem grande do sul,12,778.7
+city,1452,MA,icatu,1,778.0
+city,1453,MA,alto parnaiba,5,777.79
+city,1454,MG,tarumirim,4,775.49
+city,1455,RJ,trajano de moraes,8,775.18
+city,1456,RS,tres coroas,6,774.37
+city,1457,RS,portao,10,772.15
+city,1458,SP,piquete,9,771.09
+city,1459,SP,paraiso,5,770.78
+city,1460,PE,aguas belas,6,769.87
+city,1461,MG,jaboticatubas,1,767.3
+city,1462,SP,guaicara,8,767.23
+city,1463,BA,cansancao,7,766.96
+city,1464,PR,salto do lontra,4,766.49
+city,1465,MA,paco do lumiar,7,766.38
+city,1466,MG,lima duarte,6,764.88
+city,1467,SP,igarata,5,764.09
+city,1468,MG,sao pedro dos ferros,4,763.79
+city,1469,SP,santa branca,9,763.76
+city,1470,PE,moreno,5,763.5
+city,1471,PI,amarante,1,760.0
+city,1472,GO,guapo,6,757.89
+city,1473,SP,avanhandava,7,757.68
+city,1474,MG,carbonita,4,755.87
+city,1475,PR,carlopolis,6,755.4
+city,1476,MT,chapada dos guimaraes,4,754.8
+city,1477,GO,planaltina,10,754.24
+city,1478,BA,trancoso,6,754.2
+city,1479,MG,arinos,8,752.07
+city,1480,MS,amambai,6,751.98
+city,1481,MT,alto taquari,3,750.88
+city,1482,MG,matozinhos,12,750.65
+city,1483,SC,ilhota,4,749.14
+city,1484,CE,varjota,4,748.97
+city,1485,BA,tucano,8,748.69
+city,1486,BA,sao felipe,2,747.9
+city,1487,PE,lagoa do carro,2,746.77
+city,1488,RS,getulio vargas,8,746.61
+city,1489,MG,santa rita de caldas,6,746.28
+city,1490,MG,dores do indaia,7,744.57
+city,1491,CE,quixere,2,744.3
+city,1492,MG,pedralva,3,743.97
+city,1493,GO,sao joao d'alianca,3,743.53
+city,1494,PR,nova londrina,9,743.53
+city,1495,PA,santa isabel do para,6,741.77
+city,1496,PR,imbituva,8,740.67
+city,1497,RJ,santa isabel do rio preto,1,739.9
+city,1498,SP,ibira,6,739.83
+city,1499,MG,resplendor,10,739.06
+city,1500,MG,virgem da lapa,3,737.9
+city,1501,PR,porecatu,9,735.42
+city,1502,MG,sao goncalo do para,3,734.9
+city,1503,BA,itajuipe,3,734.49
+city,1504,PR,corbelia,3,733.8
+city,1505,SP,pedro de toledo,8,733.22
+city,1506,RJ,vila muriqui,7,731.76
+city,1507,TO,tocantinopolis,7,731.65
+city,1508,CE,solonopole,2,729.89
+city,1509,PR,floresta,5,729.79
+city,1510,SP,cafelandia,8,729.2
+city,1511,RS,barros cassal,3,729.0
+city,1512,SP,cananeia,8,727.66
+city,1513,MG,bicas,7,727.65
+city,1514,SP,ribeirao bonito,7,727.29
+city,1515,ES,joao neiva,8,724.93
+city,1516,SP,sabino,3,723.0
+city,1517,SP,cabreuva,6,720.6
+city,1518,MT,colniza,3,718.97
+city,1519,GO,piranhas,4,718.79
+city,1520,BA,boninal,2,717.7
+city,1521,RS,cerro largo,7,712.87
+city,1522,MS,alcinopolis,6,711.16
+city,1523,SC,vargem bonita,5,710.59
+city,1524,MA,sao mateus do maranhao,3,710.2
+city,1525,SP,juquia,9,710.08
+city,1526,GO,santa cruz de goias,2,709.0
+city,1527,MA,arari,2,708.8
+city,1528,BA,urandi,2,707.94
+city,1529,SP,taguai,10,707.34
+city,1530,SP,potirendaba,8,707.32
+city,1531,MA,sao bernardo,3,706.79
+city,1532,RO,espigao do oeste,6,706.68
+city,1533,PR,santa cruz de monte castelo,4,706.22
+city,1534,GO,cidade ocidental,8,705.38
+city,1535,BA,ubaira,6,704.79
+city,1536,RS,estacao,5,704.1
+city,1537,BA,maracas,5,703.64
+city,1538,TO,lagoa da confusao,5,699.99
+city,1539,ES,bom jesus do norte,4,699.89
+city,1540,RS,pejucara,4,699.65
+city,1541,MA,matoes do norte,2,698.9
+city,1542,PR,marmeleiro,7,698.44
+city,1543,BA,ipiau,7,697.27
+city,1544,RJ,carapebus,5,696.97
+city,1545,CE,guaiuba,2,695.0
+city,1546,MG,conceicao do para,3,694.99
+city,1547,RS,pedro osorio,3,692.45
+city,1548,BA,morro de sao paulo,1,691.96
+city,1549,BA,andorinha,5,691.1
+city,1550,SC,catanduvas,6,690.79
+city,1551,MG,divisa nova,1,689.9
+city,1552,MA,cantanhede,1,689.0
+city,1553,SC,guabiruba,5,688.78
+city,1554,MA,ze doca,5,688.6
+city,1555,RS,rio pardo,5,687.88
+city,1556,ES,mimoso do sul,9,687.37
+city,1557,SP,santa albertina,7,686.39
+city,1558,PR,terra boa,4,683.79
+city,1559,MG,jaiba,6,683.49
+city,1560,TO,araguatins,5,681.98
+city,1561,MG,tocantins,6,681.38
+city,1562,SP,bilac,7,680.62
+city,1563,MG,rio paranaiba,9,680.27
+city,1564,SC,abelardo luz,6,679.7
+city,1565,PB,cuite,3,678.89
+city,1566,PR,peabiru,4,675.39
+city,1567,SC,rio do campo,4,674.95
+city,1568,SP,taquarivai,3,674.89
+city,1569,SC,sao ludgero,3,673.32
+city,1570,MG,brasilia de minas,9,671.74
+city,1571,RO,alta floresta d'oeste,3,669.89
+city,1572,SC,papanduva,8,669.41
+city,1573,SP,catigua,6,668.57
+city,1574,MS,mundo novo,3,667.99
+city,1575,SC,palmitos,5,667.9
+city,1576,PE,pesqueira,9,667.79
+city,1577,GO,iaciara,3,666.99
+city,1578,RN,itau,2,666.8
+city,1579,MG,muzambinho,9,665.8
+city,1580,MG,caetanopolis,8,664.57
+city,1581,CE,jaguaribe,5,663.98
+city,1582,BA,ruy barbosa,7,662.96
+city,1583,PA,garrafao do norte,3,662.89
+city,1584,MG,piedade de caratinga,7,662.07
+city,1585,GO,anicuns,8,661.93
+city,1586,RO,jaru,6,660.59
+city,1587,BA,medeiros neto,7,660.24
+city,1588,MG,campina verde,10,659.48
+city,1589,PE,tracunhaem,1,659.0
+city,1590,MG,morada nova de minas,3,658.89
+city,1591,MG,marilac,1,657.8
+city,1592,RS,cidreira,5,656.12
+city,1593,BA,livramento de nossa senhora,5,655.54
+city,1594,MG,jequeri,1,655.0
+city,1595,BA,coribe,8,654.97
+city,1596,PE,belem do sao francisco,2,654.5
+city,1597,SC,presidente getulio,6,654.18
+city,1598,BA,itirucu,3,653.28
+city,1599,MA,grajau,5,652.79
+city,1600,PR,guaraci,2,651.9
+city,1601,MG,baldim,2,650.99
+city,1602,MA,santa helena,3,649.7
+city,1603,MA,maioba,2,648.89
+city,1604,CE,acopiara,7,647.67
+city,1605,MG,lagoa formosa,7,647.57
+city,1606,RS,tres cachoeiras,7,646.27
+city,1607,SC,cunha pora,5,645.42
+city,1608,CE,caninde,6,645.38
+city,1609,PR,terra rica,7,644.67
+city,1610,MG,frei inocencio,5,644.29
+city,1611,MG,carmo de minas,3,643.96
+city,1612,SP,cajuru,9,643.76
+city,1613,MA,esperantinopolis,3,640.61
+city,1614,SP,salto grande,1,640.0
+city,1615,SP,maristela,4,639.32
+city,1616,PI,urucui,4,638.97
+city,1617,MG,jequitiba,2,636.9
+city,1618,TO,miranorte,2,635.9
+city,1619,PR,itaperucu,4,635.84
+city,1620,SP,nova europa,8,634.44
+city,1621,BA,madre de deus,7,633.32
+city,1622,RN,jucurutu,4,632.98
+city,1623,MG,conceicao dos ouros,4,632.78
+city,1624,MS,juti,4,631.79
+city,1625,PR,manoel ribas,4,631.65
+city,1626,SP,sao bento do sapucai,7,630.54
+city,1627,MA,cururupu,3,629.26
+city,1628,PE,iati,3,628.99
+city,1629,PR,santa helena,9,628.15
+city,1630,ES,barra de sao francisco,9,627.56
+city,1631,RS,morro reuter,3,627.34
+city,1632,SC,palmeira,3,626.9
+city,1633,MA,viana,5,622.97
+city,1634,CE,alto santo,3,622.89
+city,1635,CE,barro,4,621.89
+city,1636,MS,camapua,6,621.29
+city,1637,MG,belo oriente,5,620.39
+city,1638,MG,monte azul,5,619.9
+city,1639,PR,perola d'oeste,2,619.9
+city,1640,BA,itororo,2,619.2
+city,1641,RS,nova hartz,3,618.88
+city,1642,SE,sao cristovao,7,618.69
+city,1643,MG,mario campos,3,618.64
+city,1644,BA,ribeira do pombal,8,618.19
+city,1645,SP,bofete,5,617.59
+city,1646,MA,maracacume,4,617.18
+city,1647,SP,aracariguama,8,616.88
+city,1648,BA,miguel calmon,5,616.64
+city,1649,MG,virginopolis,7,614.64
+city,1650,MT,jauru,5,613.79
+city,1651,GO,firminopolis,7,613.49
+city,1652,MS,bataguassu,5,613.0
+city,1653,MA,joao lisboa,5,612.89
+city,1654,MG,nepomuceno,9,610.94
+city,1655,PR,ivai,2,610.77
+city,1656,GO,jaragua,7,610.67
+city,1657,SE,graccho cardoso,1,610.0
+city,1658,RS,santo cristo,7,609.45
+city,1659,PA,breves,1,609.0
+city,1660,SC,anitapolis,2,608.99
+city,1661,SP,colina,9,608.68
+city,1662,GO,bela vista de goias,7,608.66
+city,1663,MG,juatuba,4,607.9
+city,1664,PE,goiana,9,606.93
+city,1665,SP,lindoia,9,606.03
+city,1666,RJ,avelar,4,606.0
+city,1667,SP,lagoinha,3,605.98
+city,1668,CE,guaraciaba do norte,4,605.15
+city,1669,PE,jupi,2,604.9
+city,1670,BA,conceicao da feira,2,603.99
+city,1671,MG,perdoes,9,603.88
+city,1672,RJ,comendador levy gasparian,7,603.69
+city,1673,PR,capanema,9,602.59
+city,1674,MG,itambacuri,6,601.77
+city,1675,PR,pirai do sul,6,601.29
+city,1676,PI,matias olimpio,1,600.0
+city,1677,SP,lavrinhas,1,599.9
+city,1678,PI,canto do buriti,1,599.5
+city,1679,MG,campanha,7,598.79
+city,1680,PR,vere,3,598.39
+city,1681,MG,rio pardo de minas,5,597.69
+city,1682,SC,pouso redondo,3,597.29
+city,1683,SP,nhandeara,7,595.26
+city,1684,RO,nova mamore,2,594.9
+city,1685,BA,arraial d'ajuda,7,594.42
+city,1686,RS,lavras do sul,3,593.8
+city,1687,BA,sobradinho,5,592.69
+city,1688,SP,fernando prestes,6,591.48
+city,1689,SC,petrolandia,5,589.85
+city,1690,SP,paulo de faria,5,588.58
+city,1691,BA,coronel joao sa,3,587.99
+city,1692,SC,passo de torres,7,587.99
+city,1693,PR,morretes,3,587.98
+city,1694,MG,lagoa dourada,5,586.78
+city,1695,CE,senador pompeu,4,585.94
+city,1696,MA,buriticupu,4,585.78
+city,1697,PE,custodia,5,584.88
+city,1698,RJ,raposo,3,584.7
+city,1699,SC,seara,5,582.87
+city,1700,SP,morungaba,7,582.69
+city,1701,SP,uchoa,3,582.64
+city,1702,CE,marco,3,582.6
+city,1703,SP,bananal,5,582.25
+city,1704,PR,ubirata,7,582.18
+city,1705,SE,capela,3,580.94
+city,1706,SP,santa cruz das palmeiras,9,580.59
+city,1707,RS,vera cruz,4,579.98
+city,1708,PB,sao bento,3,579.89
+city,1709,MG,medina,6,579.19
+city,1710,PI,sao jose do divino,1,579.0
+city,1711,PE,jaqueira,3,578.99
+city,1712,MG,santa cruz de minas,5,578.89
+city,1713,AL,tanque d'arca,2,578.0
+city,1714,RS,anta gorda,4,577.7
+city,1715,RS,horizontina,7,576.54
+city,1716,PR,nova aurora,3,575.89
+city,1717,MG,aguas vermelhas,3,574.58
+city,1718,RN,macaiba,5,574.44
+city,1719,RS,candelaria,4,573.39
+city,1720,PE,sirinhaem,5,571.88
+city,1721,MT,nova mutum,5,571.38
+city,1722,MG,sapucai-mirim,4,569.79
+city,1723,RS,sao jeronimo,7,569.75
+city,1724,SP,guaranta,5,569.29
+city,1725,MA,sao bento,2,569.0
+city,1726,RJ,ipiabas,4,568.87
+city,1727,RS,soledade,5,568.79
+city,1728,MG,alfredo vasconcelos,3,567.99
+city,1729,PE,timbauba,7,567.67
+city,1730,RJ,silva jardim,4,567.59
+city,1731,AL,barra de santo antonio,2,567.0
+city,1732,PA,hidreletrica tucurui,3,564.78
+city,1733,RS,porto xavier,5,564.46
+city,1734,MG,padre carvalho,1,563.0
+city,1735,AL,rio largo,6,562.71
+city,1736,PR,terra roxa,3,561.07
+city,1737,PR,paulo frontin,5,560.9
+city,1738,SC,campo ere,7,560.6
+city,1739,SP,paranapanema,11,560.45
+city,1740,ES,marechal floriano,5,559.64
+city,1741,PB,desterro,1,559.0
+city,1742,SE,nossa senhora das dores,1,559.0
+city,1743,CE,paraipaba,5,558.97
+city,1744,CE,itaitinga,3,558.9
+city,1745,RJ,rio das flores,6,558.68
+city,1746,RS,irai,2,557.89
+city,1747,RS,sao valentim,3,557.89
+city,1748,BA,morro do chapeu,7,557.57
+city,1749,MG,ibiai,3,556.89
+city,1750,GO,parauna,4,556.88
+city,1751,PR,jesuitas,4,556.55
+city,1752,SP,rafard,5,556.4
+city,1753,GO,castelandia,5,554.98
+city,1754,RS,antonio prado,5,554.2
+city,1755,RS,barra do ribeiro,5,553.78
+city,1756,PI,oeiras,6,553.44
+city,1757,MA,itapecuru mirim,4,552.97
+city,1758,BA,rio do pires,4,552.8
+city,1759,SP,rifaina,2,552.8
+city,1760,CE,paracuru,4,550.89
+city,1761,BA,uibai,4,549.98
+city,1762,RJ,sapucaia,4,548.75
+city,1763,MT,nova bandeirantes,4,548.51
+city,1764,RS,sao jose do norte,7,548.5
+city,1765,BA,capim grosso,5,547.89
+city,1766,SP,apiai,6,547.57
+city,1767,PE,surubim,5,546.87
+city,1768,GO,orizona,6,546.81
+city,1769,PR,teixeira soares,1,545.69
+city,1770,RS,sao sepe,6,544.35
+city,1771,MG,jeceaba,6,544.23
+city,1772,SP,cristais paulista,4,543.78
+city,1773,RS,pinheiro machado,5,542.89
+city,1774,RS,roque gonzales,5,542.88
+city,1775,SP,orindiuva,5,541.78
+city,1776,SP,guaracai,5,541.49
+city,1777,RJ,sao sebastiao do paraiba,1,540.0
+city,1778,MT,pedra preta,4,539.89
+city,1779,RS,catuipe,4,539.8
+city,1780,RS,campo novo,2,539.79
+city,1781,SP,sales oliveira,6,538.15
+city,1782,PI,piripiri,7,537.28
+city,1783,MG,rio novo,4,536.79
+city,1784,BA,iguai,2,535.99
+city,1785,RS,cristal,3,533.0
+city,1786,MG,francisco sa,3,532.8
+city,1787,PR,pitanga,3,532.7
+city,1788,ES,rio novo do sul,6,531.68
+city,1789,SP,ariranha,5,531.49
+city,1790,BA,posto da mata,4,530.98
+city,1791,BA,cacule,3,529.78
+city,1792,GO,vianopolis,3,529.67
+city,1793,BA,tanhacu,4,528.78
+city,1794,MS,sao gabriel do oeste,7,526.72
+city,1795,MG,canapolis,5,525.8
+city,1796,PR,iguaracu,2,525.7
+city,1797,PA,curuca,3,524.7
+city,1798,PE,ilha de itamaraca,4,524.44
+city,1799,BA,euclides da cunha,5,524.18
+city,1800,MG,guimarania,4,523.9
+city,1801,MA,fortuna,3,523.89
+city,1802,RN,santa cruz,4,522.74
+city,1803,RS,sao francisco de paula,5,520.79
+city,1804,CE,horizonte,5,519.99
+city,1805,AL,mar vermelho,2,519.98
+city,1806,PR,campina da lagoa,2,519.7
+city,1807,SP,bady bassitt,6,517.8
+city,1808,MT,araputanga,4,517.45
+city,1809,BA,ubaitaba,4,517.23
+city,1810,PE,gloria do goita,2,516.99
+city,1811,PR,ivaipora,7,516.75
+city,1812,BA,santa cruz cabralia,5,515.88
+city,1813,PE,arcoverde,5,515.8
+city,1814,PR,bela vista do paraiso,3,515.49
+city,1815,MG,lajinha,3,515.07
+city,1816,MG,rio acima,8,513.66
+city,1817,MG,rio piracicaba,4,512.75
+city,1818,PE,limoeiro,7,511.59
+city,1819,SP,analandia,4,511.03
+city,1820,PR,xambre,2,511.0
+city,1821,MG,tiradentes,4,510.86
+city,1822,TO,colinas do tocantins,3,510.5
+city,1823,SC,ipora do oeste,6,509.85
+city,1824,ES,conceicao do castelo,5,507.83
+city,1825,MT,denise,2,507.0
+city,1826,SP,valparaiso,8,506.92
+city,1827,MG,pote,3,506.9
+city,1828,SC,santa cecilia,4,505.79
+city,1829,RJ,tangua,6,504.88
+city,1830,SP,eldorado,5,504.77
+city,1831,BA,milagres,2,502.54
+city,1832,MG,guarara,2,501.99
+city,1833,MA,urbano santos,5,501.79
+city,1834,SC,sao carlos,5,500.38
+city,1835,RJ,cardoso moreira,6,500.02
+city,1836,BA,jiquirica,1,499.99
+city,1837,SC,vargeao,1,499.9
+city,1838,SP,palestina,10,499.55
+city,1839,MG,sao tiago,5,499.27
+city,1840,RS,jaquirana,1,499.0
+city,1841,PR,lobato,3,498.54
+city,1842,PR,barbosa ferraz,3,497.9
+city,1843,CE,aracoiaba,3,497.8
+city,1844,MG,mateus leme,8,497.38
+city,1845,SC,maravilha,9,497.17
+city,1846,BA,potiragua,7,495.97
+city,1847,BA,ipupiara,1,495.0
+city,1848,PR,altonia,3,494.9
+city,1849,SP,general salgado,6,493.59
+city,1850,PR,florestopolis,3,492.7
+city,1851,PR,ribeirao claro,5,492.69
+city,1852,MG,matipo,4,491.19
+city,1853,GO,nova aurora,1,490.0
+city,1854,MG,caldas,5,489.7
+city,1855,RJ,sao sebastiao do alto,4,488.98
+city,1856,PR,senges,5,487.39
+city,1857,SC,sao jose do cedro,5,486.59
+city,1858,PE,barra de guabiraba,2,486.4
+city,1859,MG,pirapetinga,7,486.39
+city,1860,ES,muqui,4,485.48
+city,1861,SE,barra dos coqueiros,3,484.82
+city,1862,RJ,quatis,5,483.69
+city,1863,MG,teixeiras,6,483.58
+city,1864,PA,carajas,4,483.22
+city,1865,RS,tenente portela,3,482.79
+city,1866,MA,pindare mirim,3,481.9
+city,1867,MG,carai,6,481.87
+city,1868,PA,breu branco,3,481.74
+city,1869,MG,pedrinopolis,3,481.01
+city,1870,PE,feira nova,5,480.78
+city,1871,MA,pio xii,1,479.99
+city,1872,CE,penaforte,2,479.89
+city,1873,SP,guaraci,2,479.8
+city,1874,SP,itapirapua paulista,2,479.8
+city,1875,BA,cachoeira,4,479.79
+city,1876,BA,itarantim,3,478.97
+city,1877,MG,alto caparao,2,478.9
+city,1878,RJ,sao jose de uba,3,478.89
+city,1879,AL,colonia leopoldina,2,477.98
+city,1880,CE,carius,3,477.88
+city,1881,PE,amaraji,2,476.89
+city,1882,PA,capanema,3,475.98
+city,1883,PB,paulista,1,475.6
+city,1884,PR,paula freitas,1,474.9
+city,1885,MG,sao joao do manteninha,3,474.89
+city,1886,GO,edeia,4,472.9
+city,1887,SP,itobi,7,472.68
+city,1888,RN,santo antonio,1,471.8
+city,1889,AL,belem,2,469.99
+city,1890,SC,rio fortuna,3,469.39
+city,1891,SP,presidente bernardes,5,466.86
+city,1892,GO,alexania,5,466.67
+city,1893,MS,bela vista,3,466.38
+city,1894,SP,severinia,5,466.13
+city,1895,RO,rolim de moura,7,465.05
+city,1896,PI,sao miguel do tapuio,2,465.0
+city,1897,RN,nova cruz,3,462.88
+city,1898,PR,rio bonito do iguacu,4,462.8
+city,1899,PR,areia branca dos assis,3,462.54
+city,1900,MG,santa maria de itabira,4,462.3
+city,1901,MG,sao joao da ponte,1,461.84
+city,1902,CE,granja,5,460.68
+city,1903,RS,nova petropolis,8,459.89
+city,1904,GO,itapirapua,2,459.8
+city,1905,MG,carmo da mata,6,459.7
+city,1906,SP,tupi paulista,6,459.41
+city,1907,MG,tumiritinga,1,459.0
+city,1908,SP,magda,2,458.99
+city,1909,MG,cabo verde,3,458.79
+city,1910,SP,cedral,6,458.34
+city,1911,MG,campos gerais,4,457.16
+city,1912,CE,trairi,2,457.0
+city,1913,MG,congonhal,4,455.84
+city,1914,RN,acu,2,455.59
+city,1915,MG,santa maria do suacui,2,454.9
+city,1916,PE,floresta,6,454.58
+city,1917,MG,cachoeira de minas,6,454.5
+city,1918,RS,entre-ijuis,3,454.5
+city,1919,MG,caputira,2,454.28
+city,1920,CE,icapui,5,454.25
+city,1921,CE,caririacu,2,454.0
+city,1922,MG,conquista,6,453.88
+city,1923,RS,sananduva,6,453.77
+city,1924,SP,ribeirao branco,2,452.99
+city,1925,SC,praia grande,4,452.74
+city,1926,RS,dom feliciano,5,452.05
+city,1927,BA,fatima,2,451.9
+city,1928,GO,cachoeira alta,6,451.76
+city,1929,GO,rianapolis,4,451.68
+city,1930,PA,vila dos cabanos,4,451.23
+city,1931,SC,sao martinho,2,451.0
+city,1932,CE,boa viagem,3,450.99
+city,1933,MA,tutoia,2,449.89
+city,1934,MT,dom aquino,3,449.8
+city,1935,BA,pintadas,2,449.8
+city,1936,RJ,engenheiro paulo de frontin,6,449.12
+city,1937,MG,itueta,2,448.89
+city,1938,BA,mutuipe,4,448.79
+city,1939,CE,baturite,3,447.97
+city,1940,SE,poco verde,4,447.8
+city,1941,RN,jardim do serido,3,445.9
+city,1942,PE,sao jose do egito,4,444.7
+city,1943,SP,quadra,3,443.9
+city,1944,GO,bonfinopolis,2,441.87
+city,1945,SP,areias,3,441.86
+city,1946,PR,cruz machado,3,441.77
+city,1947,MG,limeira do oeste,2,441.7
+city,1948,PB,solanea,1,440.0
+city,1949,PB,rio tinto,2,439.9
+city,1950,BA,una,4,437.88
+city,1951,SP,dobrada,2,437.5
+city,1952,RO,ouro preto do oeste,4,437.49
+city,1953,MG,inhapim,7,436.35
+city,1954,RS,palmares do sul,5,435.77
+city,1955,SC,corupa,4,434.65
+city,1956,ES,apiaca,6,434.28
+city,1957,MG,minas novas,4,433.77
+city,1958,PR,bituruna,5,433.38
+city,1959,AL,pindoba,2,432.0
+city,1960,PR,cambira,2,432.0
+city,1961,PR,vera cruz do oeste,3,431.56
+city,1962,PR,kalore,2,429.99
+city,1963,RS,boa vista do cadeado,1,429.98
+city,1964,PR,araruna,4,429.97
+city,1965,RS,montauri,2,429.89
+city,1966,MG,ipiacu,3,429.88
+city,1967,MA,carolina,2,429.8
+city,1968,BA,arembepe,2,429.7
+city,1969,DF,taguatinga,4,429.1
+city,1970,PE,serrita,2,428.9
+city,1971,RS,nova palma,2,428.9
+city,1972,MG,cachoeira de pajeu,3,428.8
+city,1973,MS,bodoquena,2,428.0
+city,1974,SC,dionisio cerqueira,3,428.0
+city,1975,PE,sao joao,1,427.0
+city,1976,SP,ibirarema,5,426.88
+city,1977,MA,pinheiro,4,426.8
+city,1978,PR,santa isabel do ivai,3,425.9
+city,1979,BA,ibicarai,5,424.88
+city,1980,MA,alcantara,1,424.8
+city,1981,PR,sao pedro do ivai,3,424.74
+city,1982,SC,ponte serrada,3,423.9
+city,1983,BA,itabela,4,423.89
+city,1984,MG,gameleiras,3,423.89
+city,1985,MG,luminarias,3,423.8
+city,1986,ES,mantenopolis,4,423.79
+city,1987,MG,sao geraldo,4,423.78
+city,1988,SP,roseira,5,423.68
+city,1989,SC,nova veneza,3,422.89
+city,1990,SP,torrinha,6,422.67
+city,1991,PI,castelo do piaui,2,422.6
+city,1992,SP,pauliceia,2,421.27
+city,1993,SP,pedrinhas paulista,4,420.87
+city,1994,MG,maravilhas,4,420.81
+city,1995,CE,sao goncalo do amarante,5,420.77
+city,1996,MG,mato verde,3,420.43
+city,1997,SE,pinhao,1,420.0
+city,1998,BA,nazare,3,419.84
+city,1999,SE,poco redondo,1,419.8
+city,2000,GO,sanclerlandia,4,419.79
+city,2001,MT,cocalinho,4,418.87
+city,2002,SC,salto veloso,4,418.8
+city,2003,MG,cristalia,3,418.7
+city,2004,PR,rio branco do sul,6,418.57
+city,2005,MT,alto boa vista,5,418.0
+city,2006,BA,gandu,4,417.7
+city,2007,PE,caraiba,2,416.89
+city,2008,BA,baianopolis,2,416.3
+city,2009,MG,pedra azul,5,416.12
+city,2010,MG,palma,4,415.89
+city,2011,PE,jatoba,3,415.3
+city,2012,MG,martinho campos,2,415.2
+city,2013,MG,bandeira do sul,2,414.9
+city,2014,MG,irai de minas,2,414.89
+city,2015,PI,esperantina,4,414.66
+city,2016,RJ,travessao,4,414.09
+city,2017,ES,arace,4,413.4
+city,2018,MG,presidente olegario,6,412.91
+city,2019,PE,santa maria da boa vista,2,412.08
+city,2020,PR,alto piquiri,1,412.0
+city,2021,PR,astorga,7,411.77
+city,2022,ES,dores do rio preto,4,411.76
+city,2023,RS,sao jose do ouro,5,411.38
+city,2024,PI,bertolinia,1,411.0
+city,2025,PE,brejo da madre de deus,4,410.8
+city,2026,BA,lagoa real,1,410.0
+city,2027,MT,porto alegre do norte,1,410.0
+city,2028,AC,senador guiomard,2,409.98
+city,2029,BA,jucurucu,2,409.98
+city,2030,RS,aurea,2,409.5
+city,2031,MG,rodeiro,3,409.4
+city,2032,SC,mondai,2,409.0
+city,2033,SP,narandiba,2,408.98
+city,2034,SP,santa cruz da conceicao,4,408.9
+city,2035,MT,terra nova do norte,3,408.8
+city,2036,RN,portalegre,2,408.8
+city,2037,MG,martins soares,6,408.79
+city,2038,PR,japura,5,408.5
+city,2039,PA,bom jesus do tocantins,3,407.9
+city,2040,SP,joao ramalho,3,407.89
+city,2041,PR,capitao leonidas marques,5,407.78
+city,2042,BA,paramirim,5,407.68
+city,2043,ES,itaipava,4,406.84
+city,2044,MG,santo antonio do jacinto,7,406.59
+city,2045,SP,silveiras,3,406.5
+city,2046,RJ,glicerio,2,405.99
+city,2047,PA,capitao poco,3,405.38
+city,2048,GO,pontalina,2,405.0
+city,2049,BA,rodelas,3,404.9
+city,2050,ES,itaoca,2,404.9
+city,2051,RS,sao paulo das missoes,2,404.87
+city,2052,SP,panorama,5,404.39
+city,2053,PA,tucuma,3,404.25
+city,2054,RJ,werneck,2,403.89
+city,2055,MG,jacui,4,403.74
+city,2056,RO,nova brasilandia d'oeste,2,402.8
+city,2057,SC,lontras,3,402.5
+city,2058,MG,bom repouso,4,402.29
+city,2059,PR,general carneiro,5,401.48
+city,2060,SP,brauna,5,400.79
+city,2061,PE,ipubi,3,400.47
+city,2062,BA,sao sebastiao do passe,5,399.89
+city,2063,RS,mata,1,399.85
+city,2064,RO,sao miguel do guapore,4,399.44
+city,2065,BA,ibitira,1,399.0
+city,2066,PA,itupiranga,1,399.0
+city,2067,SP,embauba,1,399.0
+city,2068,RN,sao miguel do gostoso,2,398.9
+city,2069,PR,nova santa rosa,4,398.88
+city,2070,SP,riolandia,3,398.8
+city,2071,BA,ituacu,3,398.5
+city,2072,SP,clementina,4,397.54
+city,2073,RO,machadinho d'oeste,3,396.98
+city,2074,BA,candido sales,3,396.79
+city,2075,SP,elias fausto,5,396.4
+city,2076,RO,seringueiras,2,395.99
+city,2077,RS,erval grande,2,395.9
+city,2078,MA,capinzal do norte,2,395.0
+city,2079,BA,uaua,3,393.98
+city,2080,RS,santo antonio das missoes,4,393.89
+city,2081,MT,guaranta do norte,5,393.87
+city,2082,SC,balneario barra do sul,4,393.3
+city,2083,SC,balneario rincao,3,393.0
+city,2084,MG,piedade dos gerais,3,392.88
+city,2085,PA,cameta,4,392.8
+city,2086,PA,santana do araguaia,2,392.8
+city,2087,CE,jardim,2,392.65
+city,2088,MG,dom silverio,4,392.24
+city,2089,MG,chapada gaucha,4,391.69
+city,2090,PR,diamante do norte,5,391.25
+city,2091,BA,iraquara,5,390.8
+city,2092,PR,carambei,3,390.8
+city,2093,CE,amanari,1,390.0
+city,2094,SC,governador celso ramos,3,389.97
+city,2095,PR,alto parana,2,389.9
+city,2096,SP,tabatinga,5,389.69
+city,2097,MG,confins,1,389.0
+city,2098,CE,ipaporanga,2,388.9
+city,2099,MG,sao felix de minas,1,388.9
+city,2100,PB,pitimbu,1,388.9
+city,2101,SP,santa lucia,3,388.89
+city,2102,MG,ibiraci,3,388.8
+city,2103,MG,sao romao,5,388.49
+city,2104,GO,agua limpa,1,388.0
+city,2105,BA,piritiba,5,387.79
+city,2106,PR,florai,2,387.39
+city,2107,RS,nova bassano,4,387.24
+city,2108,MG,capitolio,5,386.89
+city,2109,MT,diamantino,7,386.49
+city,2110,BA,rio real,3,386.0
+city,2111,PR,guaraniacu,5,385.97
+city,2112,GO,campos verdes,1,385.6
+city,2113,AP,oiapoque,1,385.0
+city,2114,GO,vicentinopolis,2,384.8
+city,2115,MG,munhoz,4,384.67
+city,2116,MT,reserva do cabacal,2,383.9
+city,2117,PR,rio azul,5,383.7
+city,2118,MG,iapu,4,383.15
+city,2119,SC,ibiam,4,382.99
+city,2120,SE,propria,3,382.89
+city,2121,PR,ceu azul,7,382.56
+city,2122,RJ,rio claro,3,380.98
+city,2123,MS,nova alvorada do sul,3,380.85
+city,2124,MG,juruaia,6,380.78
+city,2125,MG,virgolandia,2,380.0
+city,2126,SP,irape,2,379.98
+city,2127,AL,anadia,2,379.89
+city,2128,CE,ipu,4,379.88
+city,2129,SC,balneario arroio do silva,4,379.88
+city,2130,BA,bonito,2,378.8
+city,2131,MG,manga,3,378.8
+city,2132,RS,tupancireta,4,378.77
+city,2133,AL,mata grande,2,378.65
+city,2134,MT,juara,5,378.49
+city,2135,MG,cruzilia,4,377.9
+city,2136,RN,apodi,3,377.89
+city,2137,SP,sud mennucci,5,377.87
+city,2138,SP,colombia,5,377.72
+city,2139,GO,joviania,5,376.97
+city,2140,MG,santo antonio do amparo,4,376.72
+city,2141,MA,cidelandia,1,375.96
+city,2142,RS,tucunduva,3,374.99
+city,2143,PE,passira,1,374.98
+city,2144,MG,chapada do norte,2,373.9
+city,2145,SP,adolfo,5,373.8
+city,2146,MG,campos altos,5,373.68
+city,2147,ES,itapemirim,4,372.7
+city,2148,MG,mendes pimentel,5,372.69
+city,2149,BA,amelia rodrigues,3,372.39
+city,2150,SP,valentim gentil,3,372.03
+city,2151,RS,cambara do sul,1,372.0
+city,2152,SC,aurora,2,371.9
+city,2153,BA,caldas do jorro,1,370.0
+city,2154,CE,aquiraz,1,370.0
+city,2155,TO,bandeirantes do tocantins,2,369.98
+city,2156,GO,indiara,4,369.91
+city,2157,BA,antonio cardoso,2,369.89
+city,2158,BA,remanso,5,369.69
+city,2159,CE,altaneira,2,369.6
+city,2160,MG,pingo-d'agua,1,369.48
+city,2161,PE,inaja,2,369.4
+city,2162,PR,centenario do sul,4,369.13
+city,2163,PR,quitandinha,2,368.9
+city,2164,SP,pindorama,2,368.9
+city,2165,AL,paulo jacinto,2,368.89
+city,2166,BA,itambe,3,368.6
+city,2167,TO,conceicao do tocantins,3,367.97
+city,2168,CE,aurora,3,367.69
+city,2169,MG,santa rita de minas,3,367.67
+city,2170,MG,francisco badaro,3,367.46
+city,2171,PE,canhotinho,2,367.0
+city,2172,ES,agua doce do norte,4,365.48
+city,2173,MG,guidoval,2,364.9
+city,2174,PR,santa tereza do oeste,3,364.9
+city,2175,SC,rio do oeste,3,364.89
+city,2176,RJ,santanesia,4,364.5
+city,2177,MG,itau de minas,5,364.45
+city,2178,RN,acari,1,364.0
+city,2179,ES,pedro canario,5,363.79
+city,2180,PR,japira,3,363.79
+city,2181,MG,itinga,3,363.5
+city,2182,RS,maximiliano de almeida,3,363.49
+city,2183,MG,madre de deus de minas,3,362.96
+city,2184,MG,santa margarida,2,362.9
+city,2185,PE,camocim de sao felix,2,362.9
+city,2186,MG,piedade do rio grande,3,362.78
+city,2187,PR,maripa,3,361.97
+city,2188,MA,barreirinhas,4,361.42
+city,2189,PR,reboucas,6,361.27
+city,2190,AL,junqueiro,2,360.89
+city,2191,PR,candido de abreu,4,360.8
+city,2192,BA,ponto novo,1,360.0
+city,2193,RO,alvorada d'oeste,1,359.98
+city,2194,MG,sao joao batista do gloria,3,359.6
+city,2195,CE,chorozinho,1,359.0
+city,2196,MG,abadia dos dourados,3,358.9
+city,2197,MG,taquaracu de minas,2,358.0
+city,2198,SP,alvaro de carvalho,2,358.0
+city,2199,PE,afranio,2,357.9
+city,2200,SP,ribeirao do sul,3,357.9
+city,2201,MT,peixoto de azevedo,4,357.7
+city,2202,BA,morpara,2,357.12
+city,2203,MG,goncalves,3,356.9
+city,2204,SP,indiapora,3,356.67
+city,2205,SP,sales,5,356.52
+city,2206,BA,caravelas,3,356.4
+city,2207,PR,tapejara,2,355.9
+city,2208,TO,taguatinga,3,355.79
+city,2209,SC,tangara,1,354.9
+city,2210,RS,jari,4,354.8
+city,2211,RS,redentora,3,354.59
+city,2212,SP,florida paulista,4,353.79
+city,2213,PR,planalto,4,353.7
+city,2214,SP,quintana,4,353.0
+city,2215,CE,sucesso,3,352.9
+city,2216,PA,rio maria,3,352.88
+city,2217,ES,fundao,4,352.8
+city,2218,GO,caiaponia,4,352.78
+city,2219,PR,sao jorge do ivai,1,352.52
+city,2220,MG,montalvania,3,352.2
+city,2221,RS,capela de santana,2,352.0
+city,2222,SP,itapura,6,351.87
+city,2223,MG,serra dos aimores,5,351.82
+city,2224,SP,tres fronteiras,5,350.39
+city,2225,BA,ibipitanga,2,349.98
+city,2226,AL,marechal deodoro,1,349.9
+city,2227,AL,paripueira,1,349.9
+city,2228,MA,bequimao,1,349.9
+city,2229,RS,boa vista das missoes,1,349.9
+city,2230,TO,natividade,1,349.9
+city,2231,RJ,governador portela,4,349.8
+city,2232,CE,arneiroz,2,349.6
+city,2233,MG,sao joao do paraiso,4,349.5
+city,2234,SP,taciba,2,348.98
+city,2235,BA,carinhanha,2,348.9
+city,2236,PR,tomazina,3,348.8
+city,2237,CE,forquilha,4,348.47
+city,2238,ES,sao roque do canaa,5,348.0
+city,2239,PA,augusto correa,3,347.99
+city,2240,SC,massaranduba,3,347.86
+city,2241,MG,bandeira,3,347.71
+city,2242,SP,moncoes,2,346.98
+city,2243,MA,governador eugenio barros,1,346.32
+city,2244,MG,serrania,2,345.89
+city,2245,PR,moreira sales,3,345.67
+city,2246,GO,ouvidor,1,345.0
+city,2247,MG,serra azul de minas,2,344.99
+city,2248,MG,tombos,4,344.79
+city,2249,CE,aratuba,2,343.9
+city,2250,SP,indiana,3,343.89
+city,2251,PA,dom eliseu,5,343.87
+city,2252,SP,pongai,4,343.8
+city,2253,SP,timburi,3,343.3
+city,2254,PE,sertania,4,343.29
+city,2255,MG,monte verde,3,343.1
+city,2256,SC,ascurra,4,342.6
+city,2257,PB,imaculada,3,340.89
+city,2258,MG,cambuquira,5,340.76
+city,2259,BA,iacu,4,340.7
+city,2260,RS,santa clara do sul,2,339.99
+city,2261,CE,pacuja,1,339.95
+city,2262,GO,nova veneza,4,339.95
+city,2263,CE,apuiares,2,339.89
+city,2264,MG,itacarambi,3,339.79
+city,2265,MT,nova lacerda,1,339.74
+city,2266,RN,carnaubais,2,339.0
+city,2267,MG,coroaci,2,338.9
+city,2268,RJ,tocos,2,338.9
+city,2269,PR,jundiai do sul,3,337.97
+city,2270,MG,sao domingos do prata,4,337.89
+city,2271,SP,nipoa,2,337.8
+city,2272,SP,jumirim,3,337.6
+city,2273,RS,arroio grande,3,336.77
+city,2274,SP,tejupa,3,335.18
+city,2275,GO,palmeiras de goias,3,334.8
+city,2276,SP,macedonia,4,334.21
+city,2277,CE,milagres,2,334.0
+city,2278,SP,glicerio,2,333.99
+city,2279,MA,dom pedro,3,333.77
+city,2280,AL,satuba,2,333.73
+city,2281,TO,xambioa,3,333.68
+city,2282,PR,santa monica,2,332.88
+city,2283,SC,guaruja do sul,4,331.44
+city,2284,PE,cumaru,2,330.99
+city,2285,PR,pien,4,330.4
+city,2286,PB,belem,1,330.0
+city,2287,RS,constantina,1,330.0
+city,2288,CE,monsenhor tabosa,3,329.8
+city,2289,BA,tanque novo,3,329.59
+city,2290,SP,iacanga,6,329.39
+city,2291,SP,jambeiro,4,329.26
+city,2292,PI,uniao,1,329.0
+city,2293,RS,hulha negra,1,329.0
+city,2294,PR,santa terezinha de itaipu,3,328.94
+city,2295,MT,arenapolis,2,328.85
+city,2296,MG,sao goncalo do rio preto,3,328.19
+city,2297,PA,nova ipixuna,1,328.0
+city,2298,PR,ribeirao do pinhal,5,328.0
+city,2299,MG,jesuania,5,327.98
+city,2300,SP,bento de abreu,2,327.98
+city,2301,SP,lavinia,4,326.8
+city,2302,RN,pendencias,2,326.5
+city,2303,RN,goianinha,3,325.3
+city,2304,BA,botupora,1,325.0
+city,2305,BA,pedrao,1,325.0
+city,2306,BA,serrolandia,2,325.0
+city,2307,CE,jucas,1,325.0
+city,2308,MG,vieiras,1,325.0
+city,2309,RN,montanhas,1,325.0
+city,2310,MG,tabuleiro,2,324.89
+city,2311,SP,arapei,2,324.89
+city,2312,MT,campinapolis,3,324.86
+city,2313,BA,barra do mendes,3,323.99
+city,2314,RS,sobradinho,3,323.9
+city,2315,BA,utinga,3,323.89
+city,2316,AL,porto calvo,2,323.39
+city,2317,RS,sao jose do hortencio,2,322.89
+city,2318,BA,cordeiros,1,322.75
+city,2319,MG,campestre,3,321.7
+city,2320,MA,sucupira do norte,2,319.9
+city,2321,MT,juruena,3,319.9
+city,2322,RS,caibate,1,319.9
+city,2323,AL,igaci,2,319.89
+city,2324,PR,santa izabel do oeste,2,319.89
+city,2325,GO,fazenda nova,4,319.79
+city,2326,MG,carmo da cachoeira,4,319.44
+city,2327,SP,palmeira d'oeste,5,319.18
+city,2328,PI,eliseu martins,3,318.98
+city,2329,AP,laranjal do jari,2,318.8
+city,2330,PR,joaquim tavora,3,317.98
+city,2331,SC,ita,3,317.89
+city,2332,MG,rio casca,5,317.43
+city,2333,ES,sooretama,5,317.36
+city,2334,BA,serra do ramalho,4,317.09
+city,2335,MG,sabinopolis,5,317.08
+city,2336,MG,dona euzebia,2,316.89
+city,2337,PE,ribeirao,4,316.4
+city,2338,MG,piranga,4,316.19
+city,2339,ES,iconha,5,315.74
+city,2340,MA,bacuri,3,315.42
+city,2341,SC,tunapolis,1,315.39
+city,2342,MA,coelho neto,3,314.9
+city,2343,TO,sitio novo do tocantins,2,314.9
+city,2344,MG,belo vale,3,313.8
+city,2345,MG,conceicao das pedras,4,313.59
+city,2346,MA,olho d'agua das cunhas,2,312.99
+city,2347,SC,rancho queimado,2,312.89
+city,2348,BA,itatim,3,312.69
+city,2349,PR,santa mariana,4,311.25
+city,2350,SP,sao jose da bela vista,3,310.84
+city,2351,MG,soledade de minas,5,309.94
+city,2352,MA,sao pedro da agua branca,1,309.9
+city,2353,AL,feliz deserto,2,309.89
+city,2354,MG,sao tomas de aquino,3,309.8
+city,2355,PE,tuparetama,3,309.8
+city,2356,SC,monte carlo,3,309.5
+city,2357,RS,sertao,3,309.49
+city,2358,BA,vereda,2,309.4
+city,2359,BA,pocoes,2,308.99
+city,2360,PR,mariluz,2,308.99
+city,2361,BA,curaca,3,308.9
+city,2362,SC,nova itaberaba,2,308.89
+city,2363,PR,reserva,3,308.6
+city,2364,MG,itanhomi,4,308.55
+city,2365,MG,volta grande,4,308.38
+city,2366,SP,ouro verde,3,307.97
+city,2367,ES,conceicao da barra,3,306.87
+city,2368,GO,mundo novo,2,306.0
+city,2369,RS,sao martinho,1,305.99
+city,2370,PE,lagoa do ouro,2,305.9
+city,2371,RS,imigrante,3,305.9
+city,2372,MA,estreito,3,305.89
+city,2373,SC,saudades,4,305.84
+city,2374,SC,urubici,3,305.69
+city,2375,MG,maria da fe,3,305.55
+city,2376,RN,ceara-mirim,2,305.46
+city,2377,SP,inubia paulista,3,304.98
+city,2378,PA,bonito,2,304.9
+city,2379,PA,brasil novo,3,304.9
+city,2380,SC,anchieta,3,302.7
+city,2381,MT,claudia,4,302.68
+city,2382,SP,oscar bressane,3,301.8
+city,2383,PA,viseu,1,301.0
+city,2384,MA,centro novo do maranhao,1,299.99
+city,2385,PE,pocao,1,299.99
+city,2386,MT,ribeiraozinho,2,299.98
+city,2387,RN,almino afonso,1,299.9
+city,2388,SC,sideropolis,4,299.7
+city,2389,MG,florestal,3,299.5
+city,2390,BA,ibicoara,3,299.2
+city,2391,MG,iguatama,3,299.0
+city,2392,PR,porto rico,1,299.0
+city,2393,MG,pains,3,298.33
+city,2394,MG,senador cortes,1,298.0
+city,2395,MT,sao jose do rio claro,2,298.0
+city,2396,MG,coluna,3,297.88
+city,2397,RS,pantano grande,3,297.79
+city,2398,SC,tres barras,5,297.34
+city,2399,PI,gilbues,1,296.0
+city,2400,PE,camutanga,3,295.8
+city,2401,PR,curiuva,4,295.7
+city,2402,PB,bananeiras,5,295.24
+city,2403,PR,colonia vitoria,5,294.91
+city,2404,PE,oroco,3,294.9
+city,2405,PE,ibimirim,3,294.79
+city,2406,PR,angulo,3,294.7
+city,2407,MG,carneirinho,3,294.5
+city,2408,SC,irani,4,294.39
+city,2409,MG,verissimo,3,294.12
+city,2410,BA,santa ines,3,293.9
+city,2411,SP,barra do turvo,3,293.9
+city,2412,PR,tibagi,4,293.77
+city,2413,RS,planalto,3,292.99
+city,2414,MS,ladario,4,292.69
+city,2415,MT,novo sao joaquim,3,292.6
+city,2416,SP,cruzalia,3,292.4
+city,2417,GO,americano do brasil,3,291.49
+city,2418,PE,itapissuma,3,290.8
+city,2419,SC,aguas frias,1,290.0
+city,2420,SP,guariroba,2,289.99
+city,2421,SC,agua doce,1,289.98
+city,2422,PR,diamante d'oeste,1,289.9
+city,2423,RS,vila flores,3,289.89
+city,2424,CE,maranguape,3,289.87
+city,2425,SP,dumont,3,289.7
+city,2426,SP,iepe,5,289.58
+city,2427,BA,taboquinhas,1,289.0
+city,2428,MA,cajari,1,289.0
+city,2429,MG,laranjal,1,289.0
+city,2430,RN,sao jose do campestre,1,289.0
+city,2431,SE,pirambu,1,289.0
+city,2432,BA,wanderley,2,288.98
+city,2433,AC,xapuri,2,288.93
+city,2434,SP,rechan,2,288.8
+city,2435,MG,ubaporanga,3,288.78
+city,2436,PE,bom jardim,1,287.7
+city,2437,SP,canitar,2,287.25
+city,2438,BA,santa teresinha,2,287.0
+city,2439,RS,cacequi,3,286.99
+city,2440,MG,sao pedro da uniao,3,286.89
+city,2441,RS,tupandi,3,285.99
+city,2442,CE,pereiro,3,285.89
+city,2443,AM,humaita,4,285.85
+city,2444,PR,congonhinhas,2,285.7
+city,2445,PB,santa luzia,5,285.3
+city,2446,RS,arroio do tigre,2,285.0
+city,2447,RO,sao francisco do guapore,2,284.9
+city,2448,RJ,monnerat,2,284.84
+city,2449,PB,coremas,3,284.69
+city,2450,MG,perdigao,6,284.5
+city,2451,ES,jeronimo monteiro,2,284.0
+city,2452,MG,riacho dos machados,3,284.0
+city,2453,PR,urai,3,283.9
+city,2454,GO,leopoldo de bulhoes,1,283.02
+city,2455,MG,porteirinha,5,282.69
+city,2456,SC,balneario gaivota,3,282.3
+city,2457,MG,antonio prado de minas,3,282.0
+city,2458,MG,abre campo,5,281.68
+city,2459,SC,ipumirim,5,281.41
+city,2460,MG,aiuruoca,4,281.09
+city,2461,PE,itapetim,2,280.8
+city,2462,SP,santo expedito,1,280.0
+city,2463,MA,porto franco,2,279.99
+city,2464,TO,novo alegre,1,279.99
+city,2465,BA,coracao de maria,1,279.9
+city,2466,MG,sao joao do oriente,2,279.9
+city,2467,SP,americo de campos,1,279.9
+city,2468,BA,bom jesus da serra,2,279.89
+city,2469,BA,pilao arcado,4,279.87
+city,2470,RS,formigueiro,2,279.8
+city,2471,PR,renascenca,4,279.6
+city,2472,MG,medeiros,2,279.49
+city,2473,MS,paranhos,1,279.0
+city,2474,RO,candeias do jamari,1,279.0
+city,2475,ES,vargem alta,5,278.89
+city,2476,RS,ibiaca,2,278.89
+city,2477,SC,sao jose do cerrito,3,278.89
+city,2478,SC,ouro,1,278.79
+city,2479,MG,campanario,2,278.7
+city,2480,MG,cassia,6,278.29
+city,2481,MG,sao sebastiao do rio verde,1,278.0
+city,2482,PB,ibiara,1,278.0
+city,2483,BA,ibiraja,2,277.95
+city,2484,GO,doverlandia,2,277.92
+city,2485,RS,gaurama,3,277.88
+city,2486,BA,araci,3,277.87
+city,2487,BA,sao francisco do conde,3,276.8
+city,2488,MG,ribeirao vermelho,2,275.7
+city,2489,MG,itapeva,5,275.7
+city,2490,SP,aguas de sao pedro,2,274.99
+city,2491,BA,santaluz,3,274.89
+city,2492,PR,serranopolis do iguacu,2,274.89
+city,2493,PR,ivate,3,273.98
+city,2494,GO,pirenopolis,4,273.87
+city,2495,MS,miranda,4,273.8
+city,2496,SP,vista alegre do alto,3,272.99
+city,2497,BA,barra do tarrachil,3,272.9
+city,2498,MS,itaquirai,2,272.9
+city,2499,BA,itiuba,4,272.89
+city,2500,SP,pardinho,1,272.8
+city,2501,PR,perola,2,272.74
+city,2502,SC,chapadao do lageado,1,272.7
+city,2503,MG,dom vicoso,2,272.3
+city,2504,RS,palmitinho,5,271.69
+city,2505,MA,magalhaes de almeida,1,270.9
+city,2506,TO,cariri do tocantins,2,270.89
+city,2507,MG,vargem grande do rio pardo,1,270.0
+city,2508,MG,santana da vargem,4,269.95
+city,2509,BA,angical,1,269.9
+city,2510,CE,ipaumirim,1,269.9
+city,2511,PB,alagoinha,2,269.9
+city,2512,PR,itambe,1,269.9
+city,2513,PR,itambaraca,2,269.8
+city,2514,MG,papagaios,4,269.67
+city,2515,BA,itamari,3,268.98
+city,2516,PB,frei martinho,2,268.9
+city,2517,PI,buriti dos lopes,2,268.9
+city,2518,PE,vicencia,2,268.0
+city,2519,RS,monte alverne,1,268.0
+city,2520,SC,jabora,2,267.9
+city,2521,PE,pedra,3,267.68
+city,2522,MG,inimutaba,2,266.7
+city,2523,ES,alto rio novo,2,266.5
+city,2524,PR,janiopolis,3,265.97
+city,2525,MG,cabeceira grande,3,265.89
+city,2526,MG,setubinha,3,265.89
+city,2527,GO,maurilandia,4,265.63
+city,2528,MG,itapagipe,5,265.49
+city,2529,MG,recreio,3,264.98
+city,2530,MG,romaria,2,264.9
+city,2531,RN,sao vicente,2,264.89
+city,2532,SC,sangao,3,264.79
+city,2533,PB,mari,3,264.55
+city,2534,SC,atalanta,1,263.99
+city,2535,PE,santa cruz,2,263.9
+city,2536,PB,itaporanga,2,263.8
+city,2537,PR,saudade do iguacu,4,263.79
+city,2538,SC,sao pedro de alcantara,2,263.0
+city,2539,PR,rondon,2,262.98
+city,2540,CE,abaiara,2,262.9
+city,2541,MT,vera,3,262.79
+city,2542,PR,indianopolis,4,262.79
+city,2543,RS,arvorezinha,4,262.5
+city,2544,RS,nova alvorada,3,261.8
+city,2545,SC,jacinto machado,4,260.49
+city,2546,RS,capao do cipo,3,260.0
+city,2547,AL,uniao dos palmares,1,259.99
+city,2548,MT,feliz natal,1,259.99
+city,2549,SP,trabiju,1,259.99
+city,2550,MG,goiabeira,2,259.98
+city,2551,MA,paraibano,3,259.91
+city,2552,PE,santa terezinha,1,259.9
+city,2553,PR,salto do itarare,1,259.9
+city,2554,PE,itambe,3,259.88
+city,2555,ES,mucurici,1,259.8
+city,2556,PR,borrazopolis,2,259.59
+city,2557,RS,nova esperanca do sul,2,259.4
+city,2558,PR,altamira do parana,2,259.1
+city,2559,BA,rio do antonio,2,259.0
+city,2560,MG,cocais,1,259.0
+city,2561,PB,soledade,3,258.9
+city,2562,MT,alto garcas,2,258.8
+city,2563,RS,dona francisca,2,258.7
+city,2564,PB,princesa isabel,1,258.0
+city,2565,PI,jose de freitas,3,257.9
+city,2566,BA,mucuge,1,256.99
+city,2567,MS,bataypora,2,256.89
+city,2568,SC,major vieira,3,256.89
+city,2569,SC,anita garibaldi,5,256.78
+city,2570,PR,santo antonio do caiua,1,256.3
+city,2571,SP,bernardino de campos,4,256.09
+city,2572,MS,jardim,3,256.0
+city,2573,RS,minas do leao,1,256.0
+city,2574,BA,nova soure,3,255.52
+city,2575,MG,icarai de minas,2,254.9
+city,2576,PR,nova fatima,4,254.89
+city,2577,SC,nova erechim,3,254.79
+city,2578,RS,restinga seca,3,254.69
+city,2579,AL,olho d'agua das flores,3,254.48
+city,2580,PB,barra de santa rosa,1,254.4
+city,2581,CE,miraima,2,254.0
+city,2582,RO,urupa,3,253.57
+city,2583,MG,igaratinga,1,253.52
+city,2584,MG,alterosa,3,252.3
+city,2585,AL,jequia da praia,2,251.91
+city,2586,BA,buritirama,2,251.9
+city,2587,PR,quatigua,5,251.7
+city,2588,MG,campo do meio,4,251.69
+city,2589,TO,formoso do araguaia,4,251.28
+city,2590,MG,pouso alto,3,251.0
+city,2591,SP,pedra bela,2,250.9
+city,2592,RJ,engenheiro passos,2,250.89
+city,2593,SE,caninde de sao francisco,2,250.8
+city,2594,BA,humildes,1,249.99
+city,2595,MA,presidente juscelino,1,249.99
+city,2596,AL,santana do ipanema,1,249.9
+city,2597,CE,cedro,1,249.9
+city,2598,MG,divinesia,1,249.9
+city,2599,SC,armazem,2,249.9
+city,2600,PE,cortes,2,249.89
+city,2601,MA,campestre do maranhao,2,249.89
+city,2602,RS,glorinha,2,249.8
+city,2603,SP,potim,2,249.8
+city,2604,BA,itaguacu da bahia,1,249.7
+city,2605,SE,brejo grande,1,249.0
+city,2606,SC,riqueza,3,248.9
+city,2607,PB,sume,3,248.89
+city,2608,SP,sarapui,2,248.88
+city,2609,MG,santa helena de minas,2,248.34
+city,2610,PE,buenos aires,2,247.9
+city,2611,MG,pirauba,3,247.77
+city,2612,SP,ipigua,2,247.24
+city,2613,MG,luisburgo,2,246.98
+city,2614,BA,sapeacu,2,246.79
+city,2615,CE,potengi,2,245.89
+city,2616,MT,nova monte verde,3,245.79
+city,2617,PA,itaituba,3,243.88
+city,2618,MS,ivinhema,3,243.69
+city,2619,ES,irupi,2,242.99
+city,2620,PR,inacio martins,5,242.99
+city,2621,PA,moju,4,242.88
+city,2622,RS,ametista do sul,2,242.8
+city,2623,MA,santa luzia,2,242.7
+city,2624,RJ,anta,3,241.88
+city,2625,PA,porto trombetas,2,241.8
+city,2626,SP,ocaucu,5,241.6
+city,2627,MG,carmesia,1,241.1
+city,2628,MG,santana dos montes,2,241.0
+city,2629,RO,buritis,2,240.98
+city,2630,RJ,sao jose do turvo,3,240.7
+city,2631,MG,carvalhopolis,3,240.33
+city,2632,RN,galinhos,1,240.0
+city,2633,RS,osvaldo kroeff,1,239.99
+city,2634,MG,araponga,2,239.9
+city,2635,MG,santo antonio do grama,2,239.9
+city,2636,PB,junco do serido,2,239.89
+city,2637,CE,pentecoste,2,239.8
+city,2638,MA,candido mendes,1,239.8
+city,2639,SP,manduri,3,239.62
+city,2640,AL,sao luis do quitunde,2,239.3
+city,2641,BA,pau brasil,1,239.2
+city,2642,SC,paulo lopes,2,238.99
+city,2643,ES,muniz freire,2,238.9
+city,2644,GO,sao simao,3,238.7
+city,2645,ES,presidente kennedy,2,238.65
+city,2646,SC,maracana,2,238.0
+city,2647,SP,campina do monte alegre,2,237.9
+city,2648,GO,nazario,2,237.89
+city,2649,GO,itapaci,3,237.8
+city,2650,RN,serra de sao bento,2,236.9
+city,2651,GO,paranaiguara,3,236.89
+city,2652,SP,rosana,4,236.6
+city,2653,BA,caraibas,1,235.9
+city,2654,MG,caiana,3,235.9
+city,2655,MG,jampruca,1,235.9
+city,2656,PI,piracuruca,2,235.9
+city,2657,TO,pedro afonso,3,235.89
+city,2658,SP,arandu,3,235.6
+city,2659,PE,buique,1,235.0
+city,2660,SE,neopolis,1,235.0
+city,2661,PE,joaquim nabuco,4,234.87
+city,2662,MT,porto esperidiao,2,234.8
+city,2663,BA,presidente tancredo neves,4,234.68
+city,2664,PR,sao tome,2,234.07
+city,2665,MG,pimenta,2,233.99
+city,2666,GO,alto horizonte,2,233.91
+city,2667,MG,chaveslandia,2,233.79
+city,2668,MG,delfinopolis,3,233.59
+city,2669,RS,parai,3,233.4
+city,2670,PR,cafeara,2,233.0
+city,2671,MG,luizlandia do oeste,2,232.99
+city,2672,RS,ibiraiaras,2,232.98
+city,2673,MG,cantagalo,2,232.95
+city,2674,CE,novo oriente,3,231.98
+city,2675,SP,santo antonio do jardim,4,231.03
+city,2676,PE,moreilandia,2,230.9
+city,2677,PE,flores,1,230.7
+city,2678,SP,mendonca,4,230.37
+city,2679,AL,canapi,1,230.0
+city,2680,BA,itanhem,1,230.0
+city,2681,BA,itape,1,230.0
+city,2682,MG,mamonas,1,230.0
+city,2683,PE,quipapa,1,230.0
+city,2684,RN,barauna,1,229.99
+city,2685,RS,boa vista do burica,1,229.99
+city,2686,TO,silvanopolis,1,229.99
+city,2687,CE,iracema,2,229.9
+city,2688,MG,itamogi,2,229.9
+city,2689,RJ,portela,1,229.9
+city,2690,RN,japi,1,229.9
+city,2691,RN,sao paulo do potengi,2,229.9
+city,2692,RN,tenente ananias,1,229.9
+city,2693,MG,bonfim,4,229.84
+city,2694,SP,espirito santo do turvo,2,229.7
+city,2695,SP,sete barras,4,229.69
+city,2696,RS,ciriaco,1,229.0
+city,2697,AL,piacabucu,2,228.9
+city,2698,PE,sao jose do belmonte,2,228.9
+city,2699,MG,santana do manhuacu,3,228.89
+city,2700,PA,benevides,2,228.89
+city,2701,PA,sao joao de pirabas,2,228.89
+city,2702,MG,alpercata,2,228.8
+city,2703,SE,tomar do geru,2,228.79
+city,2704,BA,quijingue,2,228.09
+city,2705,RS,boqueirao do leao,2,227.9
+city,2706,SC,ibicare,2,227.4
+city,2707,SP,estrela d'oeste,1,227.07
+city,2708,PA,sao domingos do araguaia,1,227.0
+city,2709,MT,sao jose dos quatro marcos,2,226.99
+city,2710,SP,santa mercedes,2,226.99
+city,2711,BA,rio de contas,3,226.7
+city,2712,SP,aparecida de sao manuel,2,226.3
+city,2713,BA,sao felix do coribe,1,226.0
+city,2714,SP,luiziania,3,225.49
+city,2715,MS,corguinho,2,225.41
+city,2716,ES,rio bananal,4,225.26
+city,2717,MG,santo antonio do itambe,3,225.06
+city,2718,BA,caldeirao grande,2,224.9
+city,2719,MG,resende costa,3,224.79
+city,2720,PB,pocinhos,3,223.8
+city,2721,PE,mirandiba,3,221.89
+city,2722,MT,vila rica,3,221.82
+city,2723,SE,nossa senhora da gloria,2,221.45
+city,2724,MG,santa cruz de salinas,2,220.9
+city,2725,SC,grao para,3,220.8
+city,2726,MT,uniao do sul,1,220.7
+city,2727,PA,placas,2,220.29
+city,2728,TO,pequizeiro,1,219.99
+city,2729,AL,sao jose da laje,2,219.9
+city,2730,CE,mombaca,1,219.9
+city,2731,MS,agua clara,2,219.89
+city,2732,MG,coronel murta,1,219.8
+city,2733,MG,merces,4,219.76
+city,2734,AL,boca da mata,2,219.73
+city,2735,CE,uruoca,2,219.7
+city,2736,MG,divinolandia de minas,5,219.59
+city,2737,PB,puxinana,1,219.0
+city,2738,PE,triunfo,2,219.0
+city,2739,RJ,laje do muriae,1,219.0
+city,2740,PE,sao jose da coroa grande,2,218.9
+city,2741,SP,rubiacea,2,218.8
+city,2742,BA,lencois,1,218.0
+city,2743,BA,quixabeira,3,216.94
+city,2744,SP,gastao vidigal,3,216.88
+city,2745,RS,condor,4,216.8
+city,2746,MG,sericita,2,216.32
+city,2747,SP,mineiros do tiete,3,216.15
+city,2748,SC,antonio carlos,2,215.8
+city,2749,PE,rio formoso,2,215.6
+city,2750,PE,joao alfredo,3,215.49
+city,2751,RJ,santo eduardo,2,215.0
+city,2752,RS,progresso,1,215.0
+city,2753,MT,tabapora,2,214.9
+city,2754,CE,carnaubal,2,214.89
+city,2755,PR,lunardelli,2,214.89
+city,2756,AL,maravilha,2,214.8
+city,2757,AL,batalha,3,214.79
+city,2758,PR,guamiranga,1,214.0
+city,2759,PR,mercedes,2,213.9
+city,2760,MG,rubim,3,213.89
+city,2761,SP,queluz,2,213.74
+city,2762,MG,monte alegre de minas,4,213.68
+city,2763,MG,alto rio doce,4,213.42
+city,2764,SP,ilha comprida,3,212.98
+city,2765,SC,irineopolis,4,212.82
+city,2766,RS,rodeio bonito,2,212.8
+city,2767,SC,timbe do sul,3,212.79
+city,2768,SE,telha,1,212.4
+city,2769,MG,alto jequitiba,3,211.89
+city,2770,PR,doutor camargo,1,211.05
+city,2771,MG,alvarenga,2,211.0
+city,2772,PI,barras,3,210.88
+city,2773,SC,meleiro,3,210.8
+city,2774,RS,vale real,3,210.53
+city,2775,SP,guapiara,3,210.29
+city,2776,MG,cristiano otoni,2,210.2
+city,2777,PE,terra nova,1,209.99
+city,2778,RS,gramado dos loureiros,1,209.99
+city,2779,RS,santo expedito do sul,1,209.99
+city,2780,SE,tobias barreto,2,209.99
+city,2781,RS,acegua,2,209.9
+city,2782,RS,morro redondo,1,209.9
+city,2783,SP,coroados,2,209.9
+city,2784,PR,lupionopolis,2,209.75
+city,2785,SP,ribeira,3,209.28
+city,2786,MG,imbe de minas,2,209.0
+city,2787,PR,santo antonio do sudoeste,3,208.95
+city,2788,MG,leandro ferreira,2,208.9
+city,2789,SC,passos maia,2,208.9
+city,2790,RS,manoel viana,3,208.79
+city,2791,MG,cristais,3,208.7
+city,2792,SP,santa ernestina,2,208.16
+city,2793,PR,nova laranjeiras,1,208.1
+city,2794,AL,igreja nova,2,208.0
+city,2795,CE,milha,2,207.9
+city,2796,SP,sao jose do barreiro,3,207.59
+city,2797,SP,cabralia paulista,4,207.29
+city,2798,MG,descoberto,3,206.98
+city,2799,BA,riachao das neves,2,206.89
+city,2800,SP,santo antonio da alegria,3,206.79
+city,2801,MG,sao sebastiao do maranhao,3,206.79
+city,2802,MG,frei lagonegro,1,206.74
+city,2803,BA,nova vicosa,1,205.99
+city,2804,MA,sao vicente ferrer,1,205.9
+city,2805,BA,itapitanga,3,205.7
+city,2806,PB,agua branca,2,204.99
+city,2807,CE,catarina,3,204.98
+city,2808,MT,carlinda,2,204.9
+city,2809,PE,tacaratu,2,204.89
+city,2810,SC,agronomica,2,204.87
+city,2811,MG,prados,3,204.79
+city,2812,MG,jequitai,2,204.18
+city,2813,PE,riacho das almas,2,203.9
+city,2814,MG,sao jose do goiabal,2,202.9
+city,2815,PE,bodoco,2,202.8
+city,2816,RS,colorado,3,202.7
+city,2817,PR,boa vista da aparecida,4,202.47
+city,2818,SP,flora rica,1,200.0
+city,2819,MA,guimaraes,1,199.99
+city,2820,SP,pinheiros,1,199.99
+city,2821,BA,monte gordo,1,199.9
+city,2822,CE,dourado,1,199.9
+city,2823,GO,cumari,2,199.9
+city,2824,PB,uirauna,1,199.9
+city,2825,PR,bom jesus do sul,1,199.9
+city,2826,PR,nova cantu,2,199.9
+city,2827,MG,bom jesus do amparo,1,199.89
+city,2828,RO,colorado do oeste,3,199.88
+city,2829,MG,guaraciaba,2,199.8
+city,2830,SP,mirante do paranapanema,3,199.7
+city,2831,GO,palminopolis,1,199.0
+city,2832,MA,alto alegre do pindare,1,199.0
+city,2833,MG,andrequice,1,199.0
+city,2834,MG,capitao andrade,1,199.0
+city,2835,MG,macuco de minas,1,199.0
+city,2836,MG,morro da garca,1,199.0
+city,2837,PB,curral de cima,1,199.0
+city,2838,PE,calcado,1,199.0
+city,2839,RN,lagoa de velhos,1,199.0
+city,2840,RS,fontoura xavier,1,199.0
+city,2841,SC,santa rosa do sul,1,199.0
+city,2842,SP,galia,1,199.0
+city,2843,MG,capetinga,2,198.9
+city,2844,PA,sao sebastiao da boa vista,2,198.9
+city,2845,PB,fagundes,1,198.9
+city,2846,PR,tunas do parana,2,198.9
+city,2847,RN,francisco dantas,1,198.9
+city,2848,SP,irapua,4,198.8
+city,2849,SP,zacarias,2,198.8
+city,2850,SP,mira estrela,1,198.0
+city,2851,TO,arraias,2,197.9
+city,2852,CE,ibiapina,3,197.89
+city,2853,MS,itapora,3,197.88
+city,2854,RS,novo barreiro,2,197.59
+city,2855,SE,general maynard,1,197.5
+city,2856,BA,santana,3,197.3
+city,2857,BA,serra dourada,2,197.14
+city,2858,PR,flor da serra do sul,2,197.1
+city,2859,GO,diorama,2,196.87
+city,2860,RS,salto do jacui,4,196.36
+city,2861,MG,conceicao do formoso,1,195.99
+city,2862,BA,urucuca,2,195.9
+city,2863,MG,cachoeira do brumado,1,195.9
+city,2864,MG,piumhi,3,195.73
+city,2865,GO,padre bernardo,4,195.7
+city,2866,PR,itaipulandia,6,195.17
+city,2867,AC,manoel urbano,1,194.99
+city,2868,PI,campo alegre do fidalgo,1,194.98
+city,2869,PR,ipora,2,194.89
+city,2870,SC,turvo,4,194.89
+city,2871,TO,couto de magalhaes,2,194.89
+city,2872,BA,presidente dutra,3,194.8
+city,2873,PR,sao joao do ivai,2,193.9
+city,2874,SP,lourdes,2,193.7
+city,2875,MA,mata roma,2,193.0
+city,2876,SP,floreal,2,192.89
+city,2877,BA,jaguaquara,2,192.4
+city,2878,RS,ajuricaba,2,191.9
+city,2879,BA,planaltino,1,191.8
+city,2880,MG,diogo de vasconcelos,2,191.62
+city,2881,MG,divisa alegre,2,190.99
+city,2882,MG,santana do deserto,1,190.9
+city,2883,MG,moema,1,189.99
+city,2884,SP,botelho,1,189.98
+city,2885,MG,berizal,1,189.9
+city,2886,MG,ressaquinha,1,189.9
+city,2887,MS,vicentina,1,189.9
+city,2888,SC,sao bernardino,1,189.9
+city,2889,BA,olindina,2,189.89
+city,2890,CE,iraucuba,2,189.89
+city,2891,CE,tururu,1,189.0
+city,2892,MT,curvelandia,1,189.0
+city,2893,RS,santo antonio do planalto,1,189.0
+city,2894,PA,curralinho,1,188.76
+city,2895,CE,erere,1,188.0
+city,2896,PA,ipixuna do para,2,188.0
+city,2897,PR,wenceslau braz,2,188.0
+city,2898,MG,bugre,1,187.9
+city,2899,PR,paraiso do norte,3,187.82
+city,2900,RS,ararica,2,187.0
+city,2901,MG,montezuma,2,186.89
+city,2902,SP,alvares florence,2,185.76
+city,2903,BA,crisopolis,3,185.7
+city,2904,MT,jaciara,3,185.7
+city,2905,BA,abare,2,185.19
+city,2906,TO,goianorte,2,184.99
+city,2907,SP,herculandia,3,184.89
+city,2908,MG,santa rita do ibitipoca,2,184.7
+city,2909,RS,cerro grande do sul,2,184.0
+city,2910,BA,teofilandia,3,183.88
+city,2911,RN,areia branca,3,183.6
+city,2912,RS,tuparendi,2,183.49
+city,2913,SC,trombudo central,4,182.89
+city,2914,PR,cerro azul,4,182.18
+city,2915,SC,botuvera,2,181.9
+city,2916,RS,ilopolis,3,181.8
+city,2917,GO,hidrolina,2,181.47
+city,2918,SC,santa rosa de lima,3,180.15
+city,2919,MG,arantina,1,180.0
+city,2920,PB,sao jose dos cordeiros,1,180.0
+city,2921,PA,santa barbara do para,1,179.96
+city,2922,AL,porto de pedras,1,179.9
+city,2923,BA,saubara,1,179.9
+city,2924,GO,campinacu,1,179.9
+city,2925,SE,japoata,1,179.9
+city,2926,SP,aparecida de monte alto,1,179.9
+city,2927,SP,alambari,3,179.88
+city,2928,PI,redencao do gurgueia,1,179.8
+city,2929,BA,xique-xique,3,179.79
+city,2930,SP,engenheiro balduino,1,179.6
+city,2931,MG,senador amaral,2,179.46
+city,2932,BA,cipo,1,179.0
+city,2933,CE,fortim,1,179.0
+city,2934,MA,pocao de pedras,1,179.0
+city,2935,PR,palmital,1,179.0
+city,2936,RS,mato leitao,2,179.0
+city,2937,RS,salvador do sul,1,179.0
+city,2938,MA,sambaiba,1,178.9
+city,2939,MG,fruta de leite,2,178.9
+city,2940,SC,campo alegre,2,178.9
+city,2941,SE,umbauba,3,178.9
+city,2942,PA,oeiras do para,2,178.65
+city,2943,SP,santa rita d'oeste,3,178.57
+city,2944,PR,paranacity,3,178.15
+city,2945,MG,sao goncalo do abaete,2,177.99
+city,2946,RS,roca sales,2,177.9
+city,2947,RN,martins,2,177.89
+city,2948,BA,conceicao do jacuipe,3,177.89
+city,2949,RS,sarandi,5,177.39
+city,2950,RS,tavares,1,176.99
+city,2951,MG,guape,1,176.96
+city,2952,GO,corumbaiba,4,176.8
+city,2953,SC,rio das antas,2,176.8
+city,2954,SP,arealva,3,176.69
+city,2955,SC,xavantina,2,176.02
+city,2956,MA,bom jesus das selvas,2,175.9
+city,2957,RS,nonoai,2,175.9
+city,2958,GO,campo alegre de goias,2,175.89
+city,2959,MG,tiros,3,175.89
+city,2960,MG,chacara,2,175.7
+city,2961,BA,sao jose da vitoria,2,175.65
+city,2962,CE,frecheirinha,2,175.09
+city,2963,BA,palmeiras,2,174.95
+city,2964,BA,canudos,1,174.9
+city,2965,ES,celina,2,174.9
+city,2966,MA,carutapera,2,174.9
+city,2967,MT,nortelandia,1,174.9
+city,2968,MG,sao joao da mata,2,174.78
+city,2969,SC,quilombo,4,174.78
+city,2970,BA,belo campo,3,174.47
+city,2971,RN,poco de pedra,1,174.0
+city,2972,CE,sao luis do curu,2,173.9
+city,2973,RS,ipe,2,173.9
+city,2974,SE,macambira,1,173.9
+city,2975,SP,estrela do norte,3,173.79
+city,2976,MG,sao miguel do anta,1,173.59
+city,2977,MG,pocrane,3,172.99
+city,2978,MG,bueno brandao,4,172.02
+city,2979,BA,irara,2,171.89
+city,2980,MG,ladainha,2,171.14
+city,2981,MG,claraval,1,171.0
+city,2982,SP,santa barbara d oeste,4,170.92
+city,2983,RS,tres arroios,3,170.27
+city,2984,PI,isaias coelho,1,170.0
+city,2985,RN,lagoa d'anta,1,170.0
+city,2986,BA,apuarema,1,169.99
+city,2987,MG,desembargador otoni,1,169.99
+city,2988,MG,pequi,1,169.99
+city,2989,MG,serra bonita,1,169.99
+city,2990,PE,sao vicente ferrer,1,169.99
+city,2991,RJ,ibitioca,1,169.99
+city,2992,RN,ipueira,1,169.99
+city,2993,CE,deputado irapuan pinheiro,2,169.98
+city,2994,RS,miraguai,1,169.97
+city,2995,BA,sao miguel das matas,1,169.94
+city,2996,BA,america dourada,1,169.9
+city,2997,BA,pindobacu,3,169.9
+city,2998,MG,felicio dos santos,1,169.9
+city,2999,MG,ipuiuna,1,169.9
+city,3000,PE,correntes,1,169.9
+city,3001,RS,herval,1,169.9
+city,3002,SC,arroio trinta,1,169.9
+city,3003,GO,carmo do rio verde,2,169.89
+city,3004,MG,sao roque de minas,2,169.89
+city,3005,SP,emilianopolis,2,169.85
+city,3006,AM,urucurituba,2,169.8
+city,3007,MG,cachoeira da prata,2,169.8
+city,3008,MG,azurita,3,169.7
+city,3009,MG,sao goncalo do rio das pedras,1,169.0
+city,3010,BA,itaparica,1,168.49
+city,3011,SP,sao joao de iracema,3,168.38
+city,3012,BA,brotas de macaubas,1,168.0
+city,3013,MT,nova olimpia,2,168.0
+city,3014,PR,alto alegre,2,167.99
+city,3015,PR,abatia,3,167.89
+city,3016,RS,david canabarro,2,167.88
+city,3017,BA,teolandia,4,167.8
+city,3018,MT,cotriguacu,2,167.66
+city,3019,BA,aramari,2,167.4
+city,3020,ES,piacu,1,166.99
+city,3021,MA,parnarama,1,166.99
+city,3022,RJ,purilandia,1,166.99
+city,3023,RJ,sao joao do paraiso,1,166.99
+city,3024,MG,luz,2,166.9
+city,3025,PR,ventania,3,166.77
+city,3026,SP,porangaba,2,166.39
+city,3027,SP,terra roxa,2,165.9
+city,3028,BA,sao domingos,3,165.31
+city,3029,MG,acaiaca,2,164.9
+city,3030,PE,cha grande,1,164.89
+city,3031,GO,alvorada do norte,3,164.88
+city,3032,MG,ataleia,2,164.8
+city,3033,BA,ibiassuce,2,164.5
+city,3034,PR,lindoeste,2,164.3
+city,3035,CE,saboeiro,1,163.99
+city,3036,RS,agua santa,2,163.9
+city,3037,PR,sao joao do triunfo,2,163.82
+city,3038,GO,matrincha,2,163.29
+city,3039,SP,euclides da cunha paulista,2,163.25
+city,3040,SP,poloni,3,163.12
+city,3041,SC,jaguaruna,2,162.9
+city,3042,TO,alianca do tocantins,2,162.79
+city,3043,RS,macambara,2,162.74
+city,3044,MG,ibertioga,1,162.5
+city,3045,MG,nazareno,2,161.8
+city,3046,PI,luzilandia,3,161.8
+city,3047,PE,panelas,2,161.79
+city,3048,MG,rio preto,4,161.68
+city,3049,AL,lagoa da canoa,1,160.99
+city,3050,BA,ichu,2,160.98
+city,3051,PR,jaboti,2,160.7
+city,3052,ES,santo antonio do canaa,1,160.0
+city,3053,PE,santa filomena,1,160.0
+city,3054,PR,santa amelia,1,160.0
+city,3055,CE,itapage,1,159.99
+city,3056,GO,sao joao da parauna,1,159.99
+city,3057,PB,pedras de fogo,2,159.99
+city,3058,PI,baixa grande do ribeiro,1,159.99
+city,3059,RN,jose da penha,1,159.99
+city,3060,SC,romelandia,1,159.99
+city,3061,SE,itaporanga d'ajuda,1,159.99
+city,3062,ES,pancas,1,159.94
+city,3063,AL,monteiropolis,1,159.9
+city,3064,GO,mimoso de goias,1,159.9
+city,3065,MG,santa fe de minas,1,159.9
+city,3066,PB,areial,1,159.9
+city,3067,PB,triunfo,1,159.9
+city,3068,PR,marilandia do sul,1,159.9
+city,3069,PR,rio verde,1,159.9
+city,3070,RN,governador dix-sept rosado,1,159.9
+city,3071,RN,alexandria,2,159.8
+city,3072,BA,muritiba,1,159.49
+city,3073,GO,jesupolis,2,159.33
+city,3074,MG,santo antonio dos campos,1,159.0
+city,3075,RS,capivari do sul,1,159.0
+city,3076,GO,cavalcante,2,158.99
+city,3077,PR,roncador,2,158.98
+city,3078,PR,espigao alto do iguacu,2,158.9
+city,3079,SP,motuca,2,158.9
+city,3080,SP,marinopolis,2,158.88
+city,3081,PA,vigia,2,158.8
+city,3082,GO,sao patricio,1,158.7
+city,3083,PR,pranchita,1,158.67
+city,3084,BA,abaira,2,157.99
+city,3085,SP,sao sebastiao da serra,1,157.9
+city,3086,RS,jaguari,3,157.89
+city,3087,RS,fazenda vilanova,2,157.8
+city,3088,SE,itabaianinha,2,157.8
+city,3089,RS,capao da porteira,2,157.0
+city,3090,BA,nova canaa,2,156.9
+city,3091,GO,aragarcas,3,156.88
+city,3092,RN,guamare,2,156.8
+city,3093,SP,nova campina,2,156.5
+city,3094,RS,lagoao,1,156.45
+city,3095,PI,campo grande do piaui,1,155.99
+city,3096,RS,bossoroca,1,155.99
+city,3097,AL,barra de sao miguel,2,155.98
+city,3098,RS,sao vendelino,2,155.98
+city,3099,CE,massape,2,155.9
+city,3100,RS,campina das missoes,2,155.8
+city,3101,PR,salgado filho,3,155.7
+city,3102,PI,conceicao do caninde,1,155.44
+city,3103,PA,novo repartimento,2,155.0
+city,3104,SC,picarras,1,155.0
+city,3105,PR,mariopolis,1,154.99
+city,3106,BA,itabatan,2,154.98
+city,3107,PR,sapopema,2,154.98
+city,3108,BA,iramaia,2,154.9
+city,3109,SP,aguas de santa barbara,3,154.9
+city,3110,MA,mirinzal,3,154.87
+city,3111,MG,sao joao do manhuacu,2,154.8
+city,3112,MG,porto firme,2,153.61
+city,3113,GO,nova crixas,1,153.4
+city,3114,BA,maragogipe,2,152.8
+city,3115,MG,capim branco,2,152.78
+city,3116,PI,sao lourenco do piaui,1,152.49
+city,3117,CE,groairas,1,152.15
+city,3118,PI,novo oriente do piaui,2,152.01
+city,3119,GO,agua fria de goias,1,152.0
+city,3120,MA,buriti,1,151.79
+city,3121,PR,eneas marques,4,151.68
+city,3122,CE,chaval,1,150.0
+city,3123,MA,jatoba,1,149.99
+city,3124,MG,urucuia,1,149.99
+city,3125,PB,aroeiras,1,149.99
+city,3126,PI,pio ix,1,149.99
+city,3127,SP,tecainda,1,149.99
+city,3128,BA,jaua,1,149.9
+city,3129,BA,presidente janio quadros,1,149.9
+city,3130,CE,guassusse,1,149.9
+city,3131,GO,cocalzinho de goias,1,149.9
+city,3132,MG,guiricema,1,149.9
+city,3133,MG,mendonca,1,149.9
+city,3134,MG,rio espera,1,149.9
+city,3135,PB,remigio,1,149.9
+city,3136,PB,santa cecilia,1,149.9
+city,3137,PI,alegrete do piaui,1,149.9
+city,3138,PI,sao jose do piaui,1,149.9
+city,3139,RN,sao jose do serido,1,149.9
+city,3140,RN,sitio novo,1,149.9
+city,3141,RO,cabixi,1,149.9
+city,3142,RS,ivora,1,149.9
+city,3143,MG,perpetuo socorro,2,149.89
+city,3144,PR,luiziana,2,149.85
+city,3145,CE,pacoti,2,149.8
+city,3146,MT,nova canaa do norte,3,149.78
+city,3147,SC,belmonte,1,149.7
+city,3148,BA,heliopolis,1,149.0
+city,3149,MG,dom joaquim,1,149.0
+city,3150,MG,piracema,1,149.0
+city,3151,MG,ribeiro junqueira,1,149.0
+city,3152,MG,simao pereira,1,149.0
+city,3153,MG,urucania,1,149.0
+city,3154,MT,santo antonio do leste,1,149.0
+city,3155,PR,quatro pontes,1,149.0
+city,3156,RJ,bom jesus do querendo,1,149.0
+city,3157,RS,ibarama,1,149.0
+city,3158,SC,sao domingos,2,148.99
+city,3159,GO,cachoeira dourada,2,148.9
+city,3160,PA,mae do rio,2,148.89
+city,3161,RN,ielmo marinho,2,148.7
+city,3162,MG,sao jose do divino,1,148.0
+city,3163,SC,witmarsum,3,147.79
+city,3164,AL,taquarana,1,146.99
+city,3165,MG,paiva,2,146.2
+city,3166,SP,caiua,2,146.0
+city,3167,MG,ritapolis,3,145.69
+city,3168,RS,esmeralda,1,145.0
+city,3169,BA,candeal,1,144.99
+city,3170,RS,vespasiano correa,1,144.99
+city,3171,PE,macaparana,2,144.88
+city,3172,GO,aruana,2,144.8
+city,3173,RS,putinga,2,144.8
+city,3174,CE,carire,3,144.79
+city,3175,RN,patu,3,144.49
+city,3176,BA,ubata,1,144.0
+city,3177,BA,barra,2,143.9
+city,3178,GO,mara rosa,2,143.9
+city,3179,MG,turvolandia,2,143.9
+city,3180,BA,nova fatima,1,143.8
+city,3181,PR,ourizona,1,143.8
+city,3182,RS,santa barbara do sul,2,143.8
+city,3183,SP,santa maria da serra,2,143.64
+city,3184,PE,capoeiras,1,143.0
+city,3185,SP,lucianopolis,2,142.9
+city,3186,SP,itirapina,2,142.9
+city,3187,RS,victor graeff,2,142.8
+city,3188,PR,chopinzinho,4,142.38
+city,3189,CE,parambu,4,141.86
+city,3190,RS,vila langaro,3,140.64
+city,3191,RJ,visconde de maua,3,140.59
+city,3192,MT,salto do ceu,2,140.39
+city,3193,CE,varzea alegre,2,140.29
+city,3194,BA,jussari,2,139.99
+city,3195,PB,alagoa grande,1,139.99
+city,3196,SC,paial,1,139.99
+city,3197,BA,cravolandia,1,139.9
+city,3198,MG,brejo bonito,1,139.9
+city,3199,MG,central de santa helena,1,139.9
+city,3200,PI,ilha grande,1,139.9
+city,3201,RS,alto alegre,1,139.9
+city,3202,RS,sao joao da urtiga,1,139.9
+city,3203,BA,tabocas do brejo velho,3,139.88
+city,3204,MG,sao geraldo da piedade,1,139.8
+city,3205,PR,sao clemente,1,139.8
+city,3206,RJ,tres irmaos,1,139.8
+city,3207,BA,abrantes,1,139.0
+city,3208,MG,angustura,1,139.0
+city,3209,MG,prudente de morais,2,139.0
+city,3210,PB,caldas brandao,1,139.0
+city,3211,PR,adhemar de barros,1,139.0
+city,3212,PR,jardim olinda,1,139.0
+city,3213,BA,dario meira,2,138.99
+city,3214,GO,simolandia,2,138.99
+city,3215,BA,oliveira dos brejinhos,2,138.9
+city,3216,MG,machacalis,2,138.89
+city,3217,PR,itaguaje,2,138.8
+city,3218,MA,satubinha,2,138.79
+city,3219,MG,senador firmino,2,138.57
+city,3220,PR,clevelandia,3,138.5
+city,3221,MA,pastos bons,2,137.9
+city,3222,PR,iguatu,1,137.9
+city,3223,BA,itapicuru,2,137.33
+city,3224,MT,gaucha do norte,2,136.48
+city,3225,MG,pirajuba,1,135.9
+city,3226,PB,cubati,2,135.89
+city,3227,MS,bataipora,1,135.3
+city,3228,TO,centenario,1,134.99
+city,3229,PE,quixada,1,134.9
+city,3230,PR,ibema,1,134.9
+city,3231,SP,estrela d oeste,1,134.9
+city,3232,MG,matutina,2,134.89
+city,3233,BA,pindai,2,134.8
+city,3234,MG,carrancas,3,134.79
+city,3235,GO,apore,1,134.64
+city,3236,ES,jacigua,2,134.49
+city,3237,SP,lupercio,3,133.79
+city,3238,GO,urutai,3,133.48
+city,3239,MT,itiquira,1,133.0
+city,3240,CE,madalena,1,132.9
+city,3241,PI,agua branca,2,132.9
+city,3242,MG,silvianopolis,3,132.5
+city,3243,SC,caibi,3,132.05
+city,3244,SP,nossa senhora do remedio,2,131.9
+city,3245,ES,iuna,2,131.0
+city,3246,BA,correntina,2,130.99
+city,3247,RS,seberi,2,130.39
+city,3248,SC,ipira,2,130.2
+city,3249,PB,inga,1,130.0
+city,3250,SC,lajeado grande,1,130.0
+city,3251,AL,luziapolis,1,129.99
+city,3252,GO,sao luiz do norte,1,129.99
+city,3253,MG,ibiracatu,1,129.99
+city,3254,PA,floresta do araguaia,1,129.99
+city,3255,PE,agua preta,1,129.99
+city,3256,PR,cruzeiro do iguacu,1,129.99
+city,3257,PR,maua da serra,2,129.99
+city,3258,RN,carnauba dos dantas,1,129.99
+city,3259,RS,chiapetta,1,129.99
+city,3260,MG,orizania,1,129.95
+city,3261,MG,grupiara,1,129.94
+city,3262,BA,itagimirim,1,129.9
+city,3263,CE,flores,1,129.9
+city,3264,MG,itatiaiucu,2,129.9
+city,3265,MT,porto estrela,1,129.9
+city,3266,PA,murucupi,1,129.9
+city,3267,PB,araruna,1,129.9
+city,3268,PB,riacho de santo antonio,1,129.9
+city,3269,PR,amapora,2,129.9
+city,3270,RN,riacho da cruz,1,129.9
+city,3271,CE,araripe,1,129.6
+city,3272,PB,nova floresta,1,129.6
+city,3273,TO,araguacu,1,129.5
+city,3274,BA,mundo novo,1,129.0
+city,3275,MG,comercinho,1,129.0
+city,3276,MG,corrego fundo,1,129.0
+city,3277,MG,paula candido,1,129.0
+city,3278,PR,boa esperanca,1,129.0
+city,3279,SP,alfredo marcondes,1,129.0
+city,3280,SP,jeriquara,1,129.0
+city,3281,TO,carmolandia,1,129.0
+city,3282,PR,grandes rios,2,128.99
+city,3283,MT,castanheira,3,128.98
+city,3284,MG,santa cruz do prata,2,128.9
+city,3285,ES,brejetuba,1,128.89
+city,3286,MT,poxoreu,2,128.57
+city,3287,MA,sao domingos do maranhao,2,127.89
+city,3288,GO,corumba de goias,2,126.99
+city,3289,PR,farol,1,126.99
+city,3290,SC,angelina,1,126.99
+city,3291,BA,itagiba,2,126.89
+city,3292,PE,jatauba,2,126.89
+city,3293,RS,barao de cotegipe,2,126.89
+city,3294,SP,jaborandi,3,126.29
+city,3295,MG,piau,2,125.89
+city,3296,SC,abdon batista,1,125.4
+city,3297,BA,sao desiderio,1,125.0
+city,3298,MT,tapurah,1,125.0
+city,3299,RS,charrua,1,125.0
+city,3300,RS,mariano moro,1,125.0
+city,3301,SP,natividade da serra,1,125.0
+city,3302,MG,inhauma,2,124.98
+city,3303,BA,brejoes,1,124.9
+city,3304,MG,carlos chagas,2,124.8
+city,3305,PR,imbau,2,124.2
+city,3306,MG,coracao de jesus,3,123.9
+city,3307,CE,barreira,1,123.89
+city,3308,MT,juscimeira,2,123.8
+city,3309,BA,ibirapua,1,122.99
+city,3310,GO,aurilandia,1,122.99
+city,3311,PR,santana,1,122.99
+city,3312,RN,felipe guerra,1,122.99
+city,3313,RS,maquine,1,122.99
+city,3314,RS,sao nicolau,1,122.99
+city,3315,PE,caetes,1,122.9
+city,3316,RS,protasio alves,2,122.9
+city,3317,BA,mascote,2,122.4
+city,3318,PR,doutor ulysses,1,122.0
+city,3319,SC,coronel martins,2,121.3
+city,3320,TO,divinopolis do tocantins,1,120.99
+city,3321,GO,araguapaz,2,120.9
+city,3322,RO,mirante da serra,1,120.9
+city,3323,SP,sao francisco,2,120.87
+city,3324,BA,biritinga,1,120.0
+city,3325,MA,miranda do norte,1,120.0
+city,3326,MG,morro do ferro,1,120.0
+city,3327,MG,passa tempo,1,120.0
+city,3328,MS,tacuru,1,120.0
+city,3329,PB,pitanga de estrada,1,120.0
+city,3330,RN,severiano melo,1,120.0
+city,3331,SC,nossa senhora de caravaggio,1,120.0
+city,3332,TO,lajeado,1,120.0
+city,3333,MG,sao joao das missoes,2,119.99
+city,3334,PI,santa cruz do piaui,1,119.99
+city,3335,RS,erebango,1,119.99
+city,3336,RS,nova araca,1,119.99
+city,3337,BA,wagner,1,119.9
+city,3338,CE,mucambo,1,119.9
+city,3339,ES,vila nelita,2,119.9
+city,3340,GO,ipiranga de goias,1,119.9
+city,3341,MG,bela vista de minas,1,119.9
+city,3342,MG,cachoeira dourada,1,119.9
+city,3343,MG,sardoa,1,119.9
+city,3344,MG,serranopolis de minas,1,119.9
+city,3345,SP,bora,1,119.9
+city,3346,RO,presidente medici,2,119.89
+city,3347,MG,aracitaba,2,119.8
+city,3348,PB,areia,2,119.8
+city,3349,MG,antunes,1,119.8
+city,3350,RJ,sacra familia do tingua,1,119.8
+city,3351,RS,silveira martins,1,119.8
+city,3352,SC,morro grande,1,119.8
+city,3353,SC,jose boiteux,1,119.7
+city,3354,MG,ferros,2,119.6
+city,3355,PB,bonito de santa fe,1,119.6
+city,3356,PA,mojui dos campos,2,119.59
+city,3357,BA,central,1,119.5
+city,3358,BA,maiquinique,1,119.4
+city,3359,BA,saude,2,119.4
+city,3360,MG,andrelandia,3,119.36
+city,3361,MG,senador modestino goncalves,2,119.32
+city,3362,MA,araguana,1,119.0
+city,3363,MG,campo alegre de minas,1,119.0
+city,3364,PR,sede alvorada,1,119.0
+city,3365,RS,andre da rocha,1,119.0
+city,3366,SP,meridiano,1,119.0
+city,3367,PR,quinta do sol,3,118.99
+city,3368,PR,sao jose da boa vista,1,118.99
+city,3369,SC,sao cristovao do sul,1,118.99
+city,3370,BA,ibitiara,1,118.9
+city,3371,RS,alpestre,1,118.9
+city,3372,SC,treviso,1,118.9
+city,3373,RO,guajara-mirim,3,118.89
+city,3374,MG,dionisio,2,118.8
+city,3375,BA,barro preto,1,118.8
+city,3376,PR,jardim alegre,2,118.38
+city,3377,SC,cerro negro,1,118.0
+city,3378,RO,cerejeiras,1,117.99
+city,3379,RN,marcelino vieira,1,117.7
+city,3380,MG,durande,2,117.49
+city,3381,MG,sao geraldo do baguari,1,117.3
+city,3382,PR,iretama,1,117.3
+city,3383,PR,rancho alegre d'oeste,1,117.3
+city,3384,PR,sao pedro do iguacu,1,117.3
+city,3385,SP,venda branca,1,117.3
+city,3386,MG,salto da divisa,2,116.98
+city,3387,MG,senhora de oliveira,2,116.9
+city,3388,MS,anastacio,2,116.9
+city,3389,MG,chale,2,116.4
+city,3390,MG,careacu,2,116.13
+city,3391,CE,quixelo,2,115.99
+city,3392,RS,coxilha,2,115.9
+city,3393,TO,duere,1,115.9
+city,3394,SP,jaci,2,115.89
+city,3395,MG,presidente kubitschek,2,115.43
+city,3396,PI,lagoinha do piaui,1,115.0
+city,3397,PI,luis correia,1,115.0
+city,3398,TO,aparecida do rio negro,1,115.0
+city,3399,PR,cantagalo,2,114.99
+city,3400,PE,sao domingos,1,114.94
+city,3401,MG,cruzeiro da fortaleza,2,114.9
+city,3402,PI,bocaina,1,114.9
+city,3403,TO,pugmil,1,114.9
+city,3404,GO,domiciano ribeiro,2,114.89
+city,3405,PB,conceicao,2,114.49
+city,3406,SC,luiz alves,2,114.0
+city,3407,MG,jacinto,2,113.99
+city,3408,MA,chapadinha,3,113.88
+city,3409,RN,lagoa nova,2,113.8
+city,3410,MA,sao joao batista,1,113.0
+city,3411,MS,pedro gomes,1,113.0
+city,3412,PB,alagoa nova,1,113.0
+city,3413,PR,nova santa barbara,1,113.0
+city,3414,GO,aragoiania,1,112.9
+city,3415,MG,estrela do indaia,2,112.8
+city,3416,SP,presidente alves,2,112.61
+city,3417,SP,neves paulista,3,112.58
+city,3418,PR,turvo,2,112.1
+city,3419,RS,cotipora,1,112.0
+city,3420,SP,mariapolis,2,111.9
+city,3421,BA,itagi,2,111.89
+city,3422,RN,extremoz,2,111.79
+city,3423,PR,manfrinopolis,1,111.0
+city,3424,RS,lindolfo collor,1,110.9
+city,3425,PR,ipiranga,3,110.89
+city,3426,BA,wenceslau guimaraes,1,110.0
+city,3427,CE,independencia,1,110.0
+city,3428,PB,lagoa,1,110.0
+city,3429,PI,caldeirao grande do piaui,1,110.0
+city,3430,MG,umburatiba,1,109.99
+city,3431,AL,sao jose da tapera,1,109.9
+city,3432,CE,missi,1,109.9
+city,3433,PB,arara,1,109.9
+city,3434,RN,jandaira,1,109.9
+city,3435,RS,caseiros,1,109.9
+city,3436,RS,ipiranga do sul,1,109.9
+city,3437,SP,nova canaa paulista,2,109.89
+city,3438,RS,sao francisco de assis,2,109.89
+city,3439,CE,ocara,2,109.89
+city,3440,CE,aiuaba,1,109.7
+city,3441,RS,herveiras,1,109.0
+city,3442,GO,arenopolis,1,108.9
+city,3443,MG,japaraiba,1,108.9
+city,3444,MG,francisco dumont,2,108.89
+city,3445,TO,parana,2,108.88
+city,3446,SP,tapirai,2,108.65
+city,3447,MG,itabirinha,1,108.0
+city,3448,SP,ajapi,1,108.0
+city,3449,PB,picui,2,107.99
+city,3450,BA,canarana,1,107.9
+city,3451,RS,capitao,1,107.8
+city,3452,SP,igaracu do tiete,4,107.69
+city,3453,MG,liberdade,3,107.23
+city,3454,SP,mombuca,3,107.14
+city,3455,TO,augustinopolis,1,107.0
+city,3456,PA,santa maria do para,2,106.99
+city,3457,MG,agua comprida,2,106.9
+city,3458,SC,peritiba,2,106.9
+city,3459,SP,anhembi,1,106.9
+city,3460,MG,varjao de minas,2,105.8
+city,3461,PI,itaueira,2,105.28
+city,3462,MA,presidente medici,1,105.0
+city,3463,MG,quatituba,1,105.0
+city,3464,PE,pombos,1,105.0
+city,3465,TO,colmeia,2,105.0
+city,3466,AL,dois riachos,1,104.99
+city,3467,RJ,conrado,1,104.9
+city,3468,SP,rinopolis,2,104.89
+city,3469,MG,santo hipolito,1,104.4
+city,3470,ES,divino de sao lourenco,1,103.97
+city,3471,MG,crisolita,2,103.9
+city,3472,PR,tamarana,2,103.9
+city,3473,SC,lindoia do sul,1,103.9
+city,3474,PR,california,2,103.8
+city,3475,MG,pocoes de paineiras,1,102.89
+city,3476,PI,pimenteiras,2,102.5
+city,3477,MG,planura,2,102.16
+city,3478,ES,governador lindenberg,2,101.97
+city,3479,SP,guzolandia,1,101.62
+city,3480,ES,braco do rio,2,101.49
+city,3481,SC,sao bonifacio,1,101.0
+city,3482,MS,aquidauana,3,100.8
+city,3483,BA,itubera,3,100.73
+city,3484,CE,oros,2,100.65
+city,3485,BA,dom basilio,3,100.28
+city,3486,RS,fortaleza dos valos,1,100.0
+city,3487,SP,rubineia,1,100.0
+city,3488,MG,inconfidentes,2,99.99
+city,3489,BA,banzae,1,99.99
+city,3490,BA,barrocas,1,99.99
+city,3491,BA,campo alegre de lourdes,1,99.99
+city,3492,MA,brejo,1,99.99
+city,3493,MG,bonito de minas,1,99.99
+city,3494,MG,brasopolis,1,99.99
+city,3495,MG,claro dos pocoes,1,99.99
+city,3496,MG,silvano,1,99.99
+city,3497,PE,nazare da mata,1,99.99
+city,3498,RJ,mussurepe,1,99.99
+city,3499,RN,tibau do sul,1,99.99
+city,3500,RS,santa maria do herval,1,99.99
+city,3501,SC,fragosos,1,99.99
+city,3502,SE,japaratuba,1,99.99
+city,3503,SP,santa clara d'oeste,1,99.99
+city,3504,AL,cajueiro,1,99.9
+city,3505,BA,umburanas,1,99.9
+city,3506,CE,caridade,1,99.9
+city,3507,MG,coronel pacheco,1,99.9
+city,3508,MG,felisburgo,1,99.9
+city,3509,MG,olhos d'agua,1,99.9
+city,3510,MG,sao vitor,1,99.9
+city,3511,MT,nova ubirata,1,99.9
+city,3512,PA,nova timboteua,1,99.9
+city,3513,PE,orobo,1,99.9
+city,3514,PR,douradina,1,99.9
+city,3515,RS,sao pedro do butia,1,99.9
+city,3516,SC,frei rogerio,1,99.9
+city,3517,SP,novais,1,99.9
+city,3518,RN,rodolfo fernandes,2,99.89
+city,3519,SC,zortea,2,99.8
+city,3520,SP,getulina,2,99.8
+city,3521,MG,alexandrita,1,99.8
+city,3522,RN,vila flor,1,99.73
+city,3523,AL,pilar,3,99.7
+city,3524,TO,pindorama do tocantins,2,99.66
+city,3525,BA,anguera,1,99.0
+city,3526,BA,conceicao do almeida,1,99.0
+city,3527,CE,palhano,1,99.0
+city,3528,DF,sobradinho,1,99.0
+city,3529,MA,formosa da serra negra,1,99.0
+city,3530,RS,barra do rio azul,1,99.0
+city,3531,SP,paulistania,1,99.0
+city,3532,PB,varzea,1,98.99
+city,3533,MG,varzelandia,2,98.89
+city,3534,MT,sao felix do araguaia,1,98.8
+city,3535,BA,gentio do ouro,1,98.7
+city,3536,RS,sao pedro do sul,1,98.7
+city,3537,RS,barracao,2,98.49
+city,3538,BA,governador mangabeira,1,98.0
+city,3539,CE,jaguaribara,1,98.0
+city,3540,MA,lago verde,1,98.0
+city,3541,MG,vermelho,1,98.0
+city,3542,PA,monte alegre,1,98.0
+city,3543,GO,barro alto,1,97.9
+city,3544,RJ,sao jose do ribeirao,1,97.9
+city,3545,SP,aramina,1,97.9
+city,3546,BA,sitio do quinto,2,97.89
+city,3547,MT,santo antonio do leverger,1,97.0
+city,3548,RS,eugenio de castro,1,97.0
+city,3549,TO,ananas,1,96.8
+city,3550,MG,ingai,1,96.0
+city,3551,MG,sao bras do suacui,2,95.99
+city,3552,MA,benedito leite,1,95.9
+city,3553,RS,aguas claras,1,95.8
+city,3554,GO,planaltina de goias,2,95.6
+city,3555,CE,meruoca,2,95.0
+city,3556,MA,sao benedito do rio preto,1,95.0
+city,3557,MT,ipiranga do norte,1,95.0
+city,3558,PE,ferreiros,1,95.0
+city,3559,GO,goiandira,1,94.9
+city,3560,SP,gaviao peixoto,2,94.89
+city,3561,MG,patrocinio do muriae,2,94.8
+city,3562,MS,caracol,1,94.0
+city,3563,GO,portelandia,2,93.99
+city,3564,MA,boa vista do gurupi,2,93.89
+city,3565,PR,entre rios do oeste,3,93.89
+city,3566,PR,sao carlos do ivai,1,93.0
+city,3567,SP,coronel macedo,2,92.9
+city,3568,MG,vila pereira,1,92.8
+city,3569,RS,aratiba,1,92.5
+city,3570,AC,epitaciolandia,1,92.34
+city,3571,BA,barro alto,2,91.99
+city,3572,SP,monte castelo,1,91.5
+city,3573,BA,planalto,1,91.0
+city,3574,RS,quevedos,2,90.9
+city,3575,MA,senador la rocque,1,90.0
+city,3576,PB,manaira,1,90.0
+city,3577,PR,novo itacolomi,1,90.0
+city,3578,GO,britania,1,89.99
+city,3579,MA,cajapio,1,89.99
+city,3580,MG,palmopolis,1,89.99
+city,3581,MG,vitorinos,1,89.99
+city,3582,MT,conquista d'oeste,1,89.99
+city,3583,PB,brejo dos santos,1,89.99
+city,3584,PR,marilena,1,89.99
+city,3585,PR,paranapoema,1,89.99
+city,3586,SP,pontes gestal,1,89.99
+city,3587,SP,tapinas,1,89.99
+city,3588,TO,peixe,1,89.99
+city,3589,AL,coite do noia,1,89.9
+city,3590,BA,retirolandia,1,89.9
+city,3591,ES,atilio vivacqua,1,89.9
+city,3592,ES,santa leopoldina,1,89.9
+city,3593,ES,vargem grande do soturno,1,89.9
+city,3594,GO,jaupaci,1,89.9
+city,3595,MA,santa rita,1,89.9
+city,3596,MG,braunas,1,89.9
+city,3597,MG,estrela do sul,1,89.9
+city,3598,MG,ilicinea,1,89.9
+city,3599,MG,lamim,1,89.9
+city,3600,MS,bandeirantes,1,89.9
+city,3601,MS,coronel sapucaia,1,89.9
+city,3602,PE,machados,1,89.9
+city,3603,PR,bom sucesso,1,89.9
+city,3604,PR,contenda,1,89.9
+city,3605,PR,guapirama,1,89.9
+city,3606,PR,rancho alegre,1,89.9
+city,3607,PR,sao jorge d'oeste,1,89.9
+city,3608,PR,sao jorge do patrocinio,2,89.9
+city,3609,RJ,penedo,1,89.9
+city,3610,RN,coronel joao pessoa,1,89.9
+city,3611,RO,cujubim,1,89.9
+city,3612,RR,bonfim,1,89.9
+city,3613,RS,pedras altas,1,89.9
+city,3614,SE,itabi,1,89.9
+city,3615,SP,redencao da serra,1,89.9
+city,3616,SP,riversul,1,89.9
+city,3617,SP,macaubal,1,89.8
+city,3618,SP,mogi-mirim,2,89.8
+city,3619,MG,capela nova,1,89.77
+city,3620,MG,fonseca,1,89.65
+city,3621,AL,atalaia,1,89.58
+city,3622,SC,aguas mornas,1,89.15
+city,3623,MG,arapua,1,89.0
+city,3624,MG,taparuba,1,89.0
+city,3625,PB,lucena,1,89.0
+city,3626,PB,sao francisco,1,89.0
+city,3627,PR,coronel domingos soares,1,89.0
+city,3628,RS,general camara,1,89.0
+city,3629,RS,vanini,1,89.0
+city,3630,SE,aquidaba,1,89.0
+city,3631,MG,antonio pereira,2,88.99
+city,3632,MA,alto alegre do maranhao,1,88.9
+city,3633,SP,sao pedro do turvo,2,88.9
+city,3634,DF,guara,2,88.79
+city,3635,MG,goiana,3,88.7
+city,3636,PE,xexeu,1,87.5
+city,3637,SE,carmopolis,2,87.31
+city,3638,MG,uniao de minas,3,87.09
+city,3639,RS,coqueiro baixo,2,86.99
+city,3640,PR,pato bragado,2,86.7
+city,3641,BA,varzea nova,1,86.0
+city,3642,PB,sao mamede,1,86.0
+city,3643,MA,moncao,1,85.99
+city,3644,AP,vitoria do jari,1,85.95
+city,3645,ES,novo brasil,1,85.9
+city,3646,MG,bom jesus da penha,2,85.89
+city,3647,PR,vila nova,2,85.47
+city,3648,SP,piquerobi,1,85.0
+city,3649,BA,cotegipe,1,84.99
+city,3650,MG,entre folhas,1,84.99
+city,3651,MG,major porto,1,84.99
+city,3652,PB,montadas,1,84.99
+city,3653,PE,santo antonio das queimadas,1,84.99
+city,3654,PI,lagoa do piaui,1,84.99
+city,3655,PR,nova esperanca do sudoeste,1,84.99
+city,3656,RN,janduis,1,84.99
+city,3657,RS,vila nova do sul,1,84.99
+city,3658,BA,santa brigida,1,84.9
+city,3659,PB,serra branca,1,84.9
+city,3660,PR,perola independente,1,84.9
+city,3661,GO,itaguaru,2,84.89
+city,3662,TO,esperantina,1,84.44
+city,3663,MG,guarda-mor,2,83.9
+city,3664,MT,rio branco,3,83.89
+city,3665,RS,senador salgado filho,1,83.8
+city,3666,GO,turvania,2,83.7
+city,3667,GO,ouro verde de goias,1,82.9
+city,3668,GO,itaguacu,2,82.89
+city,3669,RS,tres forquilhas,1,82.8
+city,3670,GO,jussara,3,82.79
+city,3671,MG,riachinho,2,82.34
+city,3672,SP,santa salete,1,81.99
+city,3673,SP,candido rodrigues,4,81.79
+city,3674,RS,sinimbu,2,81.78
+city,3675,CE,assare,1,81.0
+city,3676,TO,barrolandia,2,80.99
+city,3677,BA,piata,2,80.98
+city,3678,MG,bias fortes,2,80.9
+city,3679,MG,ouro verde de minas,2,80.79
+city,3680,MA,sao joao do paraiso,1,80.04
+city,3681,PB,assuncao,1,80.0
+city,3682,PR,perobal,1,80.0
+city,3683,SE,monte alegre de sergipe,1,80.0
+city,3684,MG,ewbank da camara,1,79.99
+city,3685,PE,cha de alegria,1,79.99
+city,3686,RN,frutuoso gomes,1,79.99
+city,3687,RS,barao do triunfo,1,79.99
+city,3688,SC,coronel freitas,1,79.99
+city,3689,SE,nossa senhora de lourdes,1,79.99
+city,3690,SP,iaras,1,79.99
+city,3691,MG,materlandia,2,79.98
+city,3692,RS,monte belo do sul,1,79.98
+city,3693,AL,novo lino,1,79.9
+city,3694,BA,andarai,1,79.9
+city,3695,BA,filadelfia,1,79.9
+city,3696,ES,paraju,1,79.9
+city,3697,ES,ponto belo,1,79.9
+city,3698,MA,santa luzia do parua,1,79.9
+city,3699,MA,vargem grande,1,79.9
+city,3700,MG,campo azul,1,79.9
+city,3701,MG,olaria,1,79.9
+city,3702,PR,querencia do norte,1,79.9
+city,3703,RS,dezesseis de novembro,1,79.9
+city,3704,RS,rio dos indios,1,79.9
+city,3705,SC,paraiso,1,79.9
+city,3706,SP,ubirajara,1,79.9
+city,3707,RS,santana da boa vista,2,79.89
+city,3708,BA,elisio medrado,2,79.82
+city,3709,CE,banabuiu,1,79.0
+city,3710,GO,divinopolis de goias,1,79.0
+city,3711,GO,teresina de goias,1,79.0
+city,3712,PE,sao joaquim do monte,1,79.0
+city,3713,RJ,santa rita da floresta,1,79.0
+city,3714,RS,ipiranga,1,79.0
+city,3715,SP,nantes,1,79.0
+city,3716,SP,rincao,1,79.0
+city,3717,TO,praia norte,1,79.0
+city,3718,MG,sao francisco de paula,2,78.89
+city,3719,SP,vargem,2,78.8
+city,3720,PE,aracoiaba,2,78.67
+city,3721,PA,aurora do para,1,78.0
+city,3722,PI,inhuma,1,78.0
+city,3723,SC,monte castelo,1,78.0
+city,3724,TO,almas,1,78.0
+city,3725,MG,santo antonio do aventureiro,1,77.99
+city,3726,RS,sao jose do inhacora,1,77.99
+city,3727,MT,figueiropolis d'oeste,2,77.98
+city,3728,MG,sapucaia,1,77.9
+city,3729,SE,cristinapolis,1,77.9
+city,3730,BA,paripiranga,2,77.71
+city,3731,MG,alagoa,1,77.68
+city,3732,MG,juvenilia,2,77.48
+city,3733,SP,suzanapolis,1,76.9
+city,3734,RS,augusto pestana,2,76.88
+city,3735,CE,antonina do norte,1,76.8
+city,3736,MG,bras pires,2,76.8
+city,3737,MS,deodapolis,2,76.8
+city,3738,SE,campo do brito,1,76.8
+city,3739,MG,brasilandia de minas,1,76.25
+city,3740,BA,aracatu,1,75.99
+city,3741,AL,ibateguara,2,75.9
+city,3742,PR,pirapo,1,75.27
+city,3743,MG,felixlandia,1,75.0
+city,3744,MS,jaraguari,2,75.0
+city,3745,PB,jerico,1,75.0
+city,3746,SP,guatapara,1,75.0
+city,3747,SP,nova guataporanga,1,75.0
+city,3748,MG,dom cavati,1,74.99
+city,3749,MG,vargem alegre,1,74.99
+city,3750,AC,porto acre,1,74.9
+city,3751,MG,frei gaspar,1,74.9
+city,3752,MG,nacip raydan,1,74.9
+city,3753,PI,pedro ii,1,74.9
+city,3754,RS,lagoa dos tres cantos,1,74.9
+city,3755,SC,novo horizonte,1,74.9
+city,3756,SP,cassia dos coqueiros,1,74.9
+city,3757,SP,espigao,2,74.89
+city,3758,BA,adustina,1,74.8
+city,3759,PR,alto alegre do iguacu,2,74.7
+city,3760,PR,adrianopolis,1,73.9
+city,3761,RS,santo antonio do palma,2,73.89
+city,3762,MA,joselandia,1,73.35
+city,3763,MG,monte formoso,2,72.99
+city,3764,MG,pedra do indaia,1,72.99
+city,3765,CE,itarema,1,72.9
+city,3766,PR,mato rico,1,72.9
+city,3767,RO,cacaulandia,1,72.9
+city,3768,PI,avelino lopes,2,72.89
+city,3769,BA,arraial d ajuda,1,72.62
+city,3770,SP,serra azul,1,72.5
+city,3771,BA,salobro,1,72.2
+city,3772,MA,matoes,1,72.0
+city,3773,BA,piripa,2,71.99
+city,3774,SP,termas de ibira,1,71.9
+city,3775,RS,taquarucu do sul,1,70.0
+city,3776,SC,bom retiro,1,70.0
+city,3777,MG,ravena,1,69.99
+city,3778,MS,anaurilandia,1,69.99
+city,3779,MT,itanhanga,1,69.99
+city,3780,PB,juripiranga,1,69.99
+city,3781,SP,cipo-guacu,1,69.99
+city,3782,SP,planalto,1,69.99
+city,3783,BA,boquira,1,69.9
+city,3784,ES,laranja da terra,1,69.9
+city,3785,MG,glaura,1,69.9
+city,3786,MG,itutinga,1,69.9
+city,3787,MG,moeda,1,69.9
+city,3788,MG,morro do pilar,1,69.9
+city,3789,MG,sao francisco do gloria,1,69.9
+city,3790,PR,florida,1,69.9
+city,3791,PR,formosa do oeste,1,69.9
+city,3792,PR,vila reis,1,69.9
+city,3793,RJ,macuco,1,69.9
+city,3794,RO,ministro andreazza,1,69.9
+city,3795,RS,nova padua,1,69.9
+city,3796,RS,piratini,1,69.9
+city,3797,SP,onda verde,1,69.81
+city,3798,MG,cascalho rico,1,69.0
+city,3799,MS,anhandui,1,69.0
+city,3800,PA,igarape-acu,1,69.0
+city,3801,PI,lagoa de sao francisco,1,68.99
+city,3802,RS,guarani das missoes,2,68.66
+city,3803,PR,ilha dos valadares,1,67.99
+city,3804,RJ,valao do barro,1,67.1
+city,3805,PR,conselheiro mairinck,1,67.0
+city,3806,SP,buritizal,2,66.99
+city,3807,MG,rio doce,1,66.0
+city,3808,RN,angicos,1,65.99
+city,3809,MG,bertopolis,1,65.9
+city,3810,PR,santo inacio,1,65.9
+city,3811,MG,capitao eneas,1,65.6
+city,3812,MA,goncalves dias,1,65.0
+city,3813,PR,serra dos dourados,1,65.0
+city,3814,SE,ribeiropolis,1,65.0
+city,3815,SP,paranapua,2,64.99
+city,3816,PE,alianca,1,64.99
+city,3817,BA,teodoro sampaio,1,64.9
+city,3818,PE,itaquitinga,2,64.89
+city,3819,AL,matriz de camaragibe,1,64.0
+city,3820,RS,sao jorge,1,63.99
+city,3821,RJ,passa tres,2,63.85
+city,3822,AL,agua branca,1,63.8
+city,3823,BA,anage,1,63.8
+city,3824,PR,guairaca,1,63.8
+city,3825,BA,cristopolis,2,63.41
+city,3826,RS,garruchos,1,62.9
+city,3827,MS,terenos,1,62.89
+city,3828,RN,pedro velho,1,61.99
+city,3829,RS,tapera,1,61.8
+city,3830,BA,ibipeba,1,61.7
+city,3831,BA,muquem do sao francisco,2,61.32
+city,3832,SP,pontalinda,2,60.8
+city,3833,SP,taiacu,1,60.5
+city,3834,MG,pavao,1,60.0
+city,3835,SP,guarapua,1,60.0
+city,3836,BA,jandaira,1,59.99
+city,3837,MG,camacho,1,59.99
+city,3838,PA,morada nova,1,59.99
+city,3839,RS,novo machado,1,59.99
+city,3840,ES,praia grande,1,59.9
+city,3841,MG,lagoa dos patos,1,59.9
+city,3842,MG,mesquita,1,59.9
+city,3843,MG,padre paraiso,1,59.9
+city,3844,MG,pinhotiba,1,59.9
+city,3845,MG,santa rita do itueto,1,59.9
+city,3846,MG,sao domingos,1,59.9
+city,3847,MG,sao domingos das dores,1,59.9
+city,3848,MS,brasilandia,1,59.9
+city,3849,PA,mocajuba,1,59.9
+city,3850,PR,sao miguel do cambui,1,59.9
+city,3851,RN,messias targino,1,59.9
+city,3852,RS,cerrito,1,59.9
+city,3853,RS,rainha do mar,1,59.9
+city,3854,SP,oleo,1,59.9
+city,3855,SP,palmares paulista,1,59.9
+city,3856,SP,pedranopolis,1,59.9
+city,3857,SP,sarutaia,1,59.9
+city,3858,TO,buriti do tocantins,1,59.9
+city,3859,TO,fatima,1,59.9
+city,3860,RS,porto lucena,1,59.89
+city,3861,MG,sao mateus de minas,1,59.88
+city,3862,SP,salmourao,2,59.88
+city,3863,MG,campo florido,1,59.8
+city,3864,AC,brasileia,1,59.7
+city,3865,RS,jacuizinho,1,59.54
+city,3866,SC,galvao,1,59.5
+city,3867,MT,novo mundo,1,59.15
+city,3868,BA,lamarao,1,59.0
+city,3869,CE,lages,1,59.0
+city,3870,MG,queixada,1,59.0
+city,3871,SC,rio rufino,1,59.0
+city,3872,SP,jamaica,1,59.0
+city,3873,BA,cairu,1,58.99
+city,3874,CE,croata,1,58.99
+city,3875,CE,uruburetama,1,58.99
+city,3876,GO,hidrolandia,1,58.99
+city,3877,MG,paineiras,1,58.99
+city,3878,PB,pilar,1,58.99
+city,3879,PR,nova america da colina,1,58.99
+city,3880,SP,anhumas,1,58.99
+city,3881,PR,palmeirinha,2,58.92
+city,3882,BA,castro alves,2,58.9
+city,3883,PR,porto amazonas,2,58.79
+city,3884,PR,matelandia,2,57.98
+city,3885,AM,itacoatiara,1,57.98
+city,3886,MS,sonora,2,57.98
+city,3887,BA,caem,1,57.9
+city,3888,PR,barra do jacare,1,57.9
+city,3889,RJ,bacaxa,1,57.9
+city,3890,MG,rubelita,1,57.89
+city,3891,BA,condeuba,1,56.99
+city,3892,BA,varzea do poco,1,56.99
+city,3893,PR,alto paraiso,1,56.99
+city,3894,PR,santa cecilia do pavao,1,56.99
+city,3895,RS,itaara,1,56.99
+city,3896,SP,iacri,2,56.98
+city,3897,PR,inaja,2,56.9
+city,3898,ES,sao joao do sobrado,1,55.92
+city,3899,BA,dom macedo costa,1,55.9
+city,3900,BA,itamira,2,55.9
+city,3901,MG,berilo,1,55.9
+city,3902,MG,jaguaracu,1,55.9
+city,3903,PR,campo do tenente,1,55.9
+city,3904,TO,arapoema,1,55.9
+city,3905,SP,itaoca,1,55.8
+city,3906,CE,taperuaba,1,55.49
+city,3907,SP,balbinos,1,55.32
+city,3908,BA,salinas da margarida,1,55.0
+city,3909,MG,tocos do moji,1,55.0
+city,3910,MS,porto murtinho,1,55.0
+city,3911,RS,novo cabrais,1,55.0
+city,3912,BA,amargosa,1,54.99
+city,3913,MG,canaa,1,54.99
+city,3914,PR,alto sao joao,1,54.99
+city,3915,SP,pereiras,1,54.99
+city,3916,CE,itapiuna,2,54.98
+city,3917,BA,carnaiba do sertao,1,54.98
+city,3918,PB,prata,1,54.9
+city,3919,PB,santo andre,1,54.9
+city,3920,RS,pouso novo,1,54.9
+city,3921,RS,sete de setembro,1,54.9
+city,3922,SC,guaraciaba,1,54.9
+city,3923,PR,nossa senhora das gracas,2,54.8
+city,3924,BA,sento se,1,53.99
+city,3925,MG,monsenhor paulo,1,53.99
+city,3926,MG,cajuri,1,53.9
+city,3927,MS,angelica,1,53.9
+city,3928,PR,santana do itarare,1,53.9
+city,3929,GO,brazabrantes,2,53.5
+city,3930,SC,presidente nereu,1,52.99
+city,3931,RS,cerro grande,1,52.9
+city,3932,RS,gramado xavier,1,52.9
+city,3933,RS,nova boa vista,1,52.9
+city,3934,BA,ibirataia,2,52.8
+city,3935,MG,sao thome das letras,2,52.8
+city,3936,MG,sao benedito,1,52.64
+city,3937,SP,piacatu,1,51.19
+city,3938,GO,nova america,1,51.0
+city,3939,ES,pacotuba,1,50.9
+city,3940,RN,vicosa,1,50.9
+city,3941,PB,pedra lavrada,1,50.0
+city,3942,RS,padre gonzales,1,50.0
+city,3943,BA,cocos,1,49.99
+city,3944,GO,mossamedes,1,49.99
+city,3945,GO,nova roma,1,49.99
+city,3946,MG,pratapolis,1,49.99
+city,3947,MG,serra do salitre,1,49.99
+city,3948,SP,bandeirantes d'oeste,1,49.99
+city,3949,MG,amparo da serra,1,49.95
+city,3950,AL,maribondo,1,49.9
+city,3951,AL,murici,1,49.9
+city,3952,BA,chorrocho,1,49.9
+city,3953,DF,ceilandia,1,49.9
+city,3954,ES,quilometro 14 do mutum,1,49.9
+city,3955,MA,santa quiteria do maranhao,1,49.9
+city,3956,MG,caparao,1,49.9
+city,3957,MG,miradouro,1,49.9
+city,3958,MG,patis,1,49.9
+city,3959,MG,santana de pirapama,1,49.9
+city,3960,PA,juruti,1,49.9
+city,3961,PR,guaraquecaba,1,49.9
+city,3962,PR,santa margarida,1,49.9
+city,3963,RJ,pureza,1,49.9
+city,3964,RN,pedra preta,1,49.9
+city,3965,RS,almirante tamandare do sul,1,49.9
+city,3966,RS,selbach,1,49.9
+city,3967,SC,agrolandia,1,49.9
+city,3968,SC,calmon,1,49.9
+city,3969,SC,rio dos cedros,1,49.9
+city,3970,SC,santa terezinha,1,49.9
+city,3971,SP,palmeira d oeste,1,49.9
+city,3972,PR,bocaiuva do sul,2,49.89
+city,3973,SP,corumbatai,2,49.59
+city,3974,PR,doce grande,1,49.49
+city,3975,RS,jacutinga,1,49.39
+city,3976,MT,sao jose do xingu,1,49.3
+city,3977,BA,mansidao,1,49.0
+city,3978,ES,araguaia,1,49.0
+city,3979,MA,bela vista do maranhao,1,49.0
+city,3980,PA,jacareacanga,1,49.0
+city,3981,PE,tamandare,1,49.0
+city,3982,PR,foz do jordao,1,49.0
+city,3983,PR,vitorino,1,49.0
+city,3984,SC,iomere,1,49.0
+city,3985,SP,elisiario,1,49.0
+city,3986,SP,tuiuti,1,49.0
+city,3987,PA,pau d'arco,1,48.9
+city,3988,PR,santa lucia,1,48.9
+city,3989,RN,bodo,1,48.9
+city,3990,MG,itaguara,2,48.89
+city,3991,RS,machadinho,1,48.0
+city,3992,SE,indiaroba,1,48.0
+city,3993,MS,ribas do rio pardo,1,47.9
+city,3994,SP,populina,1,47.6
+city,3995,RS,tiradentes do sul,1,46.86
+city,3996,CE,amontada,1,45.9
+city,3997,GO,crominia,1,45.9
+city,3998,MA,humberto de campos,1,45.9
+city,3999,MS,gloria de dourados,1,45.8
+city,4000,BA,dias d avila,1,45.0
+city,4001,BA,ibiajara,1,45.0
+city,4002,BA,ribeira do amparo,1,45.0
+city,4003,PR,sao sebastiao da amoreira,1,45.0
+city,4004,RN,antonio martins,1,45.0
+city,4005,SP,queiroz,1,45.0
+city,4006,CE,tabuleiro do norte,1,44.99
+city,4007,PB,pedra branca,1,44.99
+city,4008,PR,fenix,1,44.99
+city,4009,BA,apora,1,44.9
+city,4010,RS,pontao,1,44.9
+city,4011,BA,baixa grande,1,44.0
+city,4012,MG,ubai,1,43.5
+city,4013,PR,candoi,1,43.0
+city,4014,SP,agisse,1,43.0
+city,4015,AL,traipu,1,42.99
+city,4016,BA,guaratinga,2,42.99
+city,4017,MG,cedro do abaete,1,42.99
+city,4018,RO,castanheiras,1,42.9
+city,4019,BA,aribice,1,42.0
+city,4020,RN,agua nova,1,42.0
+city,4021,MT,nobres,1,41.99
+city,4022,AL,passo de camaragibe,1,41.98
+city,4023,SP,florinia,1,41.5
+city,4024,MG,ponto dos volantes,2,41.4
+city,4025,RS,mampituba,1,40.95
+city,4026,MA,maranhaozinho,1,40.9
+city,4027,PR,juranda,2,40.9
+city,4028,BA,capela do alto alegre,1,39.99
+city,4029,BA,igapora,1,39.99
+city,4030,MG,conceicao da ibitipoca,1,39.99
+city,4031,PE,sao benedito do sul,1,39.99
+city,4032,PE,siriji,1,39.99
+city,4033,PE,terezinha,1,39.99
+city,4034,RN,vera cruz,1,39.99
+city,4035,SC,ponte alta do norte,1,39.99
+city,4036,SE,riachuelo,1,39.97
+city,4037,AL,girau do ponciano,1,39.9
+city,4038,BA,itaju do colonia,1,39.9
+city,4039,BA,varzedo,1,39.9
+city,4040,MG,desterro de entre rios,1,39.9
+city,4041,MG,natercia,1,39.9
+city,4042,PE,cupira,1,39.9
+city,4043,RO,mutum parana,1,39.9
+city,4044,RS,alegria,1,39.9
+city,4045,RS,itatiba do sul,1,39.9
+city,4046,PB,mae d'agua,1,39.89
+city,4047,PR,campo magro,1,39.8
+city,4048,GO,formoso,1,39.0
+city,4049,MG,coimbra,1,38.9
+city,4050,MG,acucena,1,38.0
+city,4051,MG,santa maria do salto,1,38.0
+city,4052,BA,belmonte,1,37.99
+city,4053,MA,passagem franca,1,37.98
+city,4054,MG,joaima,1,37.9
+city,4055,RS,unistalda,1,37.9
+city,4056,CE,pindoretama,1,37.55
+city,4057,BA,jussiape,1,37.0
+city,4058,PE,nossa senhora do o,1,37.0
+city,4059,PI,alvorada do gurgueia,1,37.0
+city,4060,BA,santana do sobrado,1,36.9
+city,4061,MS,inocencia,1,36.9
+city,4062,MS,sanga puita,1,36.9
+city,4063,CE,pedra branca,2,36.89
+city,4064,CE,lagoa do mato,1,35.99
+city,4065,MG,divino das laranjeiras,1,35.9
+city,4066,MG,virginia,1,35.9
+city,4067,PR,boa esperanca do iguacu,1,35.9
+city,4068,RN,florania,1,35.5
+city,4069,CE,capistrano,1,35.0
+city,4070,MG,miravania,1,35.0
+city,4071,PB,sao bentinho,1,35.0
+city,4072,MA,peri mirim,1,34.99
+city,4073,MS,paraiso das aguas,1,34.99
+city,4074,BA,antonio goncalves,1,34.9
+city,4075,PB,teixeira,1,34.9
+city,4076,PR,sao jorge do oeste,1,34.9
+city,4077,SP,gabriel monteiro,1,34.9
+city,4078,MG,martinesia,1,34.89
+city,4079,SP,parisi,1,34.49
+city,4080,SC,arvoredo,1,34.3
+city,4081,RJ,jaguarembe,1,33.99
+city,4082,MG,vermelho novo,1,33.87
+city,4083,RS,vitoria das missoes,1,33.8
+city,4084,GO,damianopolis,2,33.64
+city,4085,RS,guabiju,1,33.6
+city,4086,CE,itaicaba,1,32.99
+city,4087,MS,prudencio thomaz,1,32.99
+city,4088,RS,colinas,1,32.99
+city,4089,GO,morro agudo de goias,1,32.9
+city,4090,PA,santo antonio do taua,1,32.9
+city,4091,RJ,bemposta,1,32.0
+city,4092,RJ,jamapara,1,32.0
+city,4093,RS,picada cafe,1,32.0
+city,4094,BA,cabaceiras do paraguacu,1,31.9
+city,4095,MA,sao francisco do brejao,1,31.9
+city,4096,MG,morro vermelho,1,31.9
+city,4097,PA,ourem,1,31.9
+city,4098,PR,alexandra,1,31.9
+city,4099,RS,barao,1,31.9
+city,4100,SC,santa cruz do timbo,1,30.99
+city,4101,RN,lagoa salgada,1,30.24
+city,4102,SC,dona emma,1,30.21
+city,4103,AP,porto grande,1,29.99
+city,4104,BA,gongogi,1,29.99
+city,4105,BA,igrapiuna,1,29.99
+city,4106,CE,coreau,1,29.99
+city,4107,GO,buriti alegre,1,29.99
+city,4108,MA,arame,1,29.99
+city,4109,MG,centralina,1,29.99
+city,4110,MG,santa rita de jacutinga,1,29.99
+city,4111,MG,senhora dos remedios,1,29.99
+city,4112,MS,guia lopes da laguna,1,29.99
+city,4113,MT,vila bela da santissima trindade,1,29.99
+city,4114,PI,angical do piaui,1,29.99
+city,4115,RS,segredo,1,29.94
+city,4116,AL,sao bras,1,29.9
+city,4117,MG,antonio carlos,1,29.9
+city,4118,MG,pescador,1,29.9
+city,4119,MT,ribeirao cascalheira,1,29.9
+city,4120,PR,sulina,1,29.9
+city,4121,RS,marques de souza,1,29.9
+city,4122,TO,nova olinda,1,29.9
+city,4123,PE,jurema,1,29.5
+city,4124,RS,monte bonito,1,29.5
+city,4125,BA,pirai do norte,1,29.49
+city,4126,PR,jussara,1,29.49
+city,4127,PI,caxingo,1,29.0
+city,4128,PR,rosario do ivai,1,29.0
+city,4129,SP,boraceia,1,29.0
+city,4130,SP,fernao,1,29.0
+city,4131,TO,combinado,1,29.0
+city,4132,CE,ibicuitinga,1,28.99
+city,4133,MG,indianopolis,1,28.99
+city,4134,PR,vitoria,1,28.99
+city,4135,RS,paraiso do sul,1,28.99
+city,4136,MG,silveira carvalho,1,28.9
+city,4137,RJ,corrego do ouro,1,28.9
+city,4138,BA,acajutiba,1,28.89
+city,4139,RJ,barao de juparana,1,28.49
+city,4140,MA,rosario,1,28.12
+city,4141,SP,turmalina,1,28.0
+city,4142,ES,sao joao de petropolis,1,27.99
+city,4143,GO,novo planalto,1,27.99
+city,4144,PA,igarape-miri,1,27.99
+city,4145,PR,laranjal,1,27.99
+city,4146,RN,sao tome,1,27.99
+city,4147,RS,boa vista do sul,1,27.99
+city,4148,BA,sao felix,1,27.9
+city,4149,PR,icaraima,1,27.9
+city,4150,PR,corumbatai do sul,1,27.49
+city,4151,ES,ibiracu,1,27.3
+city,4152,GO,turvelandia,1,27.3
+city,4153,PA,ulianopolis,1,27.3
+city,4154,RN,sao joao do sabugi,1,26.9
+city,4155,MA,bom jardim,1,25.9
+city,4156,MS,eldorado,1,25.9
+city,4157,RS,coqueiros do sul,1,25.73
+city,4158,MG,corrego danta,1,25.4
+city,4159,ES,angelo frechiani,1,25.32
+city,4160,MG,guinda,1,25.0
+city,4161,MG,santana do capivari,1,25.0
+city,4162,MT,nova guarita,1,25.0
+city,4163,GO,flores de goias,1,24.99
+city,4164,MA,sitio novo,1,24.99
+city,4165,PA,tome-acu,1,24.99
+city,4166,PI,sebastiao leal,1,24.99
+city,4167,SC,leoberto leal,1,24.99
+city,4168,SC,uniao do oeste,1,24.99
+city,4169,MG,delfim moreira,1,24.9
+city,4170,MG,desterro do melo,1,24.9
+city,4171,MG,sobralia,1,24.9
+city,4172,PI,rio grande do piaui,1,24.9
+city,4173,BA,satiro dias,1,24.5
+city,4174,GO,mutunopolis,1,24.41
+city,4175,PE,vertentes,1,23.99
+city,4176,SE,malhador,1,23.99
+city,4177,RN,jardim de piranhas,1,23.9
+city,4178,SP,nova independencia,1,23.9
+city,4179,TO,novo jardim,1,23.9
+city,4180,AL,santa luzia do norte,1,23.8
+city,4181,RJ,sao sebastiao de campos,1,23.8
+city,4182,BA,ipecaeta,1,23.4
+city,4183,MG,pedra menina,1,23.4
+city,4184,BA,monte santo,1,23.21
+city,4185,GO,jandaia,1,23.2
+city,4186,RJ,cambiasca,1,22.99
+city,4187,RS,serio,1,22.9
+city,4188,SP,nova luzitania,1,22.9
+city,4189,RS,pareci novo,1,22.0
+city,4190,RS,vista alegre,1,22.0
+city,4191,RS,vale do sol,1,21.99
+city,4192,AL,vicosa,1,21.9
+city,4193,PI,francisco santos,1,20.9
+city,4194,RS,sertao santana,1,20.9
+city,4195,SE,sao miguel do aleixo,1,20.0
+city,4196,TO,pium,1,20.0
+city,4197,BA,caturama,1,19.99
+city,4198,GO,jardim abc de goias,1,19.99
+city,4199,MG,cuite velho,1,19.99
+city,4200,PR,barracao,1,19.99
+city,4201,RN,monte alegre,1,19.99
+city,4202,BA,joao dourado,1,19.9
+city,4203,BA,nova redencao,1,19.9
+city,4204,MG,minduri,1,19.9
+city,4205,PR,tupassi,1,19.9
+city,4206,RN,sao rafael,1,19.9
+city,4207,RS,faxinalzinho,1,19.9
+city,4208,RS,pinhal da serra,1,19.9
+city,4209,SC,presidente castello branco,1,19.9
+city,4210,SE,santo amaro das brotas,1,19.9
+city,4211,SP,aparecida d'oeste,1,19.9
+city,4212,RN,santa maria,1,19.83
+city,4213,SC,caxambu do sul,1,19.5
+city,4214,PR,balsa nova,1,19.45
+city,4215,CE,pires ferreira,1,18.95
+city,4216,CE,vicosa do ceara,1,18.95
+city,4217,PR,leopolis,1,18.9
+city,4218,RS,uniao da serra,1,18.5
+city,4219,GO,montividiu do norte,1,17.99
+city,4220,MG,uruana de minas,1,17.9
+city,4221,SC,macieira,1,17.46
+city,4222,MG,crucilandia,1,17.0
+city,4223,RS,agudo,1,17.0
+city,4224,RS,presidente lucena,1,16.99
+city,4225,GO,trombas,1,16.97
+city,4226,DF,santa maria,1,16.9
+city,4227,PI,simplicio mendes,1,16.6
+city,4228,RS,travesseiro,1,16.6
+city,4229,CE,porteiras,1,16.55
+city,4230,MG,sao bento abade,1,16.0
+city,4231,MA,amapa do maranhao,1,15.9
+city,4232,PI,demerval lobao,1,15.0
+city,4233,CE,missao velha,1,14.99
+city,4234,CE,mauriti,1,14.9
+city,4235,GO,cabeceiras,1,14.9
+city,4236,PR,ouro verde do oeste,1,14.9
+city,4237,RJ,boa ventura,1,14.9
+city,4238,RS,estrela velha,1,14.9
+city,4239,SP,ibitiuva,1,14.9
+city,4240,RJ,duas barras,1,14.89
+city,4241,MG,estevao de araujo,1,14.2
+city,4242,MA,vitoria do mearim,1,14.0
+city,4243,PR,reserva do iguacu,1,14.0
+city,4244,BA,brejolandia,1,13.98
+city,4245,BA,jacuipe,1,13.98
+city,4246,PA,tracuateua,1,13.98
+city,4247,PI,nova santa rita,1,13.98
+city,4248,PE,altinho,1,13.9
+city,4249,MG,ponto do marambaia,1,13.7
+city,4250,BA,canapolis,1,13.65
+city,4251,PI,marcos parente,1,13.65
+city,4252,MG,tuparece,1,13.5
+city,4253,GO,cezarina,1,13.49
+city,4254,RS,liberato salzano,1,12.99
+city,4255,RS,vicente dutra,1,12.99
+city,4256,PI,joaquim pires,1,12.97
+city,4257,ES,aguia branca,1,12.9
+city,4258,PR,mandirituba,1,12.67
+city,4259,PI,varzea grande,1,12.5
+city,4260,MG,nova resende,1,10.99
+city,4261,MG,estiva,1,10.9
+city,4262,PR,planaltina do parana,1,10.75
+city,4263,GO,bom jardim de goias,1,10.0
+city,4264,PA,medicilandia,1,8.99
+city,4265,PR,tamboara,1,8.99
+city,4266,BA,erico cardoso,1,8.09
+city,4267,RJ,santa maria,1,8.0
+city,4268,MG,jenipapo de minas,1,7.48
+city,4269,MG,santo antonio do rio abaixo,1,6.0
+city,4270,PA,senador jose porfirio,1,6.0
+city,4271,PR,sabaudia,1,5.9
+city,4272,RS,polo petroquimico de triunfo,1,5.6
+state,1,SP,,40501,5067633.16
+state,2,RJ,,12350,1759651.13
+state,3,MG,,11354,1552481.83
+state,4,RS,,5345,728897.47
+state,5,PR,,4923,666063.51
+state,6,SC,,3546,507012.13
+state,7,BA,,3256,493584.14
+state,8,DF,,2080,296498.41
+state,9,GO,,1957,282836.7
+state,10,ES,,1995,268643.45
+state,11,PE,,1593,251889.49
+state,12,CE,,1279,219757.38
+state,13,PA,,946,174470.59
+state,14,MT,,886,152191.62
+state,15,MA,,717,117009.38
+state,16,MS,,701,115429.97
+state,17,PB,,517,112586.82
+state,18,PI,,476,84721.0
+state,19,RN,,474,82105.66
+state,20,AL,,397,78855.72
+state,21,SE,,335,56574.19
+state,22,TO,,274,48402.51
+state,23,RO,,243,45682.76
+state,24,AM,,145,22155.84
+state,25,AC,,80,15930.97
+state,26,AP,,67,13374.81
+state,27,RR,,41,7057.47
